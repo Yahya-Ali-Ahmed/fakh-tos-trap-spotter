@@ -1,0 +1,30 @@
+{
+  "name": "fakh-tos-trap-spotter",
+  "version": "1.0.0",
+  "description": "Fakh (فخ) — Chrome MV3 ToS & Contract Trap Spotter with deterministic quote verification, risk scoring, and prompt-injection defense.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compile:schema": "tsx scripts/compile-validator.mjs",
+    "build": "npm run compile:schema && node scripts/build-extension.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:security": "tsx scripts/run-security-suite.ts",
+    "eval": "tsx scripts/run-eval.ts",
+    "cy:run": "cypress run --browser chrome",
+    "cy:electron": "cypress run"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "cypress": "^13.17.0",
+    "jsdom": "^25.0.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.5"
+  }
+}
