@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fakh (فخ) — Sözleşme Tuzak Dedektörü</title>
+    <link rel="stylesheet" href="./src/sidepanel/styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <div class="disclaimer-banner" data-cy="disclaimer" role="note">
+        <strong>Yasal Uyarı:</strong> Bu uygulama <u>hukuki tavsiye vermez</u>. Çıktılar otomatik yardımcı analizdir; bağlayıcı kararlar için hukuk uzmanına danışın.
+      </div>
+
+      <header class="top-header">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true">فخ</div>
+          <div>
+            <h1>Fakh</h1>
+            <p class="subtitle">ToS &amp; Sözleşme Tuzak Analizi</p>
+          </div>
+        </div>
+        <button id="open-options-btn" type="button" class="btn-ghost" data-cy="options-btn" title="Gemini API Anahtarı Ayarları">
+          Ayarlar
+        </button>
+      </header>
+
+      <section id="api-key-warning" class="alert-box alert-warn hidden" data-cy="api-key-warning">
+        <span>Gemini API anahtarı henüz girilmemiş.</span>
+        <button id="warn-options-btn" type="button" class="btn-small">Anahtar Ekle</button>
+      </section>
+
+      <section class="action-bar">
+        <button id="scan-btn" type="button" class="btn-primary" data-cy="scan-btn">
+          Bu Sayfayı Tara
+        </button>
+        <button id="manual-toggle-btn" type="button" class="btn-secondary" data-cy="manual-toggle">
+          Metin Yapıştır
+        </button>
+      </section>
+
+      <section id="manual-box" class="manual-box hidden" data-cy="manual-box">
+        <label for="manual-input" class="field-label">Manuel Sözleşme / ToS Metni</label>
+        <textarea
+          id="manual-input"
+          rows="4"
+          placeholder="Kullanım koşullarını veya gizlilik politikası metnini buraya yapıştırın..."
+          data-cy="manual-input"
+        ></textarea>
+        <div class="manual-actions">
+          <button id="manual-analyze-btn" type="button" class="btn-primary btn-small" data-cy="manual-analyze-btn">
+            Metni Analiz Et
+          </button>
+        </div>
+      </section>
+
+      <section id="status-bar" class="status-bar hidden" data-cy="status-bar" aria-live="polite"></section>
+      <section id="error-box" class="alert-box alert-danger hidden" data-cy="error-box" role="alert"></section>
+
+      <main id="report-root" class="report-root" data-cy="report-root">
+        <div class="empty-state" data-cy="empty-state">
+          <p class="empty-title">Sözleşme taramaya hazır</p>
+          <p class="empty-desc">
+            Bir kullanım koşulları, gizlilik politikası veya abonelik sayfasını açıp
+            <strong>Bu Sayfayı Tara</strong> düğmesine basın.
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="./src/sidepanel/main.ts"></script>
+  </body>
+</html>

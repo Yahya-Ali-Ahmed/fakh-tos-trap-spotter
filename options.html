@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fakh (فخ) — API Anahtarı Ayarları</title>
+    <link rel="stylesheet" href="./src/sidepanel/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" style="max-width: 560px; margin: 0 auto; padding-top: 24px;">
+      <div class="disclaimer-banner" data-cy="disclaimer">
+        <strong>Gizlilik &amp; Güvenlik:</strong> Gemini API anahtarınız yalnızca yerel tarayıcınızda (<code>chrome.storage.local</code>) saklanır ve doğrudan Google Gemini API istekleri için servis işçisinden kullanılır.
+      </div>
+
+      <section class="card" style="display: flex; flex-direction: column; gap: 12px;">
+        <h1 style="margin: 0; font-size: 18px;">Fakh — Gemini API Ayarları</h1>
+        <p class="empty-desc" style="text-align: left;">
+          Sabit model: <strong>gemini-2.5-flash</strong> (<code>temperature: 0</code>, JSON Schema çıktısı).
+          Uzantı kodunda hiçbir anahtar gömülü değildir; kendi Google AI Studio anahtarınızı girin.
+        </p>
+
+        <div>
+          <label for="api-key-input" class="field-label">Gemini API Anahtarı</label>
+          <input
+            id="api-key-input"
+            type="password"
+            placeholder="AIza... veya kendi Gemini anahtarınız"
+            autocomplete="off"
+            data-cy="api-key-input"
+          />
+        </div>
+
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <button id="save-btn" type="button" class="btn-primary" data-cy="save-key-btn">
+            Kaydet
+          </button>
+          <button id="test-btn" type="button" class="btn-secondary" data-cy="test-key-btn">
+            Anahtarı Doğrula
+          </button>
+          <button id="clear-btn" type="button" class="btn-ghost" data-cy="clear-key-btn">
+            Temizle
+          </button>
+        </div>
+
+        <div id="options-status" class="status-bar hidden" data-cy="options-status"></div>
+      </section>
+    </main>
+    <script type="module" src="./src/options/main.ts"></script>
+  </body>
+</html>
