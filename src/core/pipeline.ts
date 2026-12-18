@@ -12,6 +12,7 @@ export interface RunPipelineOptions {
   apiKey?: string;
   model?: string;
   maxChunks?: number;
+  maxAttempts?: number;
   fetchImpl?: typeof fetch;
   /** Optional precomputed/mocked LLM output (used in deterministic tests without network). */
   precomputedLlmResponse?: RawLlmResponse | unknown;
@@ -62,6 +63,7 @@ export async function runAnalysisPipeline(opts: RunPipelineOptions): Promise<Ana
       chunks,
       model,
       maxChunks: opts.maxChunks,
+      maxAttempts: opts.maxAttempts,
       fetchImpl: opts.fetchImpl,
     });
     rawResponse = llmResult.rawResponse;

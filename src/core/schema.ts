@@ -15,15 +15,15 @@ export const CLAUSE_ITEM_JSON_SCHEMA = {
     },
     quote: {
       type: 'string',
-      minLength: 1,
+      pattern: '\\S',
     },
     para_id: {
       type: 'string',
-      minLength: 1,
+      pattern: '\\S',
     },
     explanation_tr: {
       type: 'string',
-      minLength: 1,
+      pattern: '\\S',
     },
     confidence: {
       type: 'number',

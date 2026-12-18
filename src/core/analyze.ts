@@ -30,6 +30,7 @@ export interface AnalyzeChunksOptions {
   chunks: PromptChunk[];
   model?: string;
   maxChunks?: number;
+  maxAttempts?: number;
   fetchImpl?: typeof fetch;
 }
 
@@ -87,27 +88,42 @@ export async function analyzeChunksWithGemini(
   let injectionSuspected = false;
 
   const startedAt = Date.now();
+  const maxAttempts = opts.maxAttempts ?? 6;
 
   for (const chunk of chunksToProcess) {
     const endpoint = `${GEMINI_BASE_URL}/${encodeURIComponent(model)}:generateContent`;
-    const response = await fetchFn(endpoint, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'x-goog-api-key': apiKey,
-      },
-      body: JSON.stringify(buildRequestBody(chunk)),
-    });
+    const bodyJson = JSON.stringify(buildRequestBody(chunk));
+    let response: Response | null = null;
 
-    if (!response.ok) {
-      const errBody = await response.text().catch(() => '');
-      if (response.status === 400 || response.status === 401 || response.status === 403) {
-        throw new Error(`Gemini API kimlik doğrulama/istek hatası (${response.status}): API anahtarını kontrol edin.`);
+    for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+      response = await fetchFn(endpoint, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-goog-api-key': apiKey,
+        },
+        body: bodyJson,
+      });
+
+      if (response.ok) break;
+      const transient = response.status === 429 || response.status >= 500;
+      if (!transient || attempt === maxAttempts) {
+        break;
       }
-      if (response.status === 429) {
+      const delayMs = Math.min(12000, 1500 * Math.pow(2, attempt - 1)) + Math.floor(Math.random() * 400);
+      await new Promise((r) => setTimeout(r, delayMs));
+    }
+
+    if (!response || !response.ok) {
+      const status = response?.status ?? 0;
+      const errBody = response ? await response.text().catch(() => '') : '';
+      if (status === 400 || status === 401 || status === 403) {
+        throw new Error(`Gemini API kimlik doğrulama/istek hatası (${status}): API anahtarını kontrol edin.`);
+      }
+      if (status === 429) {
         throw new Error('Gemini API hız sınırına (429) ulaşıldı. Kısa süre sonra tekrar deneyin.');
       }
-      throw new Error(`Gemini API hatası (${response.status}): ${errBody.slice(0, 200)}`);
+      throw new Error(`Gemini API hatası (${status}): ${errBody.slice(0, 200)}`);
     }
 
     const payload = (await response.json()) as {
