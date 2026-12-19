@@ -124,7 +124,7 @@ Ayrıntılı tablo, kategori dökümü ve hata analizi: **[`eval/REPORT.md`](eva
 
 ### Demo Videosu (Cypress Kaydı — 22.3 sn ≤ 90 sn)
 - Yerel video dosyası: **[`docs/demo.mp4`](docs/demo.mp4)** (`22.28 sn`, 1.12 MB, H.264/MP4, Cypress `cypress/e2e/fakh-sidepanel.cy.ts` kaydı).
-- YouTube (liste dışı): *(Yükleme sonrası bağlantı eklenecektir; şimdilik doğrudan `docs/demo.mp4` üzerinden izlenebilir.)*
+- YouTube (liste dışı): https://youtu.be/5a-nAZ76DSE
 - Video akışı:
   1. Kalıcı **"Bu uygulama hukuki tavsiye vermez"** yasal uyarısı (`data-cy="disclaimer"`) + gerçek Netflix US ToS taraması (Risk Skoru `85 / Kritik Risk`, 7 doğrulanmış madde, **Sayfada Göster** vurgusu ve **Doğrulanamadı (1)** sekmesinde `QUOTE_NOT_FOUND` reddi).
   2. **Belirsizlik dürüstlüğü anı:** Kısa/eksik metinde sarı **"Emin Değilim — Güvenilirlik Uyarısı"** kartı (`TEXT_TOO_SHORT`, `LOW_CONFIDENCE`).
