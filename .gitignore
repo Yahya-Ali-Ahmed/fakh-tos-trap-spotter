@@ -4,6 +4,7 @@ dist/
 .env.*
 !.env.example
 cypress/screenshots/
+cypress/videos/
 *.tsbuildinfo
 .DS_Store
 Thumbs.db
