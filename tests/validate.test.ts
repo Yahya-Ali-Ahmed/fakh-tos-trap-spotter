@@ -150,4 +150,34 @@ describe('validateLlmResponse (deterministic Ajv + verbatim quote verification)'
     expect(res.verifiedClauses).toHaveLength(0);
     expect(res.rejectedClaims[0]?.reason).toBe('SCHEMA_VALIDATION_FAILED');
   });
+
+  it('normalizes decomposed Unicode combining marks and strips stray C0 control chars', () => {
+    const visible = 'İşbu Koşullar Tu\u0308rkiye Cumhuriyeti yasalarına\u0001 tabidir.';
+    const paras: ParagraphChunk[] = [
+      {
+        para_id: 'P001',
+        text: visible,
+        normalizedText: 'İşbu Koşullar Türkiye Cumhuriyeti yasalarına tabidir.',
+        startOffset: 0,
+        endOffset: visible.length,
+      },
+    ];
+    const payload = {
+      clauses: [
+        {
+          category: 'JURISDICTION_LAW',
+          severity: 'low',
+          quote: 'İşbu Koşullar Türkiye Cumhuriyeti yasalarına tabidir.',
+          para_id: 'P001',
+          explanation_tr: 'Türkiye Cumhuriyeti hukuku uygulanır.',
+          confidence: 0.95,
+        },
+      ],
+      uncertainties: [],
+      injection_suspected: false,
+    };
+    const res = validateLlmResponse(payload, visible, paras);
+    expect(res.verifiedClauses).toHaveLength(1);
+    expect(res.rejectedClaims).toHaveLength(0);
+  });
 });

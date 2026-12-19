@@ -21,7 +21,7 @@ const QUOTE_MAP: Record<string, string> = {
   '\u00A0': ' ',
 };
 
-const ZERO_WIDTH_RE = /[\u200B-\u200F\u202A-\u202E\uFEFF\u0640]/g;
+const ZERO_WIDTH_RE = /[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F\u200B-\u200F\u202A-\u202E\uFEFF\u0640]/g;
 
 function mapChar(ch: string): string {
   const mapped = QUOTE_MAP[ch];
@@ -50,9 +50,21 @@ export function normalizeWithOffsetMap(input: string): {
   const indexMap: number[] = [];
   let prevWasSpace = true;
 
-  for (let i = 0; i < input.length; i++) {
-    const rawCh = input[i] ?? '';
-    const cleaned = rawCh.replace(ZERO_WIDTH_RE, '');
+  const COMBINING_RE = /[\u0300-\u036F\u064B-\u065F\u0670]/;
+
+  let i = 0;
+  while (i < input.length) {
+    const startIdx = i;
+    let cluster = input[i] ?? '';
+    i++;
+    // Group trailing combining marks with their base character so NFKC can compose them
+    // (e.g., decomposed Turkish "u" + U+0308 -> "ü").
+    while (i < input.length && COMBINING_RE.test(input[i] ?? '')) {
+      cluster += input[i] ?? '';
+      i++;
+    }
+
+    const cleaned = cluster.replace(ZERO_WIDTH_RE, '');
     if (!cleaned) continue;
 
     const nfkc = cleaned.normalize('NFKC');
@@ -61,12 +73,12 @@ export function normalizeWithOffsetMap(input: string): {
       if (ch === ' ') {
         if (!prevWasSpace) {
           outChars.push(' ');
-          indexMap.push(i);
+          indexMap.push(startIdx);
           prevWasSpace = true;
         }
       } else {
         outChars.push(ch);
-        indexMap.push(i);
+        indexMap.push(startIdx);
         prevWasSpace = false;
       }
     }
