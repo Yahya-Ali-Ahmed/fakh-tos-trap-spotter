@@ -1,0 +1,145 @@
+{
+  "docId": "01-spotify-us-en",
+  "url": "https://www.spotify.com/us/legal/end-user-agreement/",
+  "language": "en",
+  "annotator": "Yahya Ali Ahmed",
+  "annotatedAt": "2026-12-19",
+  "clauses": [
+    {
+      "id": "G01",
+      "category": "ARBITRATION_CLASS_WAIVER",
+      "severity": "high",
+      "para_id": "P032",
+      "quote": "THESE TERMS CONTAIN A MANDATORY ARBITRATION PROVISION THAT, AS FURTHER SET FORTH IN SECTION 6 BELOW, REQUIRES THE USE OF ARBITRATION ON AN INDIVIDUAL BASIS TO RESOLVE DISPUTES, RATHER THAN JURY TRIALS OR ANY OTHER COURT PROCEEDINGS, OR CLASS ACTIONS OF ANY KIND.",
+      "notes": "Upfront mandatory individual arbitration and class action / jury trial waiver."
+    },
+    {
+      "id": "G02",
+      "category": "UNILATERAL_CHANGE",
+      "severity": "med",
+      "para_id": "P045",
+      "quote": "However, Spotify reserves the right to change our Spotify Service offerings and their availability from time to time, without notice or liability to you.",
+      "notes": "Unilateral modification of service offerings without notice or liability."
+    },
+    {
+      "id": "G03",
+      "category": "UNILATERAL_CHANGE",
+      "severity": "med",
+      "para_id": "P047",
+      "quote": "we may modify, suspend, or stop (permanently or temporarily) providing all or part of the Spotify Service (including particular functions, features, subscription plans, and promotional offerings).",
+      "notes": "Broad right to alter or permanently discontinue service features or plans."
+    },
+    {
+      "id": "G04",
+      "category": "UNILATERAL_CHANGE",
+      "severity": "high",
+      "para_id": "P072",
+      "quote": "Spotify may from time to time make changes to Paid Subscriptions, including recurring subscription fees, the Prepaid Period (for periods not yet paid), or Codes, and will communicate any price changes to you in advance. Price changes will take effect at the start of the next subscription period following the date of the price change and, by continuing to use the Spotify Service after the price change takes effect, you will have accepted the new price.",
+      "notes": "Unilateral price increases accepted automatically via continued use."
+    },
+    {
+      "id": "G05",
+      "category": "AUTO_RENEWAL",
+      "severity": "high",
+      "para_id": "P076",
+      "quote": "Unless otherwise indicated (for example, if you have signed up for a Prepaid Period), Paid Subscriptions continue indefinitely until cancelled. You will be billed on a recurring basis on the first day of each billing period and you will pay and you authorise us (or the applicable third party, if you sign up through a third party) to charge your payment method the then-current subscription fee.",
+      "notes": "Indefinite automatic recurring subscription billing."
+    },
+    {
+      "id": "G06",
+      "category": "CANCELLATION_DIFFICULTY",
+      "severity": "med",
+      "para_id": "P077",
+      "quote": "Unless otherwise required by law, we do not provide refunds or credits for any partial subscription periods, except as expressly stated in these Terms.",
+      "notes": "No refunds or credits for partial billing periods upon cancellation."
+    },
+    {
+      "id": "G07",
+      "category": "ARBITRARY_TERMINATION",
+      "severity": "med",
+      "para_id": "P079",
+      "quote": "In addition to, and notwithstanding, any other rights we may have under these Terms, we reserve the right to terminate a Paid Subscription at any time, on no less than 14 days' notice to you.",
+      "notes": "Right to terminate a Paid Subscription at any time on 14 days notice."
+    },
+    {
+      "id": "G08",
+      "category": "CONTENT_LICENSE_TRANSFER",
+      "severity": "high",
+      "para_id": "P101",
+      "quote": "Accordingly, you hereby grant to Spotify a non-exclusive, transferable, sublicensable, royalty-free, fully paid, irrevocable, worldwide license to reproduce, make available, perform and display, translate, modify, create derivative works from, distribute, and otherwise use any such User Content through any medium, whether alone or in combination with other Content or materials, in any manner and by any means, method or technology, whether now known or hereafter created, in connection with the Spotify Service.",
+      "notes": "Broad irrevocable, transferable, sublicensable worldwide license over user content."
+    },
+    {
+      "id": "G09",
+      "category": "CONTENT_LICENSE_TRANSFER",
+      "severity": "med",
+      "para_id": "P103",
+      "quote": "If you provide ideas, suggestions, or other feedback in connection with your use of the Spotify Service or any Content (\" Feedback \"), such Feedback is not confidential and may be used by Spotify without restriction and without payment to you.",
+      "notes": "Unrestricted, unpaid license to user feedback."
+    },
+    {
+      "id": "G10",
+      "category": "ARBITRARY_TERMINATION",
+      "severity": "high",
+      "para_id": "P121",
+      "quote": "Spotify may terminate these Terms (including any additional terms and conditions incorporated herein) or suspend your access to the Spotify Service at any time if we believe you have breached any of these Terms, if we stop providing the Spotify Service or any material component thereof, or as we believe necessary to comply with applicable law. If you or Spotify terminate these Terms, or if Spotify suspends your access to the Spotify Service, you agree that Spotify shall have no liability or responsibility to you, and (except as expressly provided in these Terms) Spotify will not refund any amounts that you have already paid.",
+      "notes": "Unilateral termination/suspension with zero liability and no refund."
+    },
+    {
+      "id": "G11",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "high",
+      "para_id": "P125",
+      "quote": "THE SPOTIFY SERVICE IS PROVIDED \"AS IS\" AND \"AS AVAILABLE,\" WITHOUT ANY WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY.",
+      "notes": "Full AS IS / AS AVAILABLE warranty disclaimer."
+    },
+    {
+      "id": "G12",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "high",
+      "para_id": "P128",
+      "quote": "TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL SPOTIFY, ITS OFFICERS, SHAREHOLDERS, EMPLOYEES, AGENTS, DIRECTORS, SUBSIDIARIES, AFFILIATES, SUCCESSORS, ASSIGNS, SUPPLIERS, OR LICENSORS BE LIABLE FOR (1) ANY INDIRECT, SPECIAL, INCIDENTAL, PUNITIVE, EXEMPLARY, OR CONSEQUENTIAL DAMAGES; (2) ANY LOSS OF USE, DATA, BUSINESS, OR PROFITS (WHETHER DIRECT OR INDIRECT), IN ALL CASES ARISING OUT OF THE USE OF OR INABILITY TO USE THE SPOTIFY SERVICE, DEVICES, THIRD-PARTY APPLICATIONS, OR THIRD-PARTY APPLICATION CONTENT, REGARDLESS OF LEGAL THEORY, WITHOUT REGARD TO WHETHER SPOTIFY HAS BEEN WARNED OF THE POSSIBILITY OF THOSE DAMAGES, AND EVEN IF A REMEDY FAILS OF ITS ESSENTIAL PURPOSE; OR (3) AGGREGATE LIABILITY FOR ALL CLAIMS RELATING TO THE SPOTIFY SERVICE, THIRD-PARTY APPLICATIONS, OR THIRD-PARTY APPLICATION CONTENT MORE THAN THE GREATER OF (A) THE AMOUNTS PAID BY YOU TO SPOTIFY DURING THE TWELVE MONTHS PRIOR TO THE FIRST CLAIM; OR (B) $30.00.",
+      "notes": "Exclusion of indirect/data/profit damages and $30/12-month liability cap."
+    },
+    {
+      "id": "G13",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "med",
+      "para_id": "P130",
+      "quote": "ANY CLAIM ARISING UNDER THESE TERMS MUST BE COMMENCED (BY FILING A DEMAND OR FILING AN INDIVIDUAL ACTION AS SPECIFIED UNDER THE ARBITRATION AGREEMENT BELOW) WITHIN ONE (1) YEAR AFTER THE DATE THE PARTY ASSERTING THE CLAIM FIRST KNOWS OR REASONABLY SHOULD KNOW OF THE ACT, OMISSION, OR DEFAULT GIVING RISE TO THE CLAIM; AND THERE SHALL BE NO RIGHT TO ANY REMEDY FOR ANY CLAIM NOT ASSERTED WITHIN THAT TIME PERIOD.",
+      "notes": "Contractual 1-year statute of limitations shortening remedies."
+    },
+    {
+      "id": "G14",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "high",
+      "para_id": "P135",
+      "quote": "You agree to indemnify and hold Spotify harmless from and against all damages, losses, and expenses of any kind (including reasonable attorneys' fees and costs) arising out of or related to: (1) your breach of any of these Terms (including any additional Spotify terms and conditions incorporated herein); (2) any User Content you post or otherwise contribute; (3) any activity in which you engage on or through the Spotify Service; and (4) your violation of any law or the rights of a third party.",
+      "notes": "One-sided user indemnification obligation including attorneys' fees."
+    },
+    {
+      "id": "G15",
+      "category": "JURISDICTION_LAW",
+      "severity": "med",
+      "para_id": "P137",
+      "quote": "To the fullest extent permitted by applicable law, these Terms and any dispute, claim, and/or controversy that in any way relates to or arises in connection with these Terms or your relationship with Spotify as a user of the Spotify Service (\" Dispute \") are governed by and shall be construed in accordance with the laws of the state of New York, except to the extent preempted by or inconsistent with federal law. Further, to the fullest extent permitted by applicable law, you and Spotify agree to the exclusive jurisdiction of the federal or state courts located in New York, New York, to resolve any Dispute that is not subject to mandatory arbitration under the Arbitration Agreement below",
+      "notes": "New York choice of law and exclusive New York venue."
+    },
+    {
+      "id": "G16",
+      "category": "ARBITRATION_CLASS_WAIVER",
+      "severity": "high",
+      "para_id": "P138",
+      "quote": "To the fullest extent permitted by applicable law, you and Spotify agree that each party may bring claims (whether in court or in arbitration) against the other only in an individual capacity. Neither party may participate as a plaintiff, claimant, or class member in any class, collective, consolidated, private attorney general, or representative proceeding (whether in court or arbitration).",
+      "notes": "Explicit class/collective/representative action waiver."
+    },
+    {
+      "id": "G17",
+      "category": "ARBITRATION_CLASS_WAIVER",
+      "severity": "high",
+      "para_id": "P143",
+      "quote": "you and Spotify agree that any Dispute between you and Spotify (whether based in contract, tort, statute, fraud, misrepresentation, or any other legal theory, whether the claims arose before the existence of this or any prior Arbitration Agreement, and whether the claims arise after the termination of these Terms) will be determined by binding individual (not class) arbitration.",
+      "notes": "Operative binding individual arbitration clause in Section 6."
+    }
+  ]
+}

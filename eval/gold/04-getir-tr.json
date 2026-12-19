@@ -1,0 +1,121 @@
+{
+  "docId": "04-getir-tr",
+  "url": "https://getir.com/yardim/kullanim-kosullari/",
+  "language": "tr",
+  "annotator": "Yahya Ali Ahmed",
+  "annotatedAt": "2026-12-19",
+  "clauses": [
+    {
+      "id": "G01",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "med",
+      "para_id": "P030",
+      "quote": "Müşteri’ye Uygulama üzerinden gösterilen teslim süresi, Getir’in teslimatı gerçekleştirmeyi hedeflediği tahmini ve bağlayıcı olmayan bir süredir. Ürün’ün hedeflenen süre içerisinde teslim edilememesinden Getir sorumlu tutulamaz.",
+      "notes": "Teslimat gecikmelerinden sorumluluğun reddi."
+    },
+    {
+      "id": "G02",
+      "category": "FEES_PENALTIES",
+      "severity": "low",
+      "para_id": "P031",
+      "quote": "Ürün satış fiyatı, teslimat masrafları, taşıma araçlarına ilişkin bedeller ve diğer her türlü vergi, resim, harç gibi ek ücretler, Müşteri’nin seçtiği kredi/banka kartından veya diğer ödeme yönteminden, Sözleşme’de belirtilen şekilde tahsil edilecektir.",
+      "notes": "Teslimat ve ek ücret/vergi masraflarının tahsilatı."
+    },
+    {
+      "id": "G03",
+      "category": "CANCELLATION_DIFFICULTY",
+      "severity": "med",
+      "para_id": "P034",
+      "quote": "Bahşiş ödemesi iptal edilemez; “Gönder” tuşuna basılması ile birlikte Getir tüm bahşiş tutarını tahsil etmiş olacaktır ve sonrasında herhangi bir iade işlemi gerçekleştirilemeyecektir.",
+      "notes": "Bahşiş ödemesinin iptal ve iade edilememesi."
+    },
+    {
+      "id": "G04",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "med",
+      "para_id": "P036",
+      "quote": "Aksi takdirde üçüncü şahıslar Uygulamayı kullanarak Getir siparişi ödemesi yapmaya devam edebilirler. Böyle bir durumdan Getir sorumlu tutulamaz.",
+      "notes": "Cihaz kaybı/çalınması halinde yetkisiz siparişlerden sorumluluk reddi."
+    },
+    {
+      "id": "G05",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "med",
+      "para_id": "P041",
+      "quote": "Müşteri ya da belirlediği alıcının teslimat adresinde bulunmaması, teslim almaması veya hatalı adres bildirilmesi durumunda Getir, hiçbir sorumluluk kabul etmez, bu durumda Getir, edimini tam ve eksiksiz olarak yerine getirmiş kabul edilecektir. Bu nedenle, Müşteri’nin Ürün’ü geç teslim almasından kaynaklanan her türlü zarar ile Ürün’ün Müşteri’nin kusurundan dolayı beklemiş olması ve/veya Ürün’ün teslim edilememesi nedeniyle Getir’e iade edilmesinden dolayı oluşan giderler de Müşteri’ye aittir.",
+      "notes": "Teslimat yapılamaması halinde sorumluluk reddi ve tüm giderlerin müşteriye yüklenmesi."
+    },
+    {
+      "id": "G06",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "high",
+      "para_id": "P050",
+      "quote": "Müşteri, GetirYemek ve/veya GetirÇarşı ve/veya GetirSu üzerinden Üye İşyeri’ne ait Ürün/hizmeti sipariş ettiğinde, Getir sadece bir aracı olarak hareket eder ve bu nedenle Üye İşyeri tarafından sunulan ürün/hizmetlerin kalitesinden, doğru sağlanmasından ya da Üye İşyeri’nin Müşteri’ye Uygulama üzerinden sunduğu Ürün/hizmetler nedeniyle vermiş olduğu zararın tazmininden sorumlu olamaz.",
+      "notes": "Üye işyeri ürün kalitesi ve zararlarında tam sorumluluk reddi."
+    },
+    {
+      "id": "G07",
+      "category": "CANCELLATION_DIFFICULTY",
+      "severity": "med",
+      "para_id": "P052",
+      "quote": "Cayma hakkının kullanılamayacağı Ürün/hizmetler Sözleşme’de belirtilmektedir. Bu kapsamda, Getir veya Üye İşyeri ilgili siparişin tamamına veya bir kısmına ilişkin iptal ve iadeyi kabul etmeyebilecek ve ücret iadesi yapmayabilecektir.",
+      "notes": "Sipariş iptali ve ücret iadesinin reddedilebilmesi."
+    },
+    {
+      "id": "G08",
+      "category": "ARBITRARY_TERMINATION",
+      "severity": "med",
+      "para_id": "P063",
+      "quote": "Getir, yorum ve puanlama işlemlerinin amacına aykırı ve kötüye kullanıldığının tespit edilmesi halinde Müşteri’nin üyeliğini askıya alma veya Uygulama’dan tamamen çıkarma hakkını saklı tutar.",
+      "notes": "Yorum/puanlama gerekçesiyle üyeliği askıya alma veya çıkarma hakkı."
+    },
+    {
+      "id": "G09",
+      "category": "ARBITRARY_TERMINATION",
+      "severity": "high",
+      "para_id": "P095",
+      "quote": "Getir’in dilediği zaman hizmetlerini askıya alma veya durdurma hakkı saklıdır.",
+      "notes": "Hizmetlerin dilediği zaman askıya alınması veya durdurulması."
+    },
+    {
+      "id": "G10",
+      "category": "ARBITRARY_TERMINATION",
+      "severity": "high",
+      "para_id": "P096",
+      "quote": "Müşteri’nin işbu belirtilen Koşullar’a, amaca, ilgili mevzuata veya iyi niyet/ahlak kurallarına aykırı davrandığının tespiti halinde veya güvenlikten şüphe edilen durumlarda, Getir Müşteri’nin üyeliğini askıya alma veya Uygulama’dan tamamen çıkarma hakkını saklı tutar.",
+      "notes": "Geniş ve takdire bağlı gerekçelerle üyeliği sonlandırma/askıya alma."
+    },
+    {
+      "id": "G11",
+      "category": "UNILATERAL_CHANGE",
+      "severity": "high",
+      "para_id": "P103",
+      "quote": "Getir, tamamen kendi takdirine bağlı ve tek taraflı olarak, işbu Koşullar’ı, uygun göreceği herhangi bir zamanda, Uygulama üzerinden ilan ederek değiştirebilir.",
+      "notes": "Koşulların tamamen tek taraflı ve ön bildirim süresi belirtilmeden değiştirilebilmesi."
+    },
+    {
+      "id": "G12",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "med",
+      "para_id": "P105",
+      "quote": "yükümlülüklerini yerine getirmesini objektif olarak engelleyebilecek veya geciktirebilecek nitelikteki durumlarda Getir, işbu Koşullar ile belirlenen edimlerinden herhangi birini geç veya eksik ifa etme veya ifa etmeme nedeniyle sorumlu tutulamaz.",
+      "notes": "Geniş mücbir sebep sorumluluk sınırlaması."
+    },
+    {
+      "id": "G13",
+      "category": "JURISDICTION_LAW",
+      "severity": "low",
+      "para_id": "P107",
+      "quote": "10.1. İşbu Koşullar Türkiye Cumhuriyeti yasalarına tabi olacak ve onlara göre yorumlanacaktır.",
+      "notes": "Uygulanacak hukuk seçimi (Türkiye Cumhuriyeti)."
+    },
+    {
+      "id": "G14",
+      "category": "JURISDICTION_LAW",
+      "severity": "med",
+      "para_id": "P109",
+      "quote": "10.3. Uyuşmazlığın tüketici uyuşmazlığı olmaması halinde, İstanbul Merkez (Çağlayan) Mahkemeleri ve İcra Daireleri yetkili olacaktır.",
+      "notes": "Münhasır yetkili mahkeme seçimi (İstanbul Çağlayan)."
+    }
+  ]
+}

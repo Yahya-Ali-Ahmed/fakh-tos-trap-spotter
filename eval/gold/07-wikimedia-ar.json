@@ -1,0 +1,89 @@
+{
+  "docId": "07-wikimedia-ar",
+  "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ar",
+  "language": "ar",
+  "annotator": "Yahya Ali Ahmed",
+  "annotatedAt": "2026-12-19",
+  "clauses": [
+    {
+      "id": "G01",
+      "category": "CONTENT_LICENSE_TRANSFER",
+      "severity": "med",
+      "para_id": "P323",
+      "quote": "لتنمية إشاعة المعرفة الحرة والثقافة الحرة، يطلب من جميع المستخدمين المساهمين في المشاريع منح أذونات واسعة لعامة الجمهور لإعادة توزيع وإعادة أستخدام مساهماتهم بحرية",
+      "notes": "Katkıların kamuya açık (ticari kullanım dahil) geniş CC BY-SA/GFDL lisansı zorunluluğu."
+    },
+    {
+      "id": "G02",
+      "category": "CONTENT_LICENSE_TRANSFER",
+      "severity": "high",
+      "para_id": "P336",
+      "quote": "لا إلغاء للترخيص: باستثناء ما هو مذكور في ترخيصك، فإنك توافق على أنك لن تلغي أو تلتمس إبطال أي رخصة منحتها بموجب شروط الاستخدام هذه عن محتوى نصي أو وسائط غير نصية جرى المساهمة بها في مشاريع أو ميزات ويكيميديا، حتى لو أنهيت استخدام الخدمات التي نقدمها.",
+      "notes": "Verilen içerik lisanslarının hizmet sonlandırılsa bile geri alınamaması."
+    },
+    {
+      "id": "G03",
+      "category": "ARBITRARY_TERMINATION",
+      "severity": "med",
+      "para_id": "P370",
+      "quote": "منع المستخدم من التحرير أو المساهمة أو حظر حساب المستخدم أو الوصول إلى الإجراءات التي تنتهك شروط الأستخدام هذه",
+      "notes": "Kullanıcı hesabının ve erişimin engellenmesi / yasaklanması."
+    },
+    {
+      "id": "G04",
+      "category": "ARBITRARY_TERMINATION",
+      "severity": "high",
+      "para_id": "P385",
+      "quote": "ونحن نحتفظ بالحق في تعليق أو إنهاء الخدمات في أي وقت، بسبب أو بدون سبب، ومع أو بدون سابق إنذار.",
+      "notes": "Hizmetlerin herhangi bir zamanda sebepli/sebepsiz ve bildirimli/bildirimsiz askıya alınması veya feshi."
+    },
+    {
+      "id": "G05",
+      "category": "JURISDICTION_LAW",
+      "severity": "high",
+      "para_id": "P388",
+      "quote": "إذا كنت تسعى لرفع دعوى قانونية ضدنا، فإنك توافق على تقديمها وحلها حصرا في محكمة اتحادية أو محكمة ولاية تقع في مقاطعة سان فرانسيسكو، كاليفورنيا. كما أنك توافق على أن قوانين ولاية كاليفورنيا، والقوانين المرعية في الولايات المتحدة الأمريكية ستحكم شروط الاستخدام هذه، فضلا عن أي مطالبة قانونية قد تنشأ بينك وبيننا",
+      "notes": "San Francisco / Kaliforniya münhasır mahkeme yetkisi ve ABD/Kaliforniya hukuku seçimi."
+    },
+    {
+      "id": "G06",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "med",
+      "para_id": "P389",
+      "quote": "فإن أي مطالبة أو سبب الدعوى المرفوع من أجله أو المتعلق باستخدام خدماتنا أو شروط الاستخدام هذه أن تقام من خلال قانون التقادم المعمول به أو، إذا كان في وقت سابق، عام(1) واحد من الكشف عن الحقائق ذات الصلة التي تقوم عليها هذه المطالبة أو سبب الدعوى مع إجتهاد مناسب (أو تبطل نهائيا).",
+      "notes": "Talepler için 1 yıllık hak düşürücü süre sınırı."
+    },
+    {
+      "id": "G07",
+      "category": "ARBITRATION_CLASS_WAIVER",
+      "severity": "high",
+      "para_id": "P390",
+      "quote": "تُعد وساطة شركة التسويق ملزمة حيث، في نهاية جلسة مدتها نصف يوم أو يوم كامل، سيتم البت في أي بنود متنازع عليها لا تزال دون تسوية من قبل الوسيط في قرار ملزم قانونًا. سيتم إجراؤها في الاجتماعات عن طريق المؤتمرات عن بُعد أو عن طريق الفيديو. إذا كان الاجتماع بشكل شخصي مطلوبًا، فسيتم عقد وساطة شركة التسويق في سان فرانسيسكو، كاليفورنيا. سيقسم الطرفان جميع الرسوم والنفقات المتعلقة بالوساطة/التحكيم بالتساوي.",
+      "notes": "Ücretli düzenleme ihlalleri için bağlayıcı arabuluculuk/tahkim ve masrafların yarı yarıya paylaşımı."
+    },
+    {
+      "id": "G08",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "high",
+      "para_id": "P396",
+      "quote": "ونحن نقدم هذه الخدمات على أساس \"كما هو\" و \"ما هو متاح\"، و ندحض صراحة جميع الضمانات الصريحة أو الضمنية من أي نوع، بما في ذلك وليس حصرا الضمانات الضمنية التجارية أو الملاءمة لغرض معين، وعدم التعدي.",
+      "notes": "Olduğu gibi ve mevcut olduğu ölçüde hizmet sunumu, tüm garantilerin reddi."
+    },
+    {
+      "id": "G09",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "high",
+      "para_id": "P402",
+      "quote": "لن تكون مؤسسة ويكيميديا مسؤولة تجاهك أو تجاه أي طرف آخر عن أي أضرار مباشرة أو غير مباشرة أو خاصة أو عرضية أو استتباعية أو اتعاظية، بما في ذلك على سبيل الذكر لا الحصر، الأضرار الناجمة عن خسارة الأرباح، السمعة الطيبة، الاستخدام، البيانات، أو غيرها من الخسائر، بصرف النظر عما إذا كان جرى إحاطتنا باحتمال وقوع هذه الأضرار. لا يجوز بأي حال أن تتجاوز مسؤوليتنا بالمجمل ألف دولار أمريكي (USD 1000.00).",
+      "notes": "Doğrudan/dolaylı tüm zararların dışlanması ve 1000 USD sorumluluk tavanı."
+    },
+    {
+      "id": "G10",
+      "category": "UNILATERAL_CHANGE",
+      "severity": "med",
+      "para_id": "P405",
+      "quote": "استمرار استخدامك لخدماتنا بعد أن تصبح شروط الاستخدام الجديدة رسمية بعد إشعار الإحاطة وفترة المراجعة يشكل قبولًا بشروط الاستخدام هذه من طرفك.",
+      "notes": "Yeni kullanım şartlarının kullanıma devam edilerek kabul edilmiş sayılması."
+    }
+  ]
+}

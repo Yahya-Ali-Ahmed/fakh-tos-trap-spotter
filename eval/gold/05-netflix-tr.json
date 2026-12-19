@@ -1,0 +1,97 @@
+{
+  "docId": "05-netflix-tr",
+  "url": "https://help.netflix.com/tr/legal/termsofuse",
+  "language": "tr",
+  "annotator": "Yahya Ali Ahmed",
+  "annotatedAt": "2026-12-19",
+  "clauses": [
+    {
+      "id": "G01",
+      "category": "ARBITRARY_TERMINATION",
+      "severity": "med",
+      "para_id": "P012",
+      "quote": "Teklif kriterleri tamamen Netflix'in takdirine bağlı olarak belirlenir ve kriterlere uymadığınızın saptanması hâlinde bir Teklifi iptal etme ve hesabınızı askıya alma hakkımız saklıdır.",
+      "notes": "Teklif iptali ve hesabın tek taraflı askıya alınması."
+    },
+    {
+      "id": "G02",
+      "category": "ARBITRARY_TERMINATION",
+      "severity": "med",
+      "para_id": "P027",
+      "quote": "Bu Kullanım Koşullarını ihlal etmeniz veya hizmeti yasadışı bir şekilde ya da dolandırıcılık amaçlı kullanmanız halinde, hizmetimizi kullanmanızı sonlandırabilir veya kısıtlayabiliriz.",
+      "notes": "Hizmet kullanımının sonlandırılması veya kısıtlanması."
+    },
+    {
+      "id": "G03",
+      "category": "AUTO_RENEWAL",
+      "severity": "high",
+      "para_id": "P032",
+      "quote": "Netflix aboneliğiniz, sonlandırılıncaya kadar devam eder. Abonelik satın almak için hesabınıza bir veya daha fazla Ödeme Yöntemi eklemeniz gerekir. “Ödeme Yöntemi”, zaman zaman güncelleyebileceğiniz ve üçüncü taraf nezdindeki hesabınız üzerinden ödemeyi de içerebilecek, mevcut, geçerli, kabul gören bir ödeme yöntemi anlamına gelir. Aboneliğinizi fatura kesim tarihinden önce iptal etmediğiniz sürece, tarafımıza bir sonraki faturalama döneminin abonelik ücretini Ödeme Yöntemi üzerinden tahsil etme yetkisi vermiş olursunuz",
+      "notes": "Süresiz devam eden ve fatura kesiminden önce iptal edilmedikçe otomatik tahsil edilen abonelik."
+    },
+    {
+      "id": "G04",
+      "category": "FEES_PENALTIES",
+      "severity": "med",
+      "para_id": "P033",
+      "quote": "Birincil Ödeme Yönteminizin reddedilmesi veya abonelik ücretinizin ödemesi için artık kullanılamaması durumunda, hesabınızla ilişkilendirilmiş herhangi bir Ödeme Yöntemi üzerinden ücret almamız için bize yetki vermiş sayılırsınız. Tahsil edilmeyen tutarlardan sorumlu olmaya devam edersiniz.",
+      "notes": "Yedek ödeme yönteminden otomatik tahsilat ve tahsil edilmeyen tutarlardan sorumluluk."
+    },
+    {
+      "id": "G05",
+      "category": "CANCELLATION_DIFFICULTY",
+      "severity": "med",
+      "para_id": "P037",
+      "quote": "İlgili yasaların izin verdiği ölçüde ödemelerin iadesi yoktur ve tamamlanmamış abonelik dönemleri ya da kullanılmamış Netflix içerikleri için tarafımızca para iadesi ya da kredi tanımlaması yapılmamaktadır.",
+      "notes": "İade yapılmaması ve kısmi abonelik dönemleri için kredi/geri ödeme verilmemesi."
+    },
+    {
+      "id": "G06",
+      "category": "UNILATERAL_CHANGE",
+      "severity": "med",
+      "para_id": "P038",
+      "quote": "Abonelik planımızda ve hizmetimizin ücretinde zaman zaman değişiklik yapabiliriz. Herhangi bir ücret değişikliğinin veya abonelik planınızdaki değişikliklerin yürürlüğe girmesinden en az bir ay önce sizi bilgilendireceğiz.",
+      "notes": "Abonelik planı ve ücretlerinde tek taraflı değişiklik yetkisi."
+    },
+    {
+      "id": "G07",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "high",
+      "para_id": "P043",
+      "quote": "Netflix hizmeti \"olduğu gibi\" ve taahhüt ya da koşul olmaksızın sunulmaktadır. Özellikle belirtmek gerekirse, hizmetimiz kesintisiz veya hatasız olmayabilir. Tarafımıza karşı tüm özel, dolaylı ya da bağlı hasarlardan feragat etmiş sayılırsınız.",
+      "notes": "Olduğu gibi hizmet sunumu ve dolaylı/bağlı zararlardan feragat."
+    },
+    {
+      "id": "G08",
+      "category": "ARBITRATION_CLASS_WAIVER",
+      "severity": "high",
+      "para_id": "P044",
+      "quote": "İLGİLİ KANUN KAPSAMINDA İZİN VERİLDİĞİ HÂLLERDE, NETFLIX VE SİZ, YALNIZCA BİREYSEL OLARAK BİRBİRİNİZE KARŞI TALEPTE BULUNABİLECEĞİNİZİ VE HERHANGİ BİR TOPLU YA DA TEMSİLÎ DAVANIN DAVACISI YA DA TOPLULUK ÜYESİ OLARAK TALEPTE BULUNAMAYACAĞINIZI KABUL ETMİŞ SAYILIRSINIZ.",
+      "notes": "Açık toplu ve temsili dava feragati."
+    },
+    {
+      "id": "G09",
+      "category": "JURISDICTION_LAW",
+      "severity": "low",
+      "para_id": "P046",
+      "quote": "Bu Kullanım Koşulları, Hollanda kanunlarına tabidir ve yine Hollanda kanunları kapsamında yorumlanabilir.",
+      "notes": "Yabancı hukuk seçimi (Hollanda kanunları)."
+    },
+    {
+      "id": "G10",
+      "category": "CONTENT_LICENSE_TRANSFER",
+      "severity": "med",
+      "para_id": "P048",
+      "quote": "Netflix, anketlere verdiğiniz yanıtlar veya web sitelerimiz ve kullanıcı arayüzlerimiz dâhil Netflix hizmetine gönderdiğiniz iletileri de kapsayacak şekilde, bize gönderebileceğiniz herhangi bir iletişimde yer alan yorumları, bilgileri, fikirleri, kavramları, değerlendirmeleri, teknikleri veya diğer materyalleri (\"Geri Bildirim\"), size herhangi bir ek tazminat vermeksizin, sizin katkınızı belirtmeksizin veya size ödeme yapmaksızın, ürünlerin geliştirilmesi, üretimi ve pazarlanması ve Netflix hizmetinin ortaya çıkarılması, değiştirilmesi veya iyileştirilmesi de dâhil olmak üzere herhangi bir amaçla dünya çapında ve süresiz olarak kullanmakta serbesttir. Ayrıca, geçerli yasaların izin verdiği ölçüde, Geri Bildirimde ve Geri Bildirimle ilgili herhangi bir “manevi hak” talebinde bulunmayacağınızı kabul edersiniz.",
+      "notes": "Geri bildirimler üzerinde bedelsiz, süresiz, dünya çapında kullanım hakkı ve manevi hak feragati."
+    },
+    {
+      "id": "G11",
+      "category": "UNILATERAL_CHANGE",
+      "severity": "med",
+      "para_id": "P051",
+      "quote": "Bu Kullanım Koşullarını zaman zaman değiştirebiliriz. Somut değişiklikler olması durumunda, bu değişiklikler sizin için geçerli olmadan en az bir ay önce sizi bilgilendireceğiz. Değişiklikleri kabul etmek istemiyorsanız değişiklikler yürürlüğe girmeden önce hesabınızı sonlandırabilirsiniz. Sizinle anlaşmamızı, ilişkili haklarımız ve yükümlülüklerimiz dâhil olmak üzere, herhangi bir zamanda bir başka tarafa devir veya temlik edebiliriz ve böyle bir devir veya temlikle ilişkili olarak bizimle iş birliğinde bulunmayı kabul etmiş sayılırsınız.",
+      "notes": "Kullanım koşullarının tek taraflı değiştirilmesi ve sözleşmenin başka tarafa devredilebilmesi."
+    }
+  ]
+}

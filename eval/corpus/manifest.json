@@ -1,0 +1,65 @@
+[
+  {
+    "id": "01-spotify-us-en",
+    "file": "01-spotify-us-en.html",
+    "url": "https://www.spotify.com/us/legal/end-user-agreement/",
+    "language": "en",
+    "label": "Spotify Terms and Conditions of Use (US)",
+    "capturedAt": "2026-12-18T18:05:56.769958+00:00",
+    "bytes": 188673
+  },
+  {
+    "id": "02-netflix-us-en",
+    "file": "02-netflix-us-en.html",
+    "url": "https://help.netflix.com/legal/termsofuse",
+    "language": "en",
+    "label": "Netflix Terms of Use (US)",
+    "capturedAt": "2026-12-18T18:05:56.769958+00:00",
+    "bytes": 62784
+  },
+  {
+    "id": "03-github-tos-en",
+    "file": "03-github-tos-en.html",
+    "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "language": "en",
+    "label": "GitHub Terms of Service",
+    "capturedAt": "2026-12-18T18:05:56.769958+00:00",
+    "bytes": 376520
+  },
+  {
+    "id": "04-getir-tr",
+    "file": "04-getir-tr.html",
+    "url": "https://getir.com/yardim/kullanim-kosullari/",
+    "language": "tr",
+    "label": "Getir Kullanım Koşulları (TR)",
+    "capturedAt": "2026-12-18T18:05:56.769958+00:00",
+    "bytes": 212704
+  },
+  {
+    "id": "05-netflix-tr",
+    "file": "05-netflix-tr.html",
+    "url": "https://help.netflix.com/tr/legal/termsofuse",
+    "language": "tr",
+    "label": "Netflix Kullanım Koşulları (TR)",
+    "capturedAt": "2026-12-18T18:05:56.769958+00:00",
+    "bytes": 70109
+  },
+  {
+    "id": "06-spotify-eg-ar",
+    "file": "06-spotify-eg-ar.html",
+    "url": "https://www.spotify.com/eg-ar/legal/end-user-agreement/",
+    "language": "ar",
+    "label": "Spotify شروط وأحكام الاستخدام (EG-AR)",
+    "capturedAt": "2026-12-18T18:05:56.769958+00:00",
+    "bytes": 225061
+  },
+  {
+    "id": "07-wikimedia-ar",
+    "file": "07-wikimedia-ar.html",
+    "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ar",
+    "language": "ar",
+    "label": "Wikimedia شروط الاستخدام (AR)",
+    "capturedAt": "2026-12-18T18:05:56.769958+00:00",
+    "bytes": 181382
+  }
+]

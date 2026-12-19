@@ -1,0 +1,113 @@
+{
+  "docId": "03-github-tos-en",
+  "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+  "language": "en",
+  "annotator": "Yahya Ali Ahmed",
+  "annotatedAt": "2026-12-19",
+  "clauses": [
+    {
+      "id": "G01",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "med",
+      "para_id": "P141",
+      "quote": "GitHub cannot and will not be liable for any loss or damage from your failure to comply with this security obligation.",
+      "notes": "Disclaimer of liability for account security loss or damage."
+    },
+    {
+      "id": "G02",
+      "category": "CONTENT_LICENSE_TRANSFER",
+      "severity": "high",
+      "para_id": "P161",
+      "quote": "You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates.",
+      "notes": "Broad license granting GitHub and Microsoft/Affiliates rights to train AI/ML models on user content."
+    },
+    {
+      "id": "G03",
+      "category": "CONTENT_LICENSE_TRANSFER",
+      "severity": "med",
+      "para_id": "P169",
+      "quote": "However, you waive these rights and agree not to assert them against us or our Affiliates, to enable GitHub and our Affiliates to reasonably exercise the rights granted in Section D.4, but not otherwise.",
+      "notes": "Waiver of moral rights against GitHub and Affiliates."
+    },
+    {
+      "id": "G04",
+      "category": "DATA_SHARING_SALE",
+      "severity": "high",
+      "para_id": "P191",
+      "quote": "If you provide your private repository content as Input to AI Features, we may use that Input to provide, develop, train, and improve the Service, including AI Features.",
+      "notes": "Use of private repository content submitted to AI features for model training unless opted out."
+    },
+    {
+      "id": "G05",
+      "category": "DATA_SHARING_SALE",
+      "severity": "high",
+      "para_id": "P222",
+      "quote": "You also grant GitHub and its Affiliates a license to collect and use your Inputs and Outputs to develop, train and improve artificial intelligence and machine learning models and technologies including those that power AI Features, unless (a) you opt out through your account settings, or (b) your use of the Service is governed by a GitHub Customer Agreement or volume licensing agreement.",
+      "notes": "Opt-out collection and affiliate sharing of AI Inputs/Outputs for model training."
+    },
+    {
+      "id": "G06",
+      "category": "CONTENT_LICENSE_TRANSFER",
+      "severity": "med",
+      "para_id": "P241",
+      "quote": "you acknowledge and agree that GitHub will have a royalty-free, fully paid-up, worldwide, transferable, sub-licensable, irrevocable and perpetual license to implement, use, modify, commercially exploit and/or incorporate the Feedback into our products, services, and documentation.",
+      "notes": "Irrevocable perpetual commercial license over Beta Preview feedback."
+    },
+    {
+      "id": "G07",
+      "category": "CANCELLATION_DIFFICULTY",
+      "severity": "high",
+      "para_id": "P252",
+      "quote": "For monthly or yearly payment plans, the Service is billed in advance on a monthly or yearly basis respectively and is non-refundable. There will be no refunds or credits for partial months of service, downgrade refunds, or refunds for months unused with an open Account; however, the service will remain active for the length of the paid billing period. In order to treat everyone equally, no exceptions will be made.",
+      "notes": "Strict no-refund policy with no partial-month or downgrade refunds."
+    },
+    {
+      "id": "G08",
+      "category": "FEES_PENALTIES",
+      "severity": "high",
+      "para_id": "P254",
+      "quote": "If User fails to pay any fees on time, GitHub reserves the right, in addition to taking any other action at law or equity, to (i) charge interest on past due amounts at 1.0% per month or the highest interest rate allowed by law, whichever is less, and to charge all expenses of recovery, and (ii) terminate the applicable order form.",
+      "notes": "1% monthly late payment interest plus collection expenses."
+    },
+    {
+      "id": "G09",
+      "category": "ARBITRARY_TERMINATION",
+      "severity": "high",
+      "para_id": "P268",
+      "quote": "GitHub has the right to suspend or terminate your access to all or any part of the Website at any time, with or without cause, with or without notice, effective immediately. GitHub reserves the right to refuse service to anyone for any reason at any time.",
+      "notes": "Immediate suspension or termination with or without cause or notice."
+    },
+    {
+      "id": "G10",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "high",
+      "para_id": "P281",
+      "quote": "GitHub provides the Website and the Service “as is” and “as available,” without warranty of any kind. Without limiting this, we expressly disclaim all warranties, whether express, implied or statutory, regarding the Website and the Service including without limitation any warranty of merchantability, fitness for a particular purpose, title, security, accuracy and non-infringement.",
+      "notes": "Broad AS IS / AS AVAILABLE disclaimer of all warranties."
+    },
+    {
+      "id": "G11",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "high",
+      "para_id": "P285",
+      "quote": "You understand and agree that we will not be liable to you or any third party for any loss of profits, use, goodwill, or data, or for any incidental, indirect, special, consequential or exemplary damages, however arising, that result from",
+      "notes": "Broad exclusion of liability for data loss and indirect/consequential damages."
+    },
+    {
+      "id": "G12",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "high",
+      "para_id": "P298",
+      "quote": "You agree to indemnify us, defend us, and hold us harmless from and against any and all claims, liabilities, and expenses, including attorneys’ fees, arising out of your use of the Website and the Service, including but not limited to your violation of this Agreement",
+      "notes": "Broad user indemnification and defense obligation including attorneys' fees."
+    },
+    {
+      "id": "G13",
+      "category": "UNILATERAL_CHANGE",
+      "severity": "high",
+      "para_id": "P301",
+      "quote": "We reserve the right, at our sole discretion, to amend these Terms of Service at any time and will update these Terms of Service in the event of any such amendments. We will notify our Users of material changes to this Agreement, such as price increases, at least 30 days prior to the change taking effect by posting a notice on our Website or sending email to the primary email address specified in your GitHub account. Customer's continued use of the Service after those 30 days constitutes agreement to those revisions of this Agreement.",
+      "notes": "Sole-discretion unilateral amendment of Terms deemed accepted by continued use."
+    }
+  ]
+}

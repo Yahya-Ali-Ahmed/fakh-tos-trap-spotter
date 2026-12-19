@@ -1,0 +1,129 @@
+{
+  "docId": "06-spotify-eg-ar",
+  "url": "https://www.spotify.com/eg-ar/legal/end-user-agreement/",
+  "language": "ar",
+  "annotator": "Yahya Ali Ahmed",
+  "annotatedAt": "2026-12-19",
+  "clauses": [
+    {
+      "id": "G01",
+      "category": "UNILATERAL_CHANGE",
+      "severity": "med",
+      "para_id": "P046",
+      "quote": "إننا نسعى إلى تطوير خدماتنا وتحسينها باستمرار، ويجوز أن نعدّل تقديم خدمة Spotify، بالكامل أو جزء منها، أو نعلّقها أو نوقفها (بشكل دائم أو مؤقت) (بما في ذلك وظائف وميزات وخطط اشتراك وعروض ترويجية معيّنة).",
+      "notes": "Hizmetin tamamını veya bir kısmını tek taraflı değiştirme, askıya alma veya durdurma hakkı."
+    },
+    {
+      "id": "G02",
+      "category": "UNILATERAL_CHANGE",
+      "severity": "high",
+      "para_id": "P070",
+      "quote": "يحق لشركة Spotify -من وقت إلى آخر- تغيير السعر للاشتراكات المدفوعة، بما في ذلك رسوم الاشتراك المتكررة أو الفترة المدفوعة مقدمًا (للفترات التي لم تُدفع بعدُ) أو الرموز، من وقت إلى آخر وسنرسل إليك أي تغييرات في الأسعار مقدمًا وبإشعار معقول. سندخل تغييرات الأسعار حيّز التنفيذ في بداية فترة الاشتراك التي تلي تاريخ تغيير الأسعار. وفق القانون المعمول به، من خلال متابعتك استخدام خدمة Spotify بعد تطبيق تغيير الأسعار، فإنك تُعد موافقًا على السعر الجديد.",
+      "notes": "Ücretli abonelik fiyatlarında tek taraflı artış; kullanıma devam yeni fiyatı kabul sayılır."
+    },
+    {
+      "id": "G03",
+      "category": "AUTO_RENEWAL",
+      "severity": "high",
+      "para_id": "P074",
+      "quote": "ستستمر الاشتراكات المدفوعة إلى أجل غير مسمى حتى تُلغى ما لم يُذكر خلاف ذلك (على سبيل المثال، إذا كنت قد اشتركت لفترة مسبقة الدفع). وستُحاسب بشكل متكرر في اليوم الأول من كل فترة فوترة وستدفع وتصرح لنا (أو الجهة الخارجية المعنية، إذا اشتركت من خلال جهة خارجية) بخصم رسم الاشتراك المنطبق في ذلك الوقت من طريقة الدفع التي تستخدمها.",
+      "notes": "İptal edilene kadar süresiz devam eden otomatik yenileme ve periyodik tahsilat."
+    },
+    {
+      "id": "G04",
+      "category": "CANCELLATION_DIFFICULTY",
+      "severity": "med",
+      "para_id": "P075",
+      "quote": "إننا لا نقدم مبالغ مستردة أو أرصدة لأي فترات اشتراك جزئية، باستثناء ما تنص عليه هذه الشروط صراحة.",
+      "notes": "Kısmi abonelik dönemleri için para iadesi veya kredi yapılmaması."
+    },
+    {
+      "id": "G05",
+      "category": "ARBITRARY_TERMINATION",
+      "severity": "med",
+      "para_id": "P077",
+      "quote": "إضافةً إلى أي حقوق أخرى قد تكون لدينا بموجب هذه الشروط، وبغض النظر عما تنص عليه، نحتفظ بالحق في إنهاء اشتراك مدفوع في أي وقت، بعد ما لا يقل عن 14 يومًا من إرسال إشعار إليك.",
+      "notes": "Ücretli aboneliğin 14 gün bildirimle herhangi bir zamanda sonlandırılması hakkı."
+    },
+    {
+      "id": "G06",
+      "category": "CANCELLATION_DIFFICULTY",
+      "severity": "high",
+      "para_id": "P079",
+      "quote": "وفي حال لم تلغِ الاشتراك المدفوع قبل انتهاء الفترة التجريبية، فإنك تفقد حقك في الانسحاب وتخوِّل حينئذٍ Spotify بتحميلك السعر المتفق عليه تلقائيًا شهريًا حتى تلغي الاشتراك المدفوع.",
+      "notes": "Deneme süresi sonunda cayma hakkının kaybı ve otomatik aylık ücretlendirme."
+    },
+    {
+      "id": "G07",
+      "category": "CONTENT_LICENSE_TRANSFER",
+      "severity": "high",
+      "para_id": "P102",
+      "quote": "وعليه، فإنك تمنح بموجبه Spotify ترخيصًا غير حصري وقابلاً للتحويل وقابلاً للترخيص من الباطن وخاليًا من حقوق الامتياز ومدفوعًا بالكامل وغير قابل للنقض وعالميًا بإعادة إنتاج أي محتوى مستخدم خاص بك يتعلق بالخدمة من خلال أي وسيط وإتاحته وتنفيذه وعرضه وترجمته وتعديله وإنشاء أعمال مشتقة منه وتوزيعه واستخدامه بوسيلة أخرى",
+      "notes": "Kullanıcı içeriği üzerinde geri alınamaz, devredilebilir, telifsiz dünya çapında geniş lisans."
+    },
+    {
+      "id": "G08",
+      "category": "ARBITRARY_TERMINATION",
+      "severity": "high",
+      "para_id": "P120",
+      "quote": "يحق لشركة Spotify إنهاء هذه الشروط (ومن بينها أي شروط وأحكام إضافية مدرجة بها) أو تعليق وصولك إلى خدمة Spotify في أي وقت، إذا رأينا أنك قد انتهكت أيًا من هذه الشروط، أو إذا توقفنا عن تقديم خدمة Spotify أو أي مكون مادي منها بموجب إرسال إشعار معقول سابق، أو حسبما نرى أنه ضروري للامتثال للقانون المعمول به. وفي حال قمت أنت أو Spotify بإنهاء هذه الشروط، أو إذا علّقت Spotify وصولك إلى خدمة Spotify، فإنك توافق على ألا تتحمّل Spotify، بموجب القوانين المعمول بها، أي مسؤولية أو مساءلة تجاهك، ولن تردّ Spotify أي مبالغ سبق أن دفعتها بالفعل (باستثناء ما هو منصوص عليه صراحةً في هذه الشروط).",
+      "notes": "Tek taraflı fesih/askıya alma, sıfır sorumluluk ve ödenen ücretlerin iade edilmemesi."
+    },
+    {
+      "id": "G09",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "high",
+      "para_id": "P124",
+      "quote": "تُقدّم خدمة Spotify \"كما هي\" و\"حسب التوفر\"، دون أي ضمانات من أي نوع، سواء أكانت صريحة أم ضمنية أم قانونية.",
+      "notes": "Hizmetin olduğu gibi sunulması ve tüm garantilerin reddi."
+    },
+    {
+      "id": "G10",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "high",
+      "para_id": "P127",
+      "quote": "لن تتحمّل Spotify أو مسؤولوها أو المساهمون فيها أو موظفوها أو وكلاؤها أو مديروها أو شركاتها التابعة أو فروعها أو ورثتها أو المُتنازل لهم عنها أو مورّدوها أو المرخّص لهم فيها -في أي حال من الأحوال- المسؤولية عن (1) أي خسائر غير مباشرة أو خاصة أو عَرَضية أو تأديبية أو رادعة أو تبعية؛ (2) أو أي خسارة في الاستخدام أو البيانات أو الأعمال أو الأرباح (سواء أكانت مباشرة أم غير مباشرة)، في كل الأحوال الناشئة عن استخدام خدمة Spotify أو الأجهزة أو تطبيقات الجهات الخارجية أو محتوى تطبيقات الجهات الخارجية، أو عدم القدرة على استخدامها؛ (3) أو مسؤولية جماعية عن كل الدعاوى المتعلقة بخدمة Spotify أو تطبيقات الجهات الخارجية أو محتويات تطبيقات الجهات الخارجية التي تتجاوز (أ) المبالغ التي دفعتَها إلى Spotify خلال فترة الاثني عشر شهرًا السابقة للدعوى الأولى؛ (ب) أو 30.00 دولارًا أمريكيًا.",
+      "notes": "Dolaylı zararların dışlanması ve 12 aylık ödeme veya 30 USD tazminat üst sınırı."
+    },
+    {
+      "id": "G11",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "high",
+      "para_id": "P134",
+      "quote": "أنت توافق على تعويض Spotify وإعفائها من تحمل المسؤولية عن أي خسائر وأضرار ونفقات معقولة مباشرة متوقعة (بما في ذلك أتعاب المحاماة وتكاليفها المعقولة) التي تتعرض لها Spotify أو تتكبدها بسبب ما يأتي أو في ما يتعلق به",
+      "notes": "Kullanıcının avukatlık ücretleri dahil Spotify'ı tazmin yükümlülüğü."
+    },
+    {
+      "id": "G12",
+      "category": "JURISDICTION_LAW",
+      "severity": "med",
+      "para_id": "P137",
+      "quote": "ما لم تنص القوانين الإلزامية في بلد إقامتك على خلاف ذلك، فإن الاتفاقيات (وأي نزاعات/مطالبات غير تعاقدية تنشأ عنها أو تتعلق بها) تخضع لقوانين الولاية أو البلد المدرج أدناه، بغض النظر عن الاختيار أو تنازع مبادئ القانون.",
+      "notes": "İsveç/yabancı hukuk ve münhasır mahkeme seçimi (Bölüm 6.1)."
+    },
+    {
+      "id": "G13",
+      "category": "ARBITRATION_CLASS_WAIVER",
+      "severity": "high",
+      "para_id": "P160",
+      "quote": "حيثما يكون مسموحًا بموجب القانون المعمول به، توافق أنت وSPOTIFY على أنّه يمكن لكل طرف منكما رفع دعاوى ضدّ الآخر فقط بصفتك أو صفته الفردية وليس كمدعٍ أو فرد مجموعة في أي مجموعة مزعومة أو دعوى ممثل.",
+      "notes": "Toplu ve temsili davalardan feragat (Bölüm 6.2)."
+    },
+    {
+      "id": "G14",
+      "category": "ARBITRATION_CLASS_WAIVER",
+      "severity": "high",
+      "para_id": "P164",
+      "quote": "توافق أنت وSpotify على أن يتم تحديد أي نزاع أو دعوى أو خلاف بينك وبين Spotify ناشئ عن هذه الاتفاقيات أو متصل بأي طريقة بها أو بعلاقتك مع Spotify بصفتك مستخدمًا للخدمة (سواء أكان بناءً على عقد أم تقصير أم تشريع أم احتيال أم سوء تمثيل أم أي نظرية قانونية أخرى، وسواء أكانت الدعاوى ناشئة أثناء الاتفاقيات أم بعد انتهائها) بواسطة تحكيم فردي ملزم وإلزامي.",
+      "notes": "Bağlayıcı ve zorunlu bireysel tahkim hükmü (Bölüm 6.3.1)."
+    },
+    {
+      "id": "G15",
+      "category": "UNILATERAL_CHANGE",
+      "severity": "high",
+      "para_id": "P181",
+      "quote": "يحق لنا إجراء تغييرات على هذه الشروط (بما في ذلك أي شروط وأحكام إضافية من Spotify مدرجة بموجب الإشارة في هذه الشروط) من وقت إلى آخر من خلال إخطارك بهذه التغييرات بأي وسيلة معقولة (قبل سريانها)",
+      "notes": "Şartların tek taraflı değiştirilmesi; kullanıma devam kabul sayılır."
+    }
+  ]
+}

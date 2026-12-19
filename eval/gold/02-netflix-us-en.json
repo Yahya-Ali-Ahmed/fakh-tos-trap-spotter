@@ -1,0 +1,97 @@
+{
+  "docId": "02-netflix-us-en",
+  "url": "https://help.netflix.com/legal/termsofuse",
+  "language": "en",
+  "annotator": "Yahya Ali Ahmed",
+  "annotatedAt": "2026-12-19",
+  "clauses": [
+    {
+      "id": "G01",
+      "category": "ARBITRARY_TERMINATION",
+      "severity": "med",
+      "para_id": "P012",
+      "quote": "Offer eligibility is determined by Netflix at its sole discretion and we reserve the right to revoke an Offer and put your account on hold in the event that we determine you are not eligible.",
+      "notes": "Sole-discretion revocation of offer and putting account on hold."
+    },
+    {
+      "id": "G02",
+      "category": "ARBITRARY_TERMINATION",
+      "severity": "med",
+      "para_id": "P027",
+      "quote": "We may terminate or restrict your use of our service if you violate these Terms of Use or are engaged in illegal or fraudulent use of the service.",
+      "notes": "Termination or restriction of service access."
+    },
+    {
+      "id": "G03",
+      "category": "AUTO_RENEWAL",
+      "severity": "high",
+      "para_id": "P032",
+      "quote": "Your Netflix subscription will continue until terminated. To purchase a subscription, you will need to add one or more Payment Methods to your account. “Payment Method” means a current, valid, accepted method of payment, as may be updated from time to time, and which may include payment through your account with a third party. Unless you cancel your subscription before your billing date, you authorize us to charge the subscription fee for the next billing cycle to your Payment Method",
+      "notes": "Continuous recurring subscription with automatic payment method charging."
+    },
+    {
+      "id": "G04",
+      "category": "FEES_PENALTIES",
+      "severity": "med",
+      "para_id": "P033",
+      "quote": "You authorize us to charge any Payment Method associated with your account in case your primary Payment Method is declined or no longer available to us for payment of your subscription fee. You remain responsible for any uncollected amounts.",
+      "notes": "Fallback charging of secondary payment methods and liability for uncollected amounts."
+    },
+    {
+      "id": "G05",
+      "category": "CANCELLATION_DIFFICULTY",
+      "severity": "med",
+      "para_id": "P037",
+      "quote": "To the extent permitted by the applicable law, payments are non-refundable and we do not provide refunds or credits for any partial subscription periods or unused Netflix content.",
+      "notes": "Non-refundable payments with no partial-period refunds or credits."
+    },
+    {
+      "id": "G06",
+      "category": "UNILATERAL_CHANGE",
+      "severity": "med",
+      "para_id": "P038",
+      "quote": "We may change our subscription plans and the price of our service from time to time. We will notify you at least one month before any price changes or changes to your subscription plan will become effective.",
+      "notes": "Unilateral changes to subscription plans and pricing."
+    },
+    {
+      "id": "G07",
+      "category": "LIABILITY_LIMITATION",
+      "severity": "high",
+      "para_id": "P043",
+      "quote": "The Netflix service is provided \"as is\" and without warranty or condition. In particular, our service may not be uninterrupted or error-free. You waive all special, indirect and consequential damages against us.",
+      "notes": "AS IS disclaimer and waiver of special, indirect, and consequential damages."
+    },
+    {
+      "id": "G08",
+      "category": "ARBITRATION_CLASS_WAIVER",
+      "severity": "high",
+      "para_id": "P044",
+      "quote": "WHERE PERMITTED UNDER THE APPLICABLE LAW, YOU AND NETFLIX AGREE THAT EACH MAY BRING CLAIMS AGAINST THE OTHER ONLY IN YOUR OR ITS INDIVIDUAL CAPACITY, AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS OR REPRESENTATIVE PROCEEDING.",
+      "notes": "Explicit class and representative action waiver."
+    },
+    {
+      "id": "G09",
+      "category": "JURISDICTION_LAW",
+      "severity": "low",
+      "para_id": "P046",
+      "quote": "These Terms of Use shall be governed by and construed in accordance with the laws of the Netherlands.",
+      "notes": "Foreign governing law selection (Netherlands)."
+    },
+    {
+      "id": "G10",
+      "category": "CONTENT_LICENSE_TRANSFER",
+      "severity": "med",
+      "para_id": "P048",
+      "quote": "Netflix is free to use any comments, information, ideas, concepts, reviews, or techniques or any other material contained in any communication you may send to us (\"Feedback\"), including responses to questionnaires or through postings to the Netflix service, including our websites and user interfaces, worldwide and in perpetuity without further compensation, acknowledgement or payment to you for any purpose whatsoever including developing, manufacturing and marketing products and creating, modifying or improving the Netflix service. In addition, you agree not to enforce any \"moral rights\" in and to the Feedback, to the extent permitted by applicable law.",
+      "notes": "Perpetual worldwide uncompensated license over feedback plus moral rights waiver."
+    },
+    {
+      "id": "G11",
+      "category": "UNILATERAL_CHANGE",
+      "severity": "med",
+      "para_id": "P051",
+      "quote": "We may, from time to time, change these Terms of Use. In case of material changes, we will notify you at least one month before such changes apply to you. If you do not wish to accept the changes, you can terminate your account before they take effect. We may assign or transfer our agreement with you including our associated rights and obligations at any time and you agree to cooperate with us in connection with such an assignment or transfer.",
+      "notes": "Unilateral Terms amendment and unilateral contract assignment."
+    }
+  ]
+}
