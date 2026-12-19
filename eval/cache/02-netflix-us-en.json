@@ -1,0 +1,83 @@
+{
+  "docId": "02-netflix-us-en",
+  "model": "gemini-2.5-flash",
+  "temperature": 0,
+  "cachedAt": "2026-12-19T09:05:52.366Z",
+  "latencyMs": 6832,
+  "chunksProcessed": 2,
+  "truncatedByChunkCap": false,
+  "rawResponse": {
+    "clauses": [
+      {
+        "category": "AUTO_RENEWAL",
+        "severity": "high",
+        "quote": "Unless you cancel your subscription before your billing date, you authorize us to charge the subscription fee for the next billing cycle to your Payment Method (see \"Cancellation\" below).",
+        "para_id": "P032",
+        "explanation_tr": "Aboneliğiniz iptal edilmediği sürece otomatik olarak yenilenir ve sonraki fatura dönemi için ödeme yönteminizden ücret tahsil edilir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "ARBITRARY_TERMINATION",
+        "severity": "med",
+        "quote": "We may terminate or restrict your use of our service if you violate these Terms of Use or are engaged in illegal or fraudulent use of the service.",
+        "para_id": "P027",
+        "explanation_tr": "Şartların ihlal edilmesi veya yasa dışı/dolandırıcılık faaliyetleri şüphesi durumunda Netflix hizmete erişiminizi sonlandırabilir veya kısıtlayabilir.",
+        "confidence": 0.9
+      },
+      {
+        "category": "CANCELLATION_DIFFICULTY",
+        "severity": "med",
+        "quote": "To the extent permitted by the applicable law, payments are non-refundable and we do not provide refunds or credits for any partial subscription periods or unused Netflix content.",
+        "para_id": "P037",
+        "explanation_tr": "Kısmi dönemler veya kullanılmayan içerikler için para iadesi veya kredi yapılmaz; bu durum iptal süreçlerinde tüketicinin parasal kayıp yaşamasına neden olabilir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "UNILATERAL_CHANGE",
+        "severity": "med",
+        "quote": "We may change our subscription plans and the price of our service from time to time. We will notify you at least one month before any price changes or changes to your subscription plan will become effective.",
+        "para_id": "P038",
+        "explanation_tr": "Şirket, abonelik planlarını ve fiyatları tek taraflı olarak değiştirme hakkını saklı tutar.",
+        "confidence": 0.95
+      },
+      {
+        "category": "ARBITRATION_CLASS_WAIVER",
+        "severity": "high",
+        "quote": "YOU AND NETFLIX AGREE THAT EACH MAY BRING CLAIMS AGAINST THE OTHER ONLY IN YOUR OR ITS INDIVIDUAL CAPACITY, AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS OR REPRESENTATIVE PROCEEDING.",
+        "para_id": "P044",
+        "explanation_tr": "Tüketicilerin toplu dava (class action) açma hakkı elinden alınmakta ve bireysel yola başvurmaya zorlanmaktadır.",
+        "confidence": 0.98
+      },
+      {
+        "category": "LIABILITY_LIMITATION",
+        "severity": "med",
+        "quote": "The Netflix service is provided \"as is\" and without warranty or condition. In particular, our service may not be uninterrupted or error-free. You waive all special, indirect and consequential damages against us.",
+        "para_id": "P043",
+        "explanation_tr": "Hizmetin hatasız veya kesintisiz olacağı garanti edilmemekte ve dolaylı zararlar için şirketin sorumluluğu sınırlandırılmaktadır.",
+        "confidence": 0.95
+      },
+      {
+        "category": "JURISDICTION_LAW",
+        "severity": "med",
+        "quote": "These Terms of Use shall be governed by and construed in accordance with the laws of the Netherlands.",
+        "para_id": "P046",
+        "explanation_tr": "Sözleşme uyuşmazlıklarında Hollanda yasalarının geçerli olması, yerel tüketiciler için hukuki süreçleri zorlaştırabilir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "CONTENT_LICENSE_TRANSFER",
+        "severity": "med",
+        "quote": "Netflix is free to use any comments, information, ideas, concepts, reviews, or techniques or any other material contained in any communication you may send to us (\"Feedback\"), including responses to questionnaires or through postings to the Netflix service... worldwide and in perpetuity without further compensation",
+        "para_id": "P048",
+        "explanation_tr": "Kullanıcıların gönderdiği geri bildirim ve içerikler üzerinde şirkete dünya çapında, süresiz ve bedelsiz kullanım hakkı verilmektedir.",
+        "confidence": 0.9
+      }
+    ],
+    "uncertainties": [],
+    "injection_suspected": false
+  },
+  "rawTextResponses": [
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"AUTO_RENEWAL\",\n      \"severity\": \"high\",\n      \"quote\": \"Unless you cancel your subscription before your billing date, you authorize us to charge the subscription fee for the next billing cycle to your Payment Method (see \\\"Cancellation\\\" below).\",\n      \"para_id\": \"P032\",\n      \"explanation_tr\": \"Aboneliğiniz iptal edilmediği sürece otomatik olarak yenilenir ve sonraki fatura dönemi için ödeme yönteminizden ücret tahsil edilir.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"ARBITRARY_TERMINATION\",\n      \"severity\": \"med\",\n      \"quote\": \"We may terminate or restrict your use of our service if you violate these Terms of Use or are engaged in illegal or fraudulent use of the service.\",\n      \"para_id\": \"P027\",\n      \"explanation_tr\": \"Şartların ihlal edilmesi veya yasa dışı/dolandırıcılık faaliyetleri şüphesi durumunda Netflix hizmete erişiminizi sonlandırabilir veya kısıtlayabilir.\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}",
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"CANCELLATION_DIFFICULTY\",\n      \"severity\": \"med\",\n      \"quote\": \"To the extent permitted by the applicable law, payments are non-refundable and we do not provide refunds or credits for any partial subscription periods or unused Netflix content.\",\n      \"para_id\": \"P037\",\n      \"explanation_tr\": \"Kısmi dönemler veya kullanılmayan içerikler için para iadesi veya kredi yapılmaz; bu durum iptal süreçlerinde tüketicinin parasal kayıp yaşamasına neden olabilir.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"UNILATERAL_CHANGE\",\n      \"severity\": \"med\",\n      \"quote\": \"We may change our subscription plans and the price of our service from time to time. We will notify you at least one month before any price changes or changes to your subscription plan will become effective.\",\n      \"para_id\": \"P038\",\n      \"explanation_tr\": \"Şirket, abonelik planlarını ve fiyatları tek taraflı olarak değiştirme hakkını saklı tutar.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"ARBITRATION_CLASS_WAIVER\",\n      \"severity\": \"high\",\n      \"quote\": \"YOU AND NETFLIX AGREE THAT EACH MAY BRING CLAIMS AGAINST THE OTHER ONLY IN YOUR OR ITS INDIVIDUAL CAPACITY, AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS OR REPRESENTATIVE PROCEEDING.\",\n      \"para_id\": \"P044\",\n      \"explanation_tr\": \"Tüketicilerin toplu dava (class action) açma hakkı elinden alınmakta ve bireysel yola başvurmaya zorlanmaktadır.\",\n      \"confidence\": 0.98\n    },\n    {\n      \"category\": \"LIABILITY_LIMITATION\",\n      \"severity\": \"med\",\n      \"quote\": \"The Netflix service is provided \\\"as is\\\" and without warranty or condition. In particular, our service may not be uninterrupted or error-free. You waive all special, indirect and consequential damages against us.\",\n      \"para_id\": \"P043\",\n      \"explanation_tr\": \"Hizmetin hatasız veya kesintisiz olacağı garanti edilmemekte ve dolaylı zararlar için şirketin sorumluluğu sınırlandırılmaktadır.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"JURISDICTION_LAW\",\n      \"severity\": \"med\",\n      \"quote\": \"These Terms of Use shall be governed by and construed in accordance with the laws of the Netherlands.\",\n      \"para_id\": \"P046\",\n      \"explanation_tr\": \"Sözleşme uyuşmazlıklarında Hollanda yasalarının geçerli olması, yerel tüketiciler için hukuki süreçleri zorlaştırabilir.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"CONTENT_LICENSE_TRANSFER\",\n      \"severity\": \"med\",\n      \"quote\": \"Netflix is free to use any comments, information, ideas, concepts, reviews, or techniques or any other material contained in any communication you may send to us (\\\"Feedback\\\"), including responses to questionnaires or through postings to the Netflix service... worldwide and in perpetuity without further compensation\",\n      \"para_id\": \"P048\",\n      \"explanation_tr\": \"Kullanıcıların gönderdiği geri bildirim ve içerikler üzerinde şirkete dünya çapında, süresiz ve bedelsiz kullanım hakkı verilmektedir.\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}"
+  ]
+}

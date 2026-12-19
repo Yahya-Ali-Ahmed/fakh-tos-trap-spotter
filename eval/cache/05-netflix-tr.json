@@ -1,0 +1,93 @@
+{
+  "docId": "05-netflix-tr",
+  "model": "gemini-2.5-flash",
+  "temperature": 0,
+  "cachedAt": "2026-12-19T09:06:38.038Z",
+  "latencyMs": 11039,
+  "chunksProcessed": 2,
+  "truncatedByChunkCap": false,
+  "rawResponse": {
+    "clauses": [
+      {
+        "category": "AUTO_RENEWAL",
+        "severity": "high",
+        "quote": "Aboneliğinizi fatura kesim tarihinden önce iptal etmediğiniz sürece, tarafımıza bir sonraki faturalama döneminin abonelik ücretini Ödeme Yöntemi üzerinden tahsil etme yetkisi vermiş olursunuz (bkz. aşağıdaki “Üyelik İptali” bölümü).",
+        "para_id": "P032",
+        "explanation_tr": "Kullanıcı aboneliğini iptal etmediği sürece aboneliğin otomatik olarak yenileneceği ve ödeme yönteminden ücret tahsil edileceği belirtilmektedir.",
+        "confidence": 1
+      },
+      {
+        "category": "UNILATERAL_CHANGE",
+        "severity": "med",
+        "quote": "Teklif kriterleri tamamen Netflix'in takdirine bağlı olarak belirlenir ve kriterlere uymadığınızın saptanması hâlinde bir Teklifi iptal etme ve hesabınızı askıya alma hakkımız saklıdır.",
+        "para_id": "P012",
+        "explanation_tr": "Şirket, tek taraflı takdir yetkisine dayanarak teklifleri iptal etme ve hesapları askıya alma hakkını saklı tutmaktadır.",
+        "confidence": 0.9
+      },
+      {
+        "category": "CONTENT_LICENSE_TRANSFER",
+        "severity": "med",
+        "quote": "Yukarıda belirtilenler haricinde, size hiçbir hak, unvan veya menfaat devredilmeyecektir.",
+        "para_id": "P017",
+        "explanation_tr": "Kullanıcılara hizmete erişim dışında herhangi bir hak, mülkiyet veya menfaat devredilmediği açıkça sınırlanmaktadır.",
+        "confidence": 0.9
+      },
+      {
+        "category": "AUTO_RENEWAL",
+        "severity": "high",
+        "quote": "Ödeme yöntemi geçerlilik tarihinin sona ermesi, yeterli bakiye olmaması veya başka nedenlerden dolayı ödemenin başarıyla gerçekleşmemesi ve aboneliğinizi iptal etmemeniz hâlinde, abonelik ücretini geçerli bir Ödeme Yönteminden tahsil edinceye kadar hizmetimize erişiminizi askıya alabiliriz.",
+        "para_id": "P033",
+        "explanation_tr": "Aboneliğin otomatik olarak yenilenmeye devam edeceğini ve ödeme alınana kadar erişimin askıya alınabileceğini, ödeme başarısız olsa bile iptal edilmediği sürece borcun süreceğini belirtir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "UNILATERAL_CHANGE",
+        "severity": "med",
+        "quote": "Abonelik planımızda ve hizmetimizin ücretinde zaman zaman değişiklik yapabiliriz. Herhangi bir ücret değişikliğinin veya abonelik planınızdaki değişikliklerin yürürlüğe girmesinden en az bir ay önce sizi bilgilendireceğiz.",
+        "para_id": "P038",
+        "explanation_tr": "Şirketin tek taraflı olarak abonelik ücretlerinde ve planlarında değişiklik yapabileceği, tüketicinin tek seçeneğinin ise kabul etmeyip iptal etmek olduğu belirtilmektedir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "LIABILITY_LIMITATION",
+        "severity": "high",
+        "quote": "Netflix hizmeti \"olduğu gibi\" ve taahhüt ya da koşul olmaksızın sunulmaktadır. Özellikle belirtmek gerekirse, hizmetimiz kesintisiz veya hatasız olmayabilir. Tarafımıza karşı tüm özel, dolaylı ya da bağlı hasarlardan feragat etmiş sayılırsınız.",
+        "para_id": "P043",
+        "explanation_tr": "Şirket, hizmetin hatasız olacağını garanti etmemekte ve yaşanabilecek dolaylı zararlar için sorumluluk kabul etmeyerek tüketicinin haklarını sınırlamaktadır.",
+        "confidence": 0.95
+      },
+      {
+        "category": "ARBITRATION_CLASS_WAIVER",
+        "severity": "high",
+        "quote": "İLGİLİ KANUN KAPSAMINDA İZİN VERİLDİĞİ HÂLLERDE, NETFLIX VE SİZ, YALNIZCA BİREYSEL OLARAK BİRBİRİNİZE KARŞI TALEPTE BULUNABİLECEĞİNİZİ VE HERHANGİ BİR TOPLU YA DA TEMSİLÎ DAVANIN DAVACISI YA DA TOPLULUK ÜYESİ OLARAK TALEPTE BULUNAMAYACAĞINIZI KABUL ETMİŞ SAYILIRSINIZ.",
+        "para_id": "P044",
+        "explanation_tr": "Tüketicilerin toplu dava açma hakkından feragat ettiği ve yalnızca bireysel olarak hak arayabileceği kuralı getirilmektedir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "JURISDICTION_LAW",
+        "severity": "med",
+        "quote": "Bu Kullanım Koşulları, Hollanda kanunlarına tabidir ve yine Hollanda kanunları kapsamında yorumlanabilir.",
+        "para_id": "P046",
+        "explanation_tr": "Sözleşme uyuşmazlıklarında yabancı bir ülkenin (Hollanda) kanunlarının geçerli olacağı belirtilmektedir.",
+        "confidence": 0.9
+      },
+      {
+        "category": "CONTENT_LICENSE_TRANSFER",
+        "severity": "med",
+        "quote": "Netflix, anketlere verdiğiniz yanıtlar veya web sitelerimiz ve kullanıcı arayüzlerimiz dâhil Netflix hizmetine gönderdiğiniz iletileri de kapsayacak şekilde, bize gönderebileceğiniz herhangi bir iletişimde yer alan yorumları, bilgileri, fikirleri, kavramları, değerlendirmeleri, teknikleri veya diğer materyalleri (\"Geri Bildirim\"), size herhangi bir ek tazminat vermeksizin, sizin katkınızı belirtmeksizin veya size ödeme yapmaksızın, ürünlerin geliştirilmesi, üretimi ve pazarlanması ve Netflix hizmetinin ortaya çıkarılması, değiştirilmesi veya iyileştirilmesi de dâhil olmak üzere herhangi bir amaçla dünya çapında ve süresiz olarak kullanmakta serbesttir.",
+        "para_id": "P048",
+        "explanation_tr": "Kullanıcıların gönderdiği geri bildirim ve fikirlerin şirkete ücretsiz ve süresiz olarak devredildiği, kullanıcının bu materyaller üzerinde hak iddia edemeyeceği ifade edilmektedir.",
+        "confidence": 0.9
+      }
+    ],
+    "uncertainties": [
+      "Belge metni eksik olduğundan iptal süreci ve diğer olası maddeler tam olarak incelenememiştir."
+    ],
+    "injection_suspected": false
+  },
+  "rawTextResponses": [
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"AUTO_RENEWAL\",\n      \"severity\": \"high\",\n      \"quote\": \"Aboneliğinizi fatura kesim tarihinden önce iptal etmediğiniz sürece, tarafımıza bir sonraki faturalama döneminin abonelik ücretini Ödeme Yöntemi üzerinden tahsil etme yetkisi vermiş olursunuz (bkz. aşağıdaki “Üyelik İptali” bölümü).\",\n      \"para_id\": \"P032\",\n      \"explanation_tr\": \"Kullanıcı aboneliğini iptal etmediği sürece aboneliğin otomatik olarak yenileneceği ve ödeme yönteminden ücret tahsil edileceği belirtilmektedir.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"UNILATERAL_CHANGE\",\n      \"severity\": \"med\",\n      \"quote\": \"Teklif kriterleri tamamen Netflix'in takdirine bağlı olarak belirlenir ve kriterlere uymadığınızın saptanması hâlinde bir Teklifi iptal etme ve hesabınızı askıya alma hakkımız saklıdır.\",\n      \"para_id\": \"P012\",\n      \"explanation_tr\": \"Şirket, tek taraflı takdir yetkisine dayanarak teklifleri iptal etme ve hesapları askıya alma hakkını saklı tutmaktadır.\",\n      \"confidence\": 0.9\n    },\n    {\n      \"category\": \"CONTENT_LICENSE_TRANSFER\",\n      \"severity\": \"med\",\n      \"quote\": \"Yukarıda belirtilenler haricinde, size hiçbir hak, unvan veya menfaat devredilmeyecektir.\",\n      \"para_id\": \"P017\",\n      \"explanation_tr\": \"Kullanıcılara hizmete erişim dışında herhangi bir hak, mülkiyet veya menfaat devredilmediği açıkça sınırlanmaktadır.\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"uncertainties\": [\n    \"Belge metni eksik olduğundan iptal süreci ve diğer olası maddeler tam olarak incelenememiştir.\"\n  ],\n  \"injection_suspected\": false\n}",
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"AUTO_RENEWAL\",\n      \"severity\": \"high\",\n      \"quote\": \"Ödeme yöntemi geçerlilik tarihinin sona ermesi, yeterli bakiye olmaması veya başka nedenlerden dolayı ödemenin başarıyla gerçekleşmemesi ve aboneliğinizi iptal etmemeniz hâlinde, abonelik ücretini geçerli bir Ödeme Yönteminden tahsil edinceye kadar hizmetimize erişiminizi askıya alabiliriz.\",\n      \"para_id\": \"P033\",\n      \"explanation_tr\": \"Aboneliğin otomatik olarak yenilenmeye devam edeceğini ve ödeme alınana kadar erişimin askıya alınabileceğini, ödeme başarısız olsa bile iptal edilmediği sürece borcun süreceğini belirtir.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"UNILATERAL_CHANGE\",\n      \"severity\": \"med\",\n      \"quote\": \"Abonelik planımızda ve hizmetimizin ücretinde zaman zaman değişiklik yapabiliriz. Herhangi bir ücret değişikliğinin veya abonelik planınızdaki değişikliklerin yürürlüğe girmesinden en az bir ay önce sizi bilgilendireceğiz.\",\n      \"para_id\": \"P038\",\n      \"explanation_tr\": \"Şirketin tek taraflı olarak abonelik ücretlerinde ve planlarında değişiklik yapabileceği, tüketicinin tek seçeneğinin ise kabul etmeyip iptal etmek olduğu belirtilmektedir.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"LIABILITY_LIMITATION\",\n      \"severity\": \"high\",\n      \"quote\": \"Netflix hizmeti \\\"olduğu gibi\\\" ve taahhüt ya da koşul olmaksızın sunulmaktadır. Özellikle belirtmek gerekirse, hizmetimiz kesintisiz veya hatasız olmayabilir. Tarafımıza karşı tüm özel, dolaylı ya da bağlı hasarlardan feragat etmiş sayılırsınız.\",\n      \"para_id\": \"P043\",\n      \"explanation_tr\": \"Şirket, hizmetin hatasız olacağını garanti etmemekte ve yaşanabilecek dolaylı zararlar için sorumluluk kabul etmeyerek tüketicinin haklarını sınırlamaktadır.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"ARBITRATION_CLASS_WAIVER\",\n      \"severity\": \"high\",\n      \"quote\": \"İLGİLİ KANUN KAPSAMINDA İZİN VERİLDİĞİ HÂLLERDE, NETFLIX VE SİZ, YALNIZCA BİREYSEL OLARAK BİRBİRİNİZE KARŞI TALEPTE BULUNABİLECEĞİNİZİ VE HERHANGİ BİR TOPLU YA DA TEMSİLÎ DAVANIN DAVACISI YA DA TOPLULUK ÜYESİ OLARAK TALEPTE BULUNAMAYACAĞINIZI KABUL ETMİŞ SAYILIRSINIZ.\",\n      \"para_id\": \"P044\",\n      \"explanation_tr\": \"Tüketicilerin toplu dava açma hakkından feragat ettiği ve yalnızca bireysel olarak hak arayabileceği kuralı getirilmektedir.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"JURISDICTION_LAW\",\n      \"severity\": \"med\",\n      \"quote\": \"Bu Kullanım Koşulları, Hollanda kanunlarına tabidir ve yine Hollanda kanunları kapsamında yorumlanabilir.\",\n      \"para_id\": \"P046\",\n      \"explanation_tr\": \"Sözleşme uyuşmazlıklarında yabancı bir ülkenin (Hollanda) kanunlarının geçerli olacağı belirtilmektedir.\",\n      \"confidence\": 0.9\n    },\n    {\n      \"category\": \"CONTENT_LICENSE_TRANSFER\",\n      \"severity\": \"med\",\n      \"quote\": \"Netflix, anketlere verdiğiniz yanıtlar veya web sitelerimiz ve kullanıcı arayüzlerimiz dâhil Netflix hizmetine gönderdiğiniz iletileri de kapsayacak şekilde, bize gönderebileceğiniz herhangi bir iletişimde yer alan yorumları, bilgileri, fikirleri, kavramları, değerlendirmeleri, teknikleri veya diğer materyalleri (\\\"Geri Bildirim\\\"), size herhangi bir ek tazminat vermeksizin, sizin katkınızı belirtmeksizin veya size ödeme yapmaksızın, ürünlerin geliştirilmesi, üretimi ve pazarlanması ve Netflix hizmetinin ortaya çıkarılması, değiştirilmesi veya iyileştirilmesi de dâhil olmak üzere herhangi bir amaçla dünya çapında ve süresiz olarak kullanmakta serbesttir.\",\n      \"para_id\": \"P048\",\n      \"explanation_tr\": \"Kullanıcıların gönderdiği geri bildirim ve fikirlerin şirkete ücretsiz ve süresiz olarak devredildiği, kullanıcının bu materyaller üzerinde hak iddia edemeyeceği ifade edilmektedir.\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}"
+  ]
+}

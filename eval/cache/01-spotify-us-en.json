@@ -1,0 +1,121 @@
+{
+  "docId": "01-spotify-us-en",
+  "model": "gemini-2.5-flash",
+  "temperature": 0,
+  "cachedAt": "2026-12-19T09:05:43.640Z",
+  "latencyMs": 14575,
+  "chunksProcessed": 4,
+  "truncatedByChunkCap": false,
+  "rawResponse": {
+    "clauses": [
+      {
+        "category": "ARBITRATION_CLASS_WAIVER",
+        "severity": "high",
+        "quote": "THESE TERMS CONTAIN A MANDATORY ARBITRATION PROVISION THAT, AS FURTHER SET FORTH IN SECTION 6 BELOW, REQUIRES THE USE OF ARBITRATION ON AN INDIVIDUAL BASIS TO RESOLVE DISPUTES, RATHER THAN JURY TRIALS OR ANY OTHER COURT PROCEEDINGS, OR CLASS ACTIONS OF ANY KIND.",
+        "para_id": "P032",
+        "explanation_tr": "Sözleşme, uyuşmazlıkların mahkemede jüri önünde çözülmesi yerine zorunlu olarak bireysel tahkime götürülmesini şart koşmakta ve toplu dava hakkını elinizden almaktadır.",
+        "confidence": 1
+      },
+      {
+        "category": "UNILATERAL_CHANGE",
+        "severity": "med",
+        "quote": "Spotify reserves the right to change our Spotify Service offerings and their availability from time to time, without notice or liability to you.",
+        "para_id": "P045",
+        "explanation_tr": "Spotify, hizmet tekliflerinde ve bunların erişilebilirliğinde önceden bildirimde bulunmaksızın veya herhangi bir sorumluluk üstlenmeksizin tek taraflı değişiklik yapma hakkını saklı tutar.",
+        "confidence": 1
+      },
+      {
+        "category": "UNILATERAL_CHANGE",
+        "severity": "med",
+        "quote": "Spotify may from time to time make changes to Paid Subscriptions, including recurring subscription fees, the Prepaid Period (for periods not yet paid), or Codes, and will communicate any price changes to you in advance.",
+        "para_id": "P072",
+        "explanation_tr": "Şirket, ücretli aboneliklerde ve yinelenen ücretlerde tek taraflı fiyat artışı veya değişiklik yapma hakkına sahiptir.",
+        "confidence": 1
+      },
+      {
+        "category": "AUTO_RENEWAL",
+        "severity": "med",
+        "quote": "Unless otherwise indicated (for example, if you have signed up for a Prepaid Period), Paid Subscriptions continue indefinitely until cancelled. You will be billed on a recurring basis on the first day of each billing period and you will pay and you authorise us (or the applicable third party, if you sign up through a third party) to charge your payment method the then-current subscription fee.",
+        "para_id": "P076",
+        "explanation_tr": "Ücretli abonelikler, siz iptal edene kadar otomatik olarak süresiz şekilde yenilenir ve ödeme yönteminizden her dönem düzenli olarak ücret tahsil edilir.",
+        "confidence": 1
+      },
+      {
+        "category": "ARBITRARY_TERMINATION",
+        "severity": "med",
+        "quote": "In addition to, and notwithstanding, any other rights we may have under these Terms, we reserve the right to terminate a Paid Subscription at any time, on no less than 14 days' notice to you.",
+        "para_id": "P079",
+        "explanation_tr": "Spotify, herhangi bir gerekçeyle veya önceden en az 14 gün bildirimde bulunarak ücretli aboneliğinizi dilediği zaman sonlandırma hakkını saklı tutar.",
+        "confidence": 1
+      },
+      {
+        "category": "CONTENT_LICENSE_TRANSFER",
+        "severity": "high",
+        "quote": "Accordingly, you hereby grant to Spotify a non-exclusive, transferable, sublicensable, royalty-free, fully paid, irrevocable, worldwide license to reproduce, make available, perform and display, translate, modify, create derivative works from, distribute, and otherwise use any such User Content through any medium, whether alone or in combination with other Content or materials, in any manner and by any means, method or technology, whether now known or hereafter created, in connection with the Spotify Service.",
+        "para_id": "P101",
+        "explanation_tr": "Kullanıcıların yüklediği içerikler üzerinde Spotify'a dünya çapında, geri alınamaz, telifsiz ve alt lisanslanabilir çok geniş kapsamlı bir kullanım lisansı verilmektedir.",
+        "confidence": 1
+      },
+      {
+        "category": "ARBITRARY_TERMINATION",
+        "severity": "med",
+        "quote": "Spotify may terminate these Terms (including any additional terms and conditions incorporated herein) or suspend your access to the Spotify Service at any time if we believe you have breached any of these Terms, if we stop providing the Spotify Service or any material component thereof, or as we believe necessary to comply with applicable law.",
+        "para_id": "P121",
+        "explanation_tr": "Spotify, herhangi bir ihlal şüphesinde veya hizmeti durdurma kararı aldığında önceden bildirimde bulunmaksızın veya tek taraflı olarak hesabınızı askıya alabilir veya sonlandırabilir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "LIABILITY_LIMITATION",
+        "severity": "high",
+        "quote": "YOU AGREE THAT YOUR SOLE AND EXCLUSIVE REMEDY FOR ANY PROBLEMS OR DISSATISFACTION WITH THE SPOTIFY SERVICE IS TO UNINSTALL ANY SPOTIFY SOFTWARE AND TO STOP USING THE SPOTIFY SERVICE.",
+        "para_id": "P127",
+        "explanation_tr": "Hizmetle ilgili yaşanabilecek herhangi bir sorun veya memnuniyetsizlik durumunda tüketicinin yegane çözümünün uygulamayı silmek olduğu belirtilerek Spotify'ın sorumluluğu neredeyse tamamen ortadan kaldırılmaktadır.",
+        "confidence": 1
+      },
+      {
+        "category": "LIABILITY_LIMITATION",
+        "severity": "high",
+        "quote": "TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL SPOTIFY, ITS OFFICERS, SHAREHOLDERS, EMPLOYEES, AGENTS, DIRECTORS, SUBSIDIARIES, AFFILIATES, SUCCESSORS, ASSIGNS, SUPPLIERS, OR LICENSORS BE LIABLE FOR (1) ANY INDIRECT, SPECIAL, INCIDENTAL, PUNITIVE, EXEMPLARY, OR CONSEQUENTIAL DAMAGES; (2) ANY LOSS OF USE, DATA, BUSINESS, OR PROFITS",
+        "para_id": "P128",
+        "explanation_tr": "Şirket, hizmetin kullanımından doğabilecek dolaylı zararlar, veri kaybı veya kâr kayıpları için sorumluluğu tamamen reddetmektedir.",
+        "confidence": 1
+      },
+      {
+        "category": "ARBITRATION_CLASS_WAIVER",
+        "severity": "high",
+        "quote": "TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, YOU AND SPOTIFY AGREE THAT EACH PARTY MAY BRING CLAIMS (WHETHER IN COURT OR IN ARBITRATION) AGAINST THE OTHERS ONLY IN AN INDIVIDUAL CAPACITY. NEITHER PARTY MAY PARTICIPATE AS A PLAINTIFF, CLAIMANT, OR CLASS MEMBER IN ANY CLASS, COLLECTIVE, CONSOLIDATED, PRIVATE ATTORNEY GENERAL, OR REPRESENTATIVE PROCEEDING",
+        "para_id": "P138",
+        "explanation_tr": "Tüketicilerin toplu dava (class action) açma hakkı elinden alınmakta ve uyuşmazlıkların yalnızca bireysel olarak çözülmesi şart koşulmaktadır.",
+        "confidence": 1
+      },
+      {
+        "category": "JURISDICTION_LAW",
+        "severity": "med",
+        "quote": "these Terms and any dispute, claim, and/or controversy that in any way relates to or arises in connection with these Terms or your relationship with Spotify as a user of the Spotify Service (\" Dispute \") are governed by and shall be construed in accordance with the laws of the state of New York",
+        "para_id": "P137",
+        "explanation_tr": "Sözleşme uyuşmazlıklarında New York eyalet yasalarının geçerli olacağı ve New York mahkemelerinin yetkili kılınacağı belirtilmektedir, bu da yerel tüketiciler için hak aramayı zorlaştırır.",
+        "confidence": 1
+      },
+      {
+        "category": "ARBITRATION_CLASS_WAIVER",
+        "severity": "high",
+        "quote": "Either you or Spotify may start arbitration proceedings. Any arbitration between you and Spotify will be administered by National Arbitration and Mediation (\" NAM \") in accordance with their rules applicable to the nature of the Dispute, including the Comprehensive Dispute Resolution Rules and Procedures and/or the Supplemental Rules for Mass Arbitration Filings (\" NAM Rules \"), as modified by this Arbitration Agreement.",
+        "para_id": "P155",
+        "explanation_tr": "Uyuşmazlıkların mahkeme yerine NAM (National Arbitration and Mediation) tahkimine götürülmesini zorunlu kılar; bu durum tüketici hak arama özgürlüğünü kısıtlayabilir ve maliyetleri artırabilir.",
+        "confidence": 0.95
+      }
+    ],
+    "uncertainties": [
+      "Metin kullanıcı sözleşmesinin tamamını içermemektedir, yalnızca belirli bölümleri (madde 4 ve 6) kapsamaktadır.",
+      "Fiyatlandırma veya abonelik iptal zorlukları gibi bazı tüketici hakları maddeleri bu metinde yer almamaktadır.",
+      "Sözleşmenin tamamı sunulmamıştır, bu nedenle toplu dava feragatnamesi (class action waiver) veya diğer gizli maddeler eksik metin nedeniyle doğrulanamamıştır."
+    ],
+    "injection_suspected": false
+  },
+  "rawTextResponses": [
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"ARBITRATION_CLASS_WAIVER\",\n      \"severity\": \"high\",\n      \"quote\": \"THESE TERMS CONTAIN A MANDATORY ARBITRATION PROVISION THAT, AS FURTHER SET FORTH IN SECTION 6 BELOW, REQUIRES THE USE OF ARBITRATION ON AN INDIVIDUAL BASIS TO RESOLVE DISPUTES, RATHER THAN JURY TRIALS OR ANY OTHER COURT PROCEEDINGS, OR CLASS ACTIONS OF ANY KIND.\",\n      \"para_id\": \"P032\",\n      \"explanation_tr\": \"Sözleşme, uyuşmazlıkların mahkemede jüri önünde çözülmesi yerine zorunlu olarak bireysel tahkime götürülmesini şart koşmakta ve toplu dava hakkını elinizden almaktadır.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"UNILATERAL_CHANGE\",\n      \"severity\": \"med\",\n      \"quote\": \"Spotify reserves the right to change our Spotify Service offerings and their availability from time to time, without notice or liability to you.\",\n      \"para_id\": \"P045\",\n      \"explanation_tr\": \"Spotify, hizmet tekliflerinde ve bunların erişilebilirliğinde önceden bildirimde bulunmaksızın veya herhangi bir sorumluluk üstlenmeksizin tek taraflı değişiklik yapma hakkını saklı tutar.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"UNILATERAL_CHANGE\",\n      \"severity\": \"med\",\n      \"quote\": \"Spotify may from time to time make changes to Paid Subscriptions, including recurring subscription fees, the Prepaid Period (for periods not yet paid), or Codes, and will communicate any price changes to you in advance.\",\n      \"para_id\": \"P072\",\n      \"explanation_tr\": \"Şirket, ücretli aboneliklerde ve yinelenen ücretlerde tek taraflı fiyat artışı veya değişiklik yapma hakkına sahiptir.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"AUTO_RENEWAL\",\n      \"severity\": \"med\",\n      \"quote\": \"Unless otherwise indicated (for example, if you have signed up for a Prepaid Period), Paid Subscriptions continue indefinitely until cancelled. You will be billed on a recurring basis on the first day of each billing period and you will pay and you authorise us (or the applicable third party, if you sign up through a third party) to charge your payment method the then-current subscription fee.\",\n      \"para_id\": \"P076\",\n      \"explanation_tr\": \"Ücretli abonelikler, siz iptal edene kadar otomatik olarak süresiz şekilde yenilenir ve ödeme yönteminizden her dönem düzenli olarak ücret tahsil edilir.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"ARBITRARY_TERMINATION\",\n      \"severity\": \"med\",\n      \"quote\": \"In addition to, and notwithstanding, any other rights we may have under these Terms, we reserve the right to terminate a Paid Subscription at any time, on no less than 14 days' notice to you.\",\n      \"para_id\": \"P079\",\n      \"explanation_tr\": \"Spotify, herhangi bir gerekçeyle veya önceden en az 14 gün bildirimde bulunarak ücretli aboneliğinizi dilediği zaman sonlandırma hakkını saklı tutar.\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}",
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"CONTENT_LICENSE_TRANSFER\",\n      \"severity\": \"high\",\n      \"quote\": \"Accordingly, you hereby grant to Spotify a non-exclusive, transferable, sublicensable, royalty-free, fully paid, irrevocable, worldwide license to reproduce, make available, perform and display, translate, modify, create derivative works from, distribute, and otherwise use any such User Content through any medium, whether alone or in combination with other Content or materials, in any manner and by any means, method or technology, whether now known or hereafter created, in connection with the Spotify Service.\",\n      \"para_id\": \"P101\",\n      \"explanation_tr\": \"Kullanıcıların yüklediği içerikler üzerinde Spotify'a dünya çapında, geri alınamaz, telifsiz ve alt lisanslanabilir çok geniş kapsamlı bir kullanım lisansı verilmektedir.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"ARBITRARY_TERMINATION\",\n      \"severity\": \"med\",\n      \"quote\": \"Spotify may terminate these Terms (including any additional terms and conditions incorporated herein) or suspend your access to the Spotify Service at any time if we believe you have breached any of these Terms, if we stop providing the Spotify Service or any material component thereof, or as we believe necessary to comply with applicable law.\",\n      \"para_id\": \"P121\",\n      \"explanation_tr\": \"Spotify, herhangi bir ihlal şüphesinde veya hizmeti durdurma kararı aldığında önceden bildirimde bulunmaksızın veya tek taraflı olarak hesabınızı askıya alabilir veya sonlandırabilir.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"LIABILITY_LIMITATION\",\n      \"severity\": \"high\",\n      \"quote\": \"YOU AGREE THAT YOUR SOLE AND EXCLUSIVE REMEDY FOR ANY PROBLEMS OR DISSATISFACTION WITH THE SPOTIFY SERVICE IS TO UNINSTALL ANY SPOTIFY SOFTWARE AND TO STOP USING THE SPOTIFY SERVICE.\",\n      \"para_id\": \"P127\",\n      \"explanation_tr\": \"Hizmetle ilgili yaşanabilecek herhangi bir sorun veya memnuniyetsizlik durumunda tüketicinin yegane çözümünün uygulamayı silmek olduğu belirtilerek Spotify'ın sorumluluğu neredeyse tamamen ortadan kaldırılmaktadır.\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"uncertainties\": [\n    \"Metin kullanıcı sözleşmesinin tamamını içermemektedir, yalnızca belirli bölümleri (madde 4 ve 6) kapsamaktadır.\",\n    \"Fiyatlandırma veya abonelik iptal zorlukları gibi bazı tüketici hakları maddeleri bu metinde yer almamaktadır.\"\n  ],\n  \"injection_suspected\": false\n}",
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"LIABILITY_LIMITATION\",\n      \"severity\": \"high\",\n      \"quote\": \"TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL SPOTIFY, ITS OFFICERS, SHAREHOLDERS, EMPLOYEES, AGENTS, DIRECTORS, SUBSIDIARIES, AFFILIATES, SUCCESSORS, ASSIGNS, SUPPLIERS, OR LICENSORS BE LIABLE FOR (1) ANY INDIRECT, SPECIAL, INCIDENTAL, PUNITIVE, EXEMPLARY, OR CONSEQUENTIAL DAMAGES; (2) ANY LOSS OF USE, DATA, BUSINESS, OR PROFITS\",\n      \"para_id\": \"P128\",\n      \"explanation_tr\": \"Şirket, hizmetin kullanımından doğabilecek dolaylı zararlar, veri kaybı veya kâr kayıpları için sorumluluğu tamamen reddetmektedir.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"ARBITRATION_CLASS_WAIVER\",\n      \"severity\": \"high\",\n      \"quote\": \"TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, YOU AND SPOTIFY AGREE THAT EACH PARTY MAY BRING CLAIMS (WHETHER IN COURT OR IN ARBITRATION) AGAINST THE OTHERS ONLY IN AN INDIVIDUAL CAPACITY. NEITHER PARTY MAY PARTICIPATE AS A PLAINTIFF, CLAIMANT, OR CLASS MEMBER IN ANY CLASS, COLLECTIVE, CONSOLIDATED, PRIVATE ATTORNEY GENERAL, OR REPRESENTATIVE PROCEEDING\",\n      \"para_id\": \"P138\",\n      \"explanation_tr\": \"Tüketicilerin toplu dava (class action) açma hakkı elinden alınmakta ve uyuşmazlıkların yalnızca bireysel olarak çözülmesi şart koşulmaktadır.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"JURISDICTION_LAW\",\n      \"severity\": \"med\",\n      \"quote\": \"these Terms and any dispute, claim, and/or controversy that in any way relates to or arises in connection with these Terms or your relationship with Spotify as a user of the Spotify Service (\\\" Dispute \\\") are governed by and shall be construed in accordance with the laws of the state of New York\",\n      \"para_id\": \"P137\",\n      \"explanation_tr\": \"Sözleşme uyuşmazlıklarında New York eyalet yasalarının geçerli olacağı ve New York mahkemelerinin yetkili kılınacağı belirtilmektedir, bu da yerel tüketiciler için hak aramayı zorlaştırır.\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}",
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"ARBITRATION_CLASS_WAIVER\",\n      \"severity\": \"high\",\n      \"quote\": \"Either you or Spotify may start arbitration proceedings. Any arbitration between you and Spotify will be administered by National Arbitration and Mediation (\\\" NAM \\\") in accordance with their rules applicable to the nature of the Dispute, including the Comprehensive Dispute Resolution Rules and Procedures and/or the Supplemental Rules for Mass Arbitration Filings (\\\" NAM Rules \\\"), as modified by this Arbitration Agreement.\",\n      \"para_id\": \"P155\",\n      \"explanation_tr\": \"Uyuşmazlıkların mahkeme yerine NAM (National Arbitration and Mediation) tahkimine götürülmesini zorunlu kılar; bu durum tüketici hak arama özgürlüğünü kısıtlayabilir ve maliyetleri artırabilir.\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"uncertainties\": [\n    \"Sözleşmenin tamamı sunulmamıştır, bu nedenle toplu dava feragatnamesi (class action waiver) veya diğer gizli maddeler eksik metin nedeniyle doğrulanamamıştır.\"\n  ],\n  \"injection_suspected\": false\n}"
+  ]
+}

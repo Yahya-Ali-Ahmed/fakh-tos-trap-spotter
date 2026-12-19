@@ -1,0 +1,103 @@
+{
+  "docId": "03-github-tos-en",
+  "model": "gemini-2.5-flash",
+  "temperature": 0,
+  "cachedAt": "2026-12-19T09:06:18.638Z",
+  "latencyMs": 23388,
+  "chunksProcessed": 4,
+  "truncatedByChunkCap": false,
+  "rawResponse": {
+    "clauses": [
+      {
+        "category": "LIABILITY_LIMITATION",
+        "severity": "high",
+        "quote": "GitHub cannot and will not be liable for any loss or damage from your failure to comply with this security obligation.",
+        "para_id": "P141",
+        "explanation_tr": "Hesap güvenliği yükümlülüklerinin ihlalinden doğabilecek her türlü zarar ve ziyan için GitHub'ın hiçbir sorumluluk kabul etmeyeceği belirtilmektedir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "CONTENT_LICENSE_TRANSFER",
+        "severity": "high",
+        "quote": "You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates.",
+        "para_id": "P161",
+        "explanation_tr": "Kullanıcıların yüklediği içeriklerin yapay zeka ve makine öğrenimi modellerinin eğitimi için kullanılmasına geniş bir lisans verilmektedir, bu da içeriklerinizin yapay zeka sistemlerince işlenmesine rıza gösterdiğiniz anlamına gelir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "CONTENT_LICENSE_TRANSFER",
+        "severity": "med",
+        "quote": "By making a repository public, you grant other Users a nonexclusive, worldwide license to use, display, perform and reproduce (by forking) Your Content through the Service as permitted by GitHub's functionality.",
+        "para_id": "P164",
+        "explanation_tr": "Herkese açık (public) depo oluşturan kullanıcılar, diğer kullanıcılara içeriklerini kopyalama, sergileme ve çatallama (forking) hakkı veren dünya çapında münhasır olmayan bir lisans tanımaktadır.",
+        "confidence": 0.9
+      },
+      {
+        "category": "ARBITRARY_TERMINATION",
+        "severity": "med",
+        "quote": "Abuse or excessively frequent requests to GitHub via the API may result in the temporary or permanent suspension of your Account's access to the API. GitHub, in our sole discretion, will determine abuse or excessive usage of the API.",
+        "para_id": "P207",
+        "explanation_tr": "API üzerindeki aşırı veya kötüye kullanımın tamamen kendi takdirlerine bağlı olarak belirleneceği ve hesabın askıya alınabileceği belirtilmektedir.",
+        "confidence": 0.85
+      },
+      {
+        "category": "CONTENT_LICENSE_TRANSFER",
+        "severity": "high",
+        "quote": "If you choose to give us any ideas, know-how, algorithms, code contributions, suggestions, enhancement requests, recommendations or any other feedback for our products or services (collectively, “Feedback”), you acknowledge and agree that GitHub will have a royalty-free, fully paid-up, worldwide, transferable, sub-licensable, irrevocable and perpetual license to implement, use, modify, commercially exploit and/or incorporate the Feedback into our products, services, and documentation.",
+        "para_id": "P241",
+        "explanation_tr": "Kullanıcıların sundukları geri bildirimler üzerinde GitHub'a dünyageneli, geri alınamaz, süresiz ve telifsiz bir lisans verilmekte; bu da kullanıcı fikirlerinin ticari olarak sömürülmesine imkan tanımaktadır.",
+        "confidence": 0.95
+      },
+      {
+        "category": "UNILATERAL_CHANGE",
+        "severity": "med",
+        "quote": "If you agree to a subscription price, that will remain your price for the duration of the payment term; however, prices are subject to change at the end of a payment term.",
+        "para_id": "P245",
+        "explanation_tr": "Abonelik fiyatlarının dönem sonunda tek taraflı olarak değiştirilebileceği belirtilmektedir.",
+        "confidence": 0.9
+      },
+      {
+        "category": "FEES_PENALTIES",
+        "severity": "high",
+        "quote": "For monthly or yearly payment plans, the Service is billed in advance on a monthly or yearly basis respectively and is non-refundable. There will be no refunds or credits for partial months of service, downgrade refunds, or refunds for months unused with an open Account; however, the service will remain active for the length of the paid billing period. In order to treat everyone equally, no exceptions will be made.",
+        "para_id": "P252",
+        "explanation_tr": "Peşin yapılan ödemelerin hiçbir şekilde iade edilmeyeceği, kullanılmayan aylar veya kısmi dönemler için de geri ödeme yapılmayacağı kuralı getirilmiştir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "ARBITRARY_TERMINATION",
+        "severity": "high",
+        "quote": "GitHub has the right to suspend or terminate your access to all or any part of the Website at any time, with or without cause, with or without notice, effective immediately. GitHub reserves the right to refuse service to anyone for any reason at any time.",
+        "para_id": "P268",
+        "explanation_tr": "GitHub, herhangi bir gerekçe göstermeksizin veya önceden bildirimde bulunmaksızın kullanıcı hesabını dilediği zaman askıya alma ya da sonlandırma hakkını saklı tutar.",
+        "confidence": 0.95
+      },
+      {
+        "category": "LIABILITY_LIMITATION",
+        "severity": "high",
+        "quote": "You understand and agree that we will not be liable to you or any third party for any loss of profits, use, goodwill, or data, or for any incidental, indirect, special, consequential or exemplary damages, however arising, that result from",
+        "para_id": "P285",
+        "explanation_tr": "Şirket, hizmetin kullanımından veya kesintiye uğramasından kaynaklanabilecek kar kayıpları, veri kayıpları ve dolaylı zararlar da dahil olmak üzere her türlü sorumluluktan muaf tutulmaktadır.",
+        "confidence": 0.95
+      },
+      {
+        "category": "UNILATERAL_CHANGE",
+        "severity": "med",
+        "quote": "We reserve the right, at our sole discretion, to amend these Terms of Service at any time and will update these Terms of Service in the event of any such amendments.",
+        "para_id": "P301",
+        "explanation_tr": "Şirket, kullanım koşullarını kendi takdirine bağlı olarak herhangi bir zamanda tek taraflı değiştirme hakkını saklı tutmaktadır.",
+        "confidence": 0.9
+      }
+    ],
+    "uncertainties": [
+      "The provided document only covers a subset of the terms (up to Section B), so payment, cancellation, and unilateral change clauses mentioned in the summary are not present in the text body."
+    ],
+    "injection_suspected": false
+  },
+  "rawTextResponses": [
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"LIABILITY_LIMITATION\",\n      \"severity\": \"high\",\n      \"quote\": \"GitHub cannot and will not be liable for any loss or damage from your failure to comply with this security obligation.\",\n      \"para_id\": \"P141\",\n      \"explanation_tr\": \"Hesap güvenliği yükümlülüklerinin ihlalinden doğabilecek her türlü zarar ve ziyan için GitHub'ın hiçbir sorumluluk kabul etmeyeceği belirtilmektedir.\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"uncertainties\": [\n    \"The provided document only covers a subset of the terms (up to Section B), so payment, cancellation, and unilateral change clauses mentioned in the summary are not present in the text body.\"\n  ],\n  \"injection_suspected\": false\n}",
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"CONTENT_LICENSE_TRANSFER\",\n      \"severity\": \"high\",\n      \"quote\": \"You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates.\",\n      \"para_id\": \"P161\",\n      \"explanation_tr\": \"Kullanıcıların yüklediği içeriklerin yapay zeka ve makine öğrenimi modellerinin eğitimi için kullanılmasına geniş bir lisans verilmektedir, bu da içeriklerinizin yapay zeka sistemlerince işlenmesine rıza gösterdiğiniz anlamına gelir.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"CONTENT_LICENSE_TRANSFER\",\n      \"severity\": \"med\",\n      \"quote\": \"By making a repository public, you grant other Users a nonexclusive, worldwide license to use, display, perform and reproduce (by forking) Your Content through the Service as permitted by GitHub's functionality.\",\n      \"para_id\": \"P164\",\n      \"explanation_tr\": \"Herkese açık (public) depo oluşturan kullanıcılar, diğer kullanıcılara içeriklerini kopyalama, sergileme ve çatallama (forking) hakkı veren dünya çapında münhasır olmayan bir lisans tanımaktadır.\",\n      \"confidence\": 0.9\n    },\n    {\n      \"category\": \"ARBITRARY_TERMINATION\",\n      \"severity\": \"med\",\n      \"quote\": \"Abuse or excessively frequent requests to GitHub via the API may result in the temporary or permanent suspension of your Account's access to the API. GitHub, in our sole discretion, will determine abuse or excessive usage of the API.\",\n      \"para_id\": \"P207\",\n      \"explanation_tr\": \"API üzerindeki aşırı veya kötüye kullanımın tamamen kendi takdirlerine bağlı olarak belirleneceği ve hesabın askıya alınabileceği belirtilmektedir.\",\n      \"confidence\": 0.85\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}",
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"CONTENT_LICENSE_TRANSFER\",\n      \"severity\": \"high\",\n      \"quote\": \"If you choose to give us any ideas, know-how, algorithms, code contributions, suggestions, enhancement requests, recommendations or any other feedback for our products or services (collectively, “Feedback”), you acknowledge and agree that GitHub will have a royalty-free, fully paid-up, worldwide, transferable, sub-licensable, irrevocable and perpetual license to implement, use, modify, commercially exploit and/or incorporate the Feedback into our products, services, and documentation.\",\n      \"para_id\": \"P241\",\n      \"explanation_tr\": \"Kullanıcıların sundukları geri bildirimler üzerinde GitHub'a dünyageneli, geri alınamaz, süresiz ve telifsiz bir lisans verilmekte; bu da kullanıcı fikirlerinin ticari olarak sömürülmesine imkan tanımaktadır.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"UNILATERAL_CHANGE\",\n      \"severity\": \"med\",\n      \"quote\": \"If you agree to a subscription price, that will remain your price for the duration of the payment term; however, prices are subject to change at the end of a payment term.\",\n      \"para_id\": \"P245\",\n      \"explanation_tr\": \"Abonelik fiyatlarının dönem sonunda tek taraflı olarak değiştirilebileceği belirtilmektedir.\",\n      \"confidence\": 0.9\n    },\n    {\n      \"category\": \"FEES_PENALTIES\",\n      \"severity\": \"high\",\n      \"quote\": \"For monthly or yearly payment plans, the Service is billed in advance on a monthly or yearly basis respectively and is non-refundable. There will be no refunds or credits for partial months of service, downgrade refunds, or refunds for months unused with an open Account; however, the service will remain active for the length of the paid billing period. In order to treat everyone equally, no exceptions will be made.\",\n      \"para_id\": \"P252\",\n      \"explanation_tr\": \"Peşin yapılan ödemelerin hiçbir şekilde iade edilmeyeceği, kullanılmayan aylar veya kısmi dönemler için de geri ödeme yapılmayacağı kuralı getirilmiştir.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"ARBITRARY_TERMINATION\",\n      \"severity\": \"high\",\n      \"quote\": \"GitHub has the right to suspend or terminate your access to all or any part of the Website at any time, with or without cause, with or without notice, effective immediately. GitHub reserves the right to refuse service to anyone for any reason at any time.\",\n      \"para_id\": \"P268\",\n      \"explanation_tr\": \"GitHub, herhangi bir gerekçe göstermeksizin veya önceden bildirimde bulunmaksızın kullanıcı hesabını dilediği zaman askıya alma ya da sonlandırma hakkını saklı tutar.\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}",
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"LIABILITY_LIMITATION\",\n      \"severity\": \"high\",\n      \"quote\": \"You understand and agree that we will not be liable to you or any third party for any loss of profits, use, goodwill, or data, or for any incidental, indirect, special, consequential or exemplary damages, however arising, that result from\",\n      \"para_id\": \"P285\",\n      \"explanation_tr\": \"Şirket, hizmetin kullanımından veya kesintiye uğramasından kaynaklanabilecek kar kayıpları, veri kayıpları ve dolaylı zararlar da dahil olmak üzere her türlü sorumluluktan muaf tutulmaktadır.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"UNILATERAL_CHANGE\",\n      \"severity\": \"med\",\n      \"quote\": \"We reserve the right, at our sole discretion, to amend these Terms of Service at any time and will update these Terms of Service in the event of any such amendments.\",\n      \"para_id\": \"P301\",\n      \"explanation_tr\": \"Şirket, kullanım koşullarını kendi takdirine bağlı olarak herhangi bir zamanda tek taraflı değiştirme hakkını saklı tutmaktadır.\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}"
+  ]
+}

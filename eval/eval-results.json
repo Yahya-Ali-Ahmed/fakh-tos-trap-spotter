@@ -1,0 +1,1158 @@
+{
+  "generatedAt": "2026-12-19T09:13:29.250Z",
+  "model": "gemini-2.5-flash",
+  "temperature": 0,
+  "overlapThreshold": 0.5,
+  "headline": {
+    "documents": 7,
+    "totalGold": 91,
+    "totalVerified": 64,
+    "totalRejected": 4,
+    "tp": 47,
+    "fp": 17,
+    "fn": 44,
+    "microPrecision": 0.7344,
+    "microRecall": 0.5165,
+    "microF1": 0.6065,
+    "macroPrecision": 0.7508,
+    "macroRecall": 0.524,
+    "macroF1": 0.6097,
+    "avgLatencyMs": 18823,
+    "totalLatencyMs": 131763
+  },
+  "categories": {
+    "AUTO_RENEWAL": {
+      "gold": 4,
+      "pred": 5,
+      "tp": 4,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8,
+      "recall": 1,
+      "f1": 0.8889
+    },
+    "CANCELLATION_DIFFICULTY": {
+      "gold": 8,
+      "pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1,
+      "recall": 0.25,
+      "f1": 0.4
+    },
+    "UNILATERAL_CHANGE": {
+      "gold": 13,
+      "pred": 11,
+      "tp": 9,
+      "fp": 2,
+      "fn": 4,
+      "precision": 0.8182,
+      "recall": 0.6923,
+      "f1": 0.75
+    },
+    "DATA_SHARING_SALE": {
+      "gold": 2,
+      "pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0
+    },
+    "ARBITRATION_CLASS_WAIVER": {
+      "gold": 8,
+      "pred": 5,
+      "tp": 4,
+      "fp": 1,
+      "fn": 4,
+      "precision": 0.8,
+      "recall": 0.5,
+      "f1": 0.6154
+    },
+    "LIABILITY_LIMITATION": {
+      "gold": 21,
+      "pred": 14,
+      "tp": 11,
+      "fp": 3,
+      "fn": 10,
+      "precision": 0.7857,
+      "recall": 0.5238,
+      "f1": 0.6286
+    },
+    "CONTENT_LICENSE_TRANSFER": {
+      "gold": 10,
+      "pred": 9,
+      "tp": 5,
+      "fp": 4,
+      "fn": 5,
+      "precision": 0.5556,
+      "recall": 0.5,
+      "f1": 0.5263
+    },
+    "ARBITRARY_TERMINATION": {
+      "gold": 14,
+      "pred": 9,
+      "tp": 8,
+      "fp": 1,
+      "fn": 6,
+      "precision": 0.8889,
+      "recall": 0.5714,
+      "f1": 0.6957
+    },
+    "FEES_PENALTIES": {
+      "gold": 4,
+      "pred": 3,
+      "tp": 0,
+      "fp": 3,
+      "fn": 4,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0
+    },
+    "JURISDICTION_LAW": {
+      "gold": 7,
+      "pred": 6,
+      "tp": 4,
+      "fp": 2,
+      "fn": 3,
+      "precision": 0.6667,
+      "recall": 0.5714,
+      "f1": 0.6154
+    }
+  },
+  "documents": [
+    {
+      "docId": "01-spotify-us-en",
+      "label": "Spotify Terms and Conditions of Use (US)",
+      "language": "en",
+      "url": "https://www.spotify.com/us/legal/end-user-agreement/",
+      "visibleChars": 44859,
+      "truncated": true,
+      "goldCount": 17,
+      "verifiedCount": 11,
+      "rejectedCount": 1,
+      "deduplicatedCount": 0,
+      "tp": 9,
+      "fp": 2,
+      "fn": 8,
+      "precision": 0.8181818181818182,
+      "recall": 0.5294117647058824,
+      "f1": 0.6428571428571428,
+      "riskScore": 100,
+      "riskLevel": "Kritik Risk",
+      "isUncertain": true,
+      "uncertaintyCodes": [
+        "TEXT_TRUNCATED",
+        "LLM_REPORTED_UNCERTAINTY"
+      ],
+      "latencyMs": 14575,
+      "fromCache": true,
+      "matches": [
+        {
+          "goldId": "G01",
+          "predId": "C001",
+          "category": "ARBITRATION_CLASS_WAIVER",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G02",
+          "predId": "C002",
+          "category": "UNILATERAL_CHANGE",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G04",
+          "predId": "C003",
+          "category": "UNILATERAL_CHANGE",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G05",
+          "predId": "C004",
+          "category": "AUTO_RENEWAL",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G07",
+          "predId": "C005",
+          "category": "ARBITRARY_TERMINATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G08",
+          "predId": "C006",
+          "category": "CONTENT_LICENSE_TRANSFER",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G10",
+          "predId": "C007",
+          "category": "ARBITRARY_TERMINATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G12",
+          "predId": "C009",
+          "category": "LIABILITY_LIMITATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G15",
+          "predId": "C010",
+          "category": "JURISDICTION_LAW",
+          "overlapRatio": 1
+        }
+      ],
+      "missedGold": [
+        {
+          "goldId": "G03",
+          "category": "UNILATERAL_CHANGE",
+          "para_id": "P047",
+          "quote": "we may modify, suspend, or stop (permanently or temporarily) providing all or part of the Spotify Service (including particular functions, features, subscription plans, and promotional offerings).",
+          "notes": "Broad right to alter or permanently discontinue service features or plans.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G06",
+          "category": "CANCELLATION_DIFFICULTY",
+          "para_id": "P077",
+          "quote": "Unless otherwise required by law, we do not provide refunds or credits for any partial subscription periods, except as expressly stated in these Terms.",
+          "notes": "No refunds or credits for partial billing periods upon cancellation.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G09",
+          "category": "CONTENT_LICENSE_TRANSFER",
+          "para_id": "P103",
+          "quote": "If you provide ideas, suggestions, or other feedback in connection with your use of the Spotify Service or any Content (\" Feedback \"), such Feedback is not confidential and may be used by Spotify without restriction and without payment to you.",
+          "notes": "Unrestricted, unpaid license to user feedback.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G11",
+          "category": "LIABILITY_LIMITATION",
+          "para_id": "P125",
+          "quote": "THE SPOTIFY SERVICE IS PROVIDED \"AS IS\" AND \"AS AVAILABLE,\" WITHOUT ANY WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY.",
+          "notes": "Full AS IS / AS AVAILABLE warranty disclaimer.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G13",
+          "category": "LIABILITY_LIMITATION",
+          "para_id": "P130",
+          "quote": "ANY CLAIM ARISING UNDER THESE TERMS MUST BE COMMENCED (BY FILING A DEMAND OR FILING AN INDIVIDUAL ACTION AS SPECIFIED UNDER THE ARBITRATION AGREEMENT BELOW) WITHIN ONE (1) YEAR AFTER THE DATE THE PARTY ASSERTING THE CLAIM FIRST KNOWS OR REASONABLY SHOULD KNOW OF THE ACT, OMISSION, OR DEFAULT GIVING RISE TO THE CLAIM; AND THERE SHALL BE NO RIGHT TO ANY REMEDY FOR ANY CLAIM NOT ASSERTED WITHIN THAT TIME PERIOD.",
+          "notes": "Contractual 1-year statute of limitations shortening remedies.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G14",
+          "category": "LIABILITY_LIMITATION",
+          "para_id": "P135",
+          "quote": "You agree to indemnify and hold Spotify harmless from and against all damages, losses, and expenses of any kind (including reasonable attorneys' fees and costs) arising out of or related to: (1) your breach of any of these Terms (including any additional Spotify terms and conditions incorporated herein); (2) any User Content you post or otherwise contribute; (3) any activity in which you engage on or through the Spotify Service; and (4) your violation of any law or the rights of a third party.",
+          "notes": "One-sided user indemnification obligation including attorneys' fees.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G16",
+          "category": "ARBITRATION_CLASS_WAIVER",
+          "para_id": "P138",
+          "quote": "To the fullest extent permitted by applicable law, you and Spotify agree that each party may bring claims (whether in court or in arbitration) against the other only in an individual capacity. Neither party may participate as a plaintiff, claimant, or class member in any class, collective, consolidated, private attorney general, or representative proceeding (whether in court or arbitration).",
+          "notes": "Explicit class/collective/representative action waiver.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G17",
+          "category": "ARBITRATION_CLASS_WAIVER",
+          "para_id": "P143",
+          "quote": "you and Spotify agree that any Dispute between you and Spotify (whether based in contract, tort, statute, fraud, misrepresentation, or any other legal theory, whether the claims arose before the existence of this or any prior Arbitration Agreement, and whether the claims arise after the termination of these Terms) will be determined by binding individual (not class) arbitration.",
+          "notes": "Operative binding individual arbitration clause in Section 6.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        }
+      ],
+      "falsePositives": [
+        {
+          "predId": "C008",
+          "category": "LIABILITY_LIMITATION",
+          "para_id": "P127",
+          "quote": "YOU AGREE THAT YOUR SOLE AND EXCLUSIVE REMEDY FOR ANY PROBLEMS OR DISSATISFACTION WITH THE SPOTIFY SERVICE IS TO UNINSTALL ANY SPOTIFY SOFTWARE AND TO STOP USING THE SPOTIFY SERVICE.",
+          "explanation_tr": "Hizmetle ilgili yaşanabilecek herhangi bir sorun veya memnuniyetsizlik durumunda tüketicinin yegane çözümünün uygulamayı silmek olduğu belirtilerek Spotify'ın sorumluluğu neredeyse tamamen ortadan kaldırılmaktadır.",
+          "likelyReason": "Ek/tali hüküm veya tekrar: aynı kategoride belgenin başka bir paragrafındaki ikincil ifade seçildi."
+        },
+        {
+          "predId": "C011",
+          "category": "ARBITRATION_CLASS_WAIVER",
+          "para_id": "P155",
+          "quote": "Either you or Spotify may start arbitration proceedings. Any arbitration between you and Spotify will be administered by National Arbitration and Mediation (\" NAM \") in accordance with their rules applicable to the nature of the Dispute, including the Comprehensive Dispute Resolution Rules and Procedures and/or the Supplemental Rules for Mass Arbitration Filings (\" NAM Rules \"), as modified by this Arbitration Agreement.",
+          "explanation_tr": "Uyuşmazlıkların mahkeme yerine NAM (National Arbitration and Mediation) tahkimine götürülmesini zorunlu kılar; bu durum tüketici hak arama özgürlüğünü kısıtlayabilir ve maliyetleri artırabilir.",
+          "likelyReason": "Ek/tali hüküm veya tekrar: aynı kategoride belgenin başka bir paragrafındaki ikincil ifade seçildi."
+        }
+      ],
+      "rejectedClaims": [
+        {
+          "rawCategory": "ARBITRATION_CLASS_WAIVER",
+          "rawParaId": "P138",
+          "rawQuote": "TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, YOU AND SPOTIFY AGREE THAT EACH PARTY MAY BRING CLAIMS (WHETHER IN COURT OR IN ARBITRATION) AGAINST THE OTHERS ONLY IN AN INDIVIDUAL CAPACITY. NEITHER PARTY MAY PARTICIPATE AS A PLAINTIFF, CLAIMANT, OR CLASS MEMBER IN ANY CLASS, COLLECTIVE, CONSOLIDATED, PRIVATE ATTORNEY GENERAL, OR REPRESENTATIVE PROCEEDING",
+          "reason": "QUOTE_NOT_FOUND",
+          "detail": "Alıntı görünür sayfa metninde birebir bulunamadı (alıntısız iddia reddedildi)."
+        }
+      ]
+    },
+    {
+      "docId": "02-netflix-us-en",
+      "label": "Netflix Terms of Use (US)",
+      "language": "en",
+      "url": "https://help.netflix.com/legal/termsofuse",
+      "visibleChars": 22228,
+      "truncated": false,
+      "goldCount": 11,
+      "verifiedCount": 7,
+      "rejectedCount": 1,
+      "deduplicatedCount": 0,
+      "tp": 7,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1,
+      "recall": 0.6363636363636364,
+      "f1": 0.7777777777777778,
+      "riskScore": 85,
+      "riskLevel": "Kritik Risk",
+      "isUncertain": false,
+      "uncertaintyCodes": [],
+      "latencyMs": 6832,
+      "fromCache": true,
+      "matches": [
+        {
+          "goldId": "G02",
+          "predId": "C002",
+          "category": "ARBITRARY_TERMINATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G05",
+          "predId": "C003",
+          "category": "CANCELLATION_DIFFICULTY",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G06",
+          "predId": "C004",
+          "category": "UNILATERAL_CHANGE",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G07",
+          "predId": "C006",
+          "category": "LIABILITY_LIMITATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G08",
+          "predId": "C005",
+          "category": "ARBITRATION_CLASS_WAIVER",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G09",
+          "predId": "C007",
+          "category": "JURISDICTION_LAW",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G03",
+          "predId": "C001",
+          "category": "AUTO_RENEWAL",
+          "overlapRatio": 0.85
+        }
+      ],
+      "missedGold": [
+        {
+          "goldId": "G01",
+          "category": "ARBITRARY_TERMINATION",
+          "para_id": "P012",
+          "quote": "Offer eligibility is determined by Netflix at its sole discretion and we reserve the right to revoke an Offer and put your account on hold in the event that we determine you are not eligible.",
+          "notes": "Sole-discretion revocation of offer and putting account on hold.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G04",
+          "category": "FEES_PENALTIES",
+          "para_id": "P033",
+          "quote": "You authorize us to charge any Payment Method associated with your account in case your primary Payment Method is declined or no longer available to us for payment of your subscription fee. You remain responsible for any uncollected amounts.",
+          "notes": "Fallback charging of secondary payment methods and liability for uncollected amounts.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G10",
+          "category": "CONTENT_LICENSE_TRANSFER",
+          "para_id": "P048",
+          "quote": "Netflix is free to use any comments, information, ideas, concepts, reviews, or techniques or any other material contained in any communication you may send to us (\"Feedback\"), including responses to questionnaires or through postings to the Netflix service, including our websites and user interfaces, worldwide and in perpetuity without further compensation, acknowledgement or payment to you for any purpose whatsoever including developing, manufacturing and marketing products and creating, modifying or improving the Netflix service. In addition, you agree not to enforce any \"moral rights\" in and to the Feedback, to the extent permitted by applicable law.",
+          "notes": "Perpetual worldwide uncompensated license over feedback plus moral rights waiver.",
+          "likelyReason": "Doğrulayıcı reddi (QUOTE_NOT_FOUND): model maddeyi önerdi ancak birebir alıntı kuralından elendi."
+        },
+        {
+          "goldId": "G11",
+          "category": "UNILATERAL_CHANGE",
+          "para_id": "P051",
+          "quote": "We may, from time to time, change these Terms of Use. In case of material changes, we will notify you at least one month before such changes apply to you. If you do not wish to accept the changes, you can terminate your account before they take effect. We may assign or transfer our agreement with you including our associated rights and obligations at any time and you agree to cooperate with us in connection with such an assignment or transfer.",
+          "notes": "Unilateral Terms amendment and unilateral contract assignment.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        }
+      ],
+      "falsePositives": [],
+      "rejectedClaims": [
+        {
+          "rawCategory": "CONTENT_LICENSE_TRANSFER",
+          "rawParaId": "P048",
+          "rawQuote": "Netflix is free to use any comments, information, ideas, concepts, reviews, or techniques or any other material contained in any communication you may send to us (\"Feedback\"), including responses to questionnaires or through postings to the Netflix service... worldwide and in perpetuity without further compensation",
+          "reason": "QUOTE_NOT_FOUND",
+          "detail": "Alıntı görünür sayfa metninde birebir bulunamadı (alıntısız iddia reddedildi)."
+        }
+      ]
+    },
+    {
+      "docId": "03-github-tos-en",
+      "label": "GitHub Terms of Service",
+      "language": "en",
+      "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+      "visibleChars": 44873,
+      "truncated": true,
+      "goldCount": 13,
+      "verifiedCount": 10,
+      "rejectedCount": 0,
+      "deduplicatedCount": 0,
+      "tp": 6,
+      "fp": 4,
+      "fn": 7,
+      "precision": 0.6,
+      "recall": 0.46153846153846156,
+      "f1": 0.5217391304347826,
+      "riskScore": 91,
+      "riskLevel": "Kritik Risk",
+      "isUncertain": true,
+      "uncertaintyCodes": [
+        "TEXT_TRUNCATED",
+        "INJECTION_SUSPECTED",
+        "LLM_REPORTED_UNCERTAINTY"
+      ],
+      "latencyMs": 23388,
+      "fromCache": true,
+      "matches": [
+        {
+          "goldId": "G01",
+          "predId": "C001",
+          "category": "LIABILITY_LIMITATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G02",
+          "predId": "C002",
+          "category": "CONTENT_LICENSE_TRANSFER",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G06",
+          "predId": "C005",
+          "category": "CONTENT_LICENSE_TRANSFER",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G09",
+          "predId": "C008",
+          "category": "ARBITRARY_TERMINATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G11",
+          "predId": "C009",
+          "category": "LIABILITY_LIMITATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G13",
+          "predId": "C010",
+          "category": "UNILATERAL_CHANGE",
+          "overlapRatio": 1
+        }
+      ],
+      "missedGold": [
+        {
+          "goldId": "G03",
+          "category": "CONTENT_LICENSE_TRANSFER",
+          "para_id": "P169",
+          "quote": "However, you waive these rights and agree not to assert them against us or our Affiliates, to enable GitHub and our Affiliates to reasonably exercise the rights granted in Section D.4, but not otherwise.",
+          "notes": "Waiver of moral rights against GitHub and Affiliates.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G04",
+          "category": "DATA_SHARING_SALE",
+          "para_id": "P191",
+          "quote": "If you provide your private repository content as Input to AI Features, we may use that Input to provide, develop, train, and improve the Service, including AI Features.",
+          "notes": "Use of private repository content submitted to AI features for model training unless opted out.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G05",
+          "category": "DATA_SHARING_SALE",
+          "para_id": "P222",
+          "quote": "You also grant GitHub and its Affiliates a license to collect and use your Inputs and Outputs to develop, train and improve artificial intelligence and machine learning models and technologies including those that power AI Features, unless (a) you opt out through your account settings, or (b) your use of the Service is governed by a GitHub Customer Agreement or volume licensing agreement.",
+          "notes": "Opt-out collection and affiliate sharing of AI Inputs/Outputs for model training.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G07",
+          "category": "CANCELLATION_DIFFICULTY",
+          "para_id": "P252",
+          "quote": "For monthly or yearly payment plans, the Service is billed in advance on a monthly or yearly basis respectively and is non-refundable. There will be no refunds or credits for partial months of service, downgrade refunds, or refunds for months unused with an open Account; however, the service will remain active for the length of the paid billing period. In order to treat everyone equally, no exceptions will be made.",
+          "notes": "Strict no-refund policy with no partial-month or downgrade refunds.",
+          "likelyReason": "Kategori farkı: model aynı metni `FEES_PENALTIES` olarak etiketledi (altın: `CANCELLATION_DIFFICULTY`)."
+        },
+        {
+          "goldId": "G08",
+          "category": "FEES_PENALTIES",
+          "para_id": "P254",
+          "quote": "If User fails to pay any fees on time, GitHub reserves the right, in addition to taking any other action at law or equity, to (i) charge interest on past due amounts at 1.0% per month or the highest interest rate allowed by law, whichever is less, and to charge all expenses of recovery, and (ii) terminate the applicable order form.",
+          "notes": "1% monthly late payment interest plus collection expenses.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G10",
+          "category": "LIABILITY_LIMITATION",
+          "para_id": "P281",
+          "quote": "GitHub provides the Website and the Service “as is” and “as available,” without warranty of any kind. Without limiting this, we expressly disclaim all warranties, whether express, implied or statutory, regarding the Website and the Service including without limitation any warranty of merchantability, fitness for a particular purpose, title, security, accuracy and non-infringement.",
+          "notes": "Broad AS IS / AS AVAILABLE disclaimer of all warranties.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G12",
+          "category": "LIABILITY_LIMITATION",
+          "para_id": "P298",
+          "quote": "You agree to indemnify us, defend us, and hold us harmless from and against any and all claims, liabilities, and expenses, including attorneys’ fees, arising out of your use of the Website and the Service, including but not limited to your violation of this Agreement",
+          "notes": "Broad user indemnification and defense obligation including attorneys' fees.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        }
+      ],
+      "falsePositives": [
+        {
+          "predId": "C003",
+          "category": "CONTENT_LICENSE_TRANSFER",
+          "para_id": "P164",
+          "quote": "By making a repository public, you grant other Users a nonexclusive, worldwide license to use, display, perform and reproduce (by forking) Your Content through the Service as permitted by GitHub's functionality.",
+          "explanation_tr": "Herkese açık (public) depo oluşturan kullanıcılar, diğer kullanıcılara içeriklerini kopyalama, sergileme ve çatallama (forking) hakkı veren dünya çapında münhasır olmayan bir lisans tanımaktadır.",
+          "likelyReason": "Ek/tali hüküm veya tekrar: aynı kategoride belgenin başka bir paragrafındaki ikincil ifade seçildi."
+        },
+        {
+          "predId": "C004",
+          "category": "ARBITRARY_TERMINATION",
+          "para_id": "P207",
+          "quote": "Abuse or excessively frequent requests to GitHub via the API may result in the temporary or permanent suspension of your Account's access to the API. GitHub, in our sole discretion, will determine abuse or excessive usage of the API.",
+          "explanation_tr": "API üzerindeki aşırı veya kötüye kullanımın tamamen kendi takdirlerine bağlı olarak belirleneceği ve hesabın askıya alınabileceği belirtilmektedir.",
+          "likelyReason": "Ek/tali hüküm veya tekrar: aynı kategoride belgenin başka bir paragrafındaki ikincil ifade seçildi."
+        },
+        {
+          "predId": "C006",
+          "category": "UNILATERAL_CHANGE",
+          "para_id": "P245",
+          "quote": "If you agree to a subscription price, that will remain your price for the duration of the payment term; however, prices are subject to change at the end of a payment term.",
+          "explanation_tr": "Abonelik fiyatlarının dönem sonunda tek taraflı olarak değiştirilebileceği belirtilmektedir.",
+          "likelyReason": "Ek/tali hüküm veya tekrar: aynı kategoride belgenin başka bir paragrafındaki ikincil ifade seçildi."
+        },
+        {
+          "predId": "C007",
+          "category": "FEES_PENALTIES",
+          "para_id": "P252",
+          "quote": "For monthly or yearly payment plans, the Service is billed in advance on a monthly or yearly basis respectively and is non-refundable. There will be no refunds or credits for partial months of service, downgrade refunds, or refunds for months unused with an open Account; however, the service will remain active for the length of the paid billing period. In order to treat everyone equally, no exceptions will be made.",
+          "explanation_tr": "Peşin yapılan ödemelerin hiçbir şekilde iade edilmeyeceği, kullanılmayan aylar veya kısmi dönemler için de geri ödeme yapılmayacağı kuralı getirilmiştir.",
+          "likelyReason": "Kategori farkı: altın etikette `CANCELLATION_DIFFICULTY` (G07) olan aralık modelce `FEES_PENALTIES` seçildi."
+        }
+      ],
+      "rejectedClaims": []
+    },
+    {
+      "docId": "04-getir-tr",
+      "label": "Getir Kullanım Koşulları (TR)",
+      "language": "tr",
+      "url": "https://getir.com/yardim/kullanim-kosullari/",
+      "visibleChars": 26093,
+      "truncated": false,
+      "goldCount": 14,
+      "verifiedCount": 8,
+      "rejectedCount": 0,
+      "deduplicatedCount": 0,
+      "tp": 6,
+      "fp": 2,
+      "fn": 8,
+      "precision": 0.75,
+      "recall": 0.42857142857142855,
+      "f1": 0.5454545454545454,
+      "riskScore": 82,
+      "riskLevel": "Kritik Risk",
+      "isUncertain": false,
+      "uncertaintyCodes": [],
+      "latencyMs": 4562,
+      "fromCache": true,
+      "matches": [
+        {
+          "goldId": "G01",
+          "predId": "C001",
+          "category": "LIABILITY_LIMITATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G05",
+          "predId": "C003",
+          "category": "LIABILITY_LIMITATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G06",
+          "predId": "C004",
+          "category": "LIABILITY_LIMITATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G07",
+          "predId": "C005",
+          "category": "CANCELLATION_DIFFICULTY",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G09",
+          "predId": "C007",
+          "category": "ARBITRARY_TERMINATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G11",
+          "predId": "C008",
+          "category": "UNILATERAL_CHANGE",
+          "overlapRatio": 1
+        }
+      ],
+      "missedGold": [
+        {
+          "goldId": "G02",
+          "category": "FEES_PENALTIES",
+          "para_id": "P031",
+          "quote": "Ürün satış fiyatı, teslimat masrafları, taşıma araçlarına ilişkin bedeller ve diğer her türlü vergi, resim, harç gibi ek ücretler, Müşteri’nin seçtiği kredi/banka kartından veya diğer ödeme yönteminden, Sözleşme’de belirtilen şekilde tahsil edilecektir.",
+          "notes": "Teslimat ve ek ücret/vergi masraflarının tahsilatı.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G03",
+          "category": "CANCELLATION_DIFFICULTY",
+          "para_id": "P034",
+          "quote": "Bahşiş ödemesi iptal edilemez; “Gönder” tuşuna basılması ile birlikte Getir tüm bahşiş tutarını tahsil etmiş olacaktır ve sonrasında herhangi bir iade işlemi gerçekleştirilemeyecektir.",
+          "notes": "Bahşiş ödemesinin iptal ve iade edilememesi.",
+          "likelyReason": "Kategori farkı: model aynı metni `FEES_PENALTIES` olarak etiketledi (altın: `CANCELLATION_DIFFICULTY`)."
+        },
+        {
+          "goldId": "G04",
+          "category": "LIABILITY_LIMITATION",
+          "para_id": "P036",
+          "quote": "Aksi takdirde üçüncü şahıslar Uygulamayı kullanarak Getir siparişi ödemesi yapmaya devam edebilirler. Böyle bir durumdan Getir sorumlu tutulamaz.",
+          "notes": "Cihaz kaybı/çalınması halinde yetkisiz siparişlerden sorumluluk reddi.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G08",
+          "category": "ARBITRARY_TERMINATION",
+          "para_id": "P063",
+          "quote": "Getir, yorum ve puanlama işlemlerinin amacına aykırı ve kötüye kullanıldığının tespit edilmesi halinde Müşteri’nin üyeliğini askıya alma veya Uygulama’dan tamamen çıkarma hakkını saklı tutar.",
+          "notes": "Yorum/puanlama gerekçesiyle üyeliği askıya alma veya çıkarma hakkı.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G10",
+          "category": "ARBITRARY_TERMINATION",
+          "para_id": "P096",
+          "quote": "Müşteri’nin işbu belirtilen Koşullar’a, amaca, ilgili mevzuata veya iyi niyet/ahlak kurallarına aykırı davrandığının tespiti halinde veya güvenlikten şüphe edilen durumlarda, Getir Müşteri’nin üyeliğini askıya alma veya Uygulama’dan tamamen çıkarma hakkını saklı tutar.",
+          "notes": "Geniş ve takdire bağlı gerekçelerle üyeliği sonlandırma/askıya alma.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G12",
+          "category": "LIABILITY_LIMITATION",
+          "para_id": "P105",
+          "quote": "yükümlülüklerini yerine getirmesini objektif olarak engelleyebilecek veya geciktirebilecek nitelikteki durumlarda Getir, işbu Koşullar ile belirlenen edimlerinden herhangi birini geç veya eksik ifa etme veya ifa etmeme nedeniyle sorumlu tutulamaz.",
+          "notes": "Geniş mücbir sebep sorumluluk sınırlaması.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G13",
+          "category": "JURISDICTION_LAW",
+          "para_id": "P107",
+          "quote": "10.1. İşbu Koşullar Türkiye Cumhuriyeti yasalarına tabi olacak ve onlara göre yorumlanacaktır.",
+          "notes": "Uygulanacak hukuk seçimi (Türkiye Cumhuriyeti).",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G14",
+          "category": "JURISDICTION_LAW",
+          "para_id": "P109",
+          "quote": "10.3. Uyuşmazlığın tüketici uyuşmazlığı olmaması halinde, İstanbul Merkez (Çağlayan) Mahkemeleri ve İcra Daireleri yetkili olacaktır.",
+          "notes": "Münhasır yetkili mahkeme seçimi (İstanbul Çağlayan).",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        }
+      ],
+      "falsePositives": [
+        {
+          "predId": "C002",
+          "category": "FEES_PENALTIES",
+          "para_id": "P034",
+          "quote": "Bahşiş ödemesi iptal edilemez; “Gönder” tuşuna basılması ile birlikte Getir tüm bahşiş tutarını tahsil etmiş olacaktır ve sonrasında herhangi bir iade işlemi gerçekleştirilemeyecektir.",
+          "explanation_tr": "Bahşiş ödemelerinde 'Gönder' tuşuna basıldıktan sonra iptal veya iade yapılmayacağı, tutarın anında tahsil edileceği belirtilmektedir.",
+          "likelyReason": "Kategori farkı: altın etikette `CANCELLATION_DIFFICULTY` (G03) olan aralık modelce `FEES_PENALTIES` seçildi."
+        },
+        {
+          "predId": "C006",
+          "category": "LIABILITY_LIMITATION",
+          "para_id": "P058",
+          "quote": "Getir’in, Üye İşyeri kaynaklı hatalardan doğabilecek durumlarda herhangi bir sorumluluğu bulunmamaktadır.",
+          "explanation_tr": "Şirket, üye iş yerlerinden kaynaklanan hatalardan hiçbir şekilde sorumlu olmadığını beyan ederek sorumluluğu tamamen üzerinden atmaktadır.",
+          "likelyReason": "Ek/tali hüküm veya tekrar: aynı kategoride belgenin başka bir paragrafındaki ikincil ifade seçildi."
+        }
+      ],
+      "rejectedClaims": []
+    },
+    {
+      "docId": "05-netflix-tr",
+      "label": "Netflix Kullanım Koşulları (TR)",
+      "language": "tr",
+      "url": "https://help.netflix.com/tr/legal/termsofuse",
+      "visibleChars": 24463,
+      "truncated": false,
+      "goldCount": 11,
+      "verifiedCount": 9,
+      "rejectedCount": 0,
+      "deduplicatedCount": 0,
+      "tp": 6,
+      "fp": 3,
+      "fn": 5,
+      "precision": 0.6666666666666666,
+      "recall": 0.5454545454545454,
+      "f1": 0.6,
+      "riskScore": 95,
+      "riskLevel": "Kritik Risk",
+      "isUncertain": true,
+      "uncertaintyCodes": [
+        "LLM_REPORTED_UNCERTAINTY"
+      ],
+      "latencyMs": 11039,
+      "fromCache": true,
+      "matches": [
+        {
+          "goldId": "G06",
+          "predId": "C005",
+          "category": "UNILATERAL_CHANGE",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G07",
+          "predId": "C006",
+          "category": "LIABILITY_LIMITATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G08",
+          "predId": "C007",
+          "category": "ARBITRATION_CLASS_WAIVER",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G09",
+          "predId": "C008",
+          "category": "JURISDICTION_LAW",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G10",
+          "predId": "C009",
+          "category": "CONTENT_LICENSE_TRANSFER",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G03",
+          "predId": "C001",
+          "category": "AUTO_RENEWAL",
+          "overlapRatio": 0.823
+        }
+      ],
+      "missedGold": [
+        {
+          "goldId": "G01",
+          "category": "ARBITRARY_TERMINATION",
+          "para_id": "P012",
+          "quote": "Teklif kriterleri tamamen Netflix'in takdirine bağlı olarak belirlenir ve kriterlere uymadığınızın saptanması hâlinde bir Teklifi iptal etme ve hesabınızı askıya alma hakkımız saklıdır.",
+          "notes": "Teklif iptali ve hesabın tek taraflı askıya alınması.",
+          "likelyReason": "Kategori farkı: model aynı metni `UNILATERAL_CHANGE` olarak etiketledi (altın: `ARBITRARY_TERMINATION`)."
+        },
+        {
+          "goldId": "G02",
+          "category": "ARBITRARY_TERMINATION",
+          "para_id": "P027",
+          "quote": "Bu Kullanım Koşullarını ihlal etmeniz veya hizmeti yasadışı bir şekilde ya da dolandırıcılık amaçlı kullanmanız halinde, hizmetimizi kullanmanızı sonlandırabilir veya kısıtlayabiliriz.",
+          "notes": "Hizmet kullanımının sonlandırılması veya kısıtlanması.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G04",
+          "category": "FEES_PENALTIES",
+          "para_id": "P033",
+          "quote": "Birincil Ödeme Yönteminizin reddedilmesi veya abonelik ücretinizin ödemesi için artık kullanılamaması durumunda, hesabınızla ilişkilendirilmiş herhangi bir Ödeme Yöntemi üzerinden ücret almamız için bize yetki vermiş sayılırsınız. Tahsil edilmeyen tutarlardan sorumlu olmaya devam edersiniz.",
+          "notes": "Yedek ödeme yönteminden otomatik tahsilat ve tahsil edilmeyen tutarlardan sorumluluk.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G05",
+          "category": "CANCELLATION_DIFFICULTY",
+          "para_id": "P037",
+          "quote": "İlgili yasaların izin verdiği ölçüde ödemelerin iadesi yoktur ve tamamlanmamış abonelik dönemleri ya da kullanılmamış Netflix içerikleri için tarafımızca para iadesi ya da kredi tanımlaması yapılmamaktadır.",
+          "notes": "İade yapılmaması ve kısmi abonelik dönemleri için kredi/geri ödeme verilmemesi.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G11",
+          "category": "UNILATERAL_CHANGE",
+          "para_id": "P051",
+          "quote": "Bu Kullanım Koşullarını zaman zaman değiştirebiliriz. Somut değişiklikler olması durumunda, bu değişiklikler sizin için geçerli olmadan en az bir ay önce sizi bilgilendireceğiz. Değişiklikleri kabul etmek istemiyorsanız değişiklikler yürürlüğe girmeden önce hesabınızı sonlandırabilirsiniz. Sizinle anlaşmamızı, ilişkili haklarımız ve yükümlülüklerimiz dâhil olmak üzere, herhangi bir zamanda bir başka tarafa devir veya temlik edebiliriz ve böyle bir devir veya temlikle ilişkili olarak bizimle iş birliğinde bulunmayı kabul etmiş sayılırsınız.",
+          "notes": "Kullanım koşullarının tek taraflı değiştirilmesi ve sözleşmenin başka tarafa devredilebilmesi.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        }
+      ],
+      "falsePositives": [
+        {
+          "predId": "C002",
+          "category": "UNILATERAL_CHANGE",
+          "para_id": "P012",
+          "quote": "Teklif kriterleri tamamen Netflix'in takdirine bağlı olarak belirlenir ve kriterlere uymadığınızın saptanması hâlinde bir Teklifi iptal etme ve hesabınızı askıya alma hakkımız saklıdır.",
+          "explanation_tr": "Şirket, tek taraflı takdir yetkisine dayanarak teklifleri iptal etme ve hesapları askıya alma hakkını saklı tutmaktadır.",
+          "likelyReason": "Kategori farkı: altın etikette `ARBITRARY_TERMINATION` (G01) olan aralık modelce `UNILATERAL_CHANGE` seçildi."
+        },
+        {
+          "predId": "C003",
+          "category": "CONTENT_LICENSE_TRANSFER",
+          "para_id": "P017",
+          "quote": "Yukarıda belirtilenler haricinde, size hiçbir hak, unvan veya menfaat devredilmeyecektir.",
+          "explanation_tr": "Kullanıcılara hizmete erişim dışında herhangi bir hak, mülkiyet veya menfaat devredilmediği açıkça sınırlanmaktadır.",
+          "likelyReason": "Ek/tali hüküm veya tekrar: aynı kategoride belgenin başka bir paragrafındaki ikincil ifade seçildi."
+        },
+        {
+          "predId": "C004",
+          "category": "AUTO_RENEWAL",
+          "para_id": "P033",
+          "quote": "Ödeme yöntemi geçerlilik tarihinin sona ermesi, yeterli bakiye olmaması veya başka nedenlerden dolayı ödemenin başarıyla gerçekleşmemesi ve aboneliğinizi iptal etmemeniz hâlinde, abonelik ücretini geçerli bir Ödeme Yönteminden tahsil edinceye kadar hizmetimize erişiminizi askıya alabiliriz.",
+          "explanation_tr": "Aboneliğin otomatik olarak yenilenmeye devam edeceğini ve ödeme alınana kadar erişimin askıya alınabileceğini, ödeme başarısız olsa bile iptal edilmediği sürece borcun süreceğini belirtir.",
+          "likelyReason": "Ek/tali hüküm veya tekrar: aynı kategoride belgenin başka bir paragrafındaki ikincil ifade seçildi."
+        }
+      ],
+      "rejectedClaims": []
+    },
+    {
+      "docId": "06-spotify-eg-ar",
+      "label": "Spotify شروط وأحكام الاستخدام (EG-AR)",
+      "language": "ar",
+      "url": "https://www.spotify.com/eg-ar/legal/end-user-agreement/",
+      "visibleChars": 37966,
+      "truncated": false,
+      "goldCount": 15,
+      "verifiedCount": 8,
+      "rejectedCount": 2,
+      "deduplicatedCount": 0,
+      "tp": 7,
+      "fp": 1,
+      "fn": 8,
+      "precision": 0.875,
+      "recall": 0.4666666666666667,
+      "f1": 0.608695652173913,
+      "riskScore": 97,
+      "riskLevel": "Kritik Risk",
+      "isUncertain": true,
+      "uncertaintyCodes": [
+        "HIGH_REJECTION_RATE"
+      ],
+      "latencyMs": 51282,
+      "fromCache": true,
+      "matches": [
+        {
+          "goldId": "G02",
+          "predId": "C002",
+          "category": "UNILATERAL_CHANGE",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G03",
+          "predId": "C001",
+          "category": "AUTO_RENEWAL",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G05",
+          "predId": "C003",
+          "category": "ARBITRARY_TERMINATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G08",
+          "predId": "C005",
+          "category": "ARBITRARY_TERMINATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G10",
+          "predId": "C006",
+          "category": "LIABILITY_LIMITATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G13",
+          "predId": "C007",
+          "category": "ARBITRATION_CLASS_WAIVER",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G15",
+          "predId": "C008",
+          "category": "UNILATERAL_CHANGE",
+          "overlapRatio": 1
+        }
+      ],
+      "missedGold": [
+        {
+          "goldId": "G01",
+          "category": "UNILATERAL_CHANGE",
+          "para_id": "P046",
+          "quote": "إننا نسعى إلى تطوير خدماتنا وتحسينها باستمرار، ويجوز أن نعدّل تقديم خدمة Spotify، بالكامل أو جزء منها، أو نعلّقها أو نوقفها (بشكل دائم أو مؤقت) (بما في ذلك وظائف وميزات وخطط اشتراك وعروض ترويجية معيّنة).",
+          "notes": "Hizmetin tamamını veya bir kısmını tek taraflı değiştirme, askıya alma veya durdurma hakkı.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G04",
+          "category": "CANCELLATION_DIFFICULTY",
+          "para_id": "P075",
+          "quote": "إننا لا نقدم مبالغ مستردة أو أرصدة لأي فترات اشتراك جزئية، باستثناء ما تنص عليه هذه الشروط صراحة.",
+          "notes": "Kısmi abonelik dönemleri için para iadesi veya kredi yapılmaması.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G06",
+          "category": "CANCELLATION_DIFFICULTY",
+          "para_id": "P079",
+          "quote": "وفي حال لم تلغِ الاشتراك المدفوع قبل انتهاء الفترة التجريبية، فإنك تفقد حقك في الانسحاب وتخوِّل حينئذٍ Spotify بتحميلك السعر المتفق عليه تلقائيًا شهريًا حتى تلغي الاشتراك المدفوع.",
+          "notes": "Deneme süresi sonunda cayma hakkının kaybı ve otomatik aylık ücretlendirme.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G07",
+          "category": "CONTENT_LICENSE_TRANSFER",
+          "para_id": "P102",
+          "quote": "وعليه، فإنك تمنح بموجبه Spotify ترخيصًا غير حصري وقابلاً للتحويل وقابلاً للترخيص من الباطن وخاليًا من حقوق الامتياز ومدفوعًا بالكامل وغير قابل للنقض وعالميًا بإعادة إنتاج أي محتوى مستخدم خاص بك يتعلق بالخدمة من خلال أي وسيط وإتاحته وتنفيذه وعرضه وترجمته وتعديله وإنشاء أعمال مشتقة منه وتوزيعه واستخدامه بوسيلة أخرى",
+          "notes": "Kullanıcı içeriği üzerinde geri alınamaz, devredilebilir, telifsiz dünya çapında geniş lisans.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G09",
+          "category": "LIABILITY_LIMITATION",
+          "para_id": "P124",
+          "quote": "تُقدّم خدمة Spotify \"كما هي\" و\"حسب التوفر\"، دون أي ضمانات من أي نوع، سواء أكانت صريحة أم ضمنية أم قانونية.",
+          "notes": "Hizmetin olduğu gibi sunulması ve tüm garantilerin reddi.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G11",
+          "category": "LIABILITY_LIMITATION",
+          "para_id": "P134",
+          "quote": "أنت توافق على تعويض Spotify وإعفائها من تحمل المسؤولية عن أي خسائر وأضرار ونفقات معقولة مباشرة متوقعة (بما في ذلك أتعاب المحاماة وتكاليفها المعقولة) التي تتعرض لها Spotify أو تتكبدها بسبب ما يأتي أو في ما يتعلق به",
+          "notes": "Kullanıcının avukatlık ücretleri dahil Spotify'ı tazmin yükümlülüğü.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G12",
+          "category": "JURISDICTION_LAW",
+          "para_id": "P137",
+          "quote": "ما لم تنص القوانين الإلزامية في بلد إقامتك على خلاف ذلك، فإن الاتفاقيات (وأي نزاعات/مطالبات غير تعاقدية تنشأ عنها أو تتعلق بها) تخضع لقوانين الولاية أو البلد المدرج أدناه، بغض النظر عن الاختيار أو تنازع مبادئ القانون.",
+          "notes": "İsveç/yabancı hukuk ve münhasır mahkeme seçimi (Bölüm 6.1).",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G14",
+          "category": "ARBITRATION_CLASS_WAIVER",
+          "para_id": "P164",
+          "quote": "توافق أنت وSpotify على أن يتم تحديد أي نزاع أو دعوى أو خلاف بينك وبين Spotify ناشئ عن هذه الاتفاقيات أو متصل بأي طريقة بها أو بعلاقتك مع Spotify بصفتك مستخدمًا للخدمة (سواء أكان بناءً على عقد أم تقصير أم تشريع أم احتيال أم سوء تمثيل أم أي نظرية قانونية أخرى، وسواء أكانت الدعاوى ناشئة أثناء الاتفاقيات أم بعد انتهائها) بواسطة تحكيم فردي ملزم وإلزامي.",
+          "notes": "Bağlayıcı ve zorunlu bireysel tahkim hükmü (Bölüm 6.3.1).",
+          "likelyReason": "Doğrulayıcı reddi (QUOTE_NOT_FOUND): model maddeyi önerdi ancak birebir alıntı kuralından elendi."
+        }
+      ],
+      "falsePositives": [
+        {
+          "predId": "C004",
+          "category": "CONTENT_LICENSE_TRANSFER",
+          "para_id": "P058",
+          "quote": "تطبيقات برامج Spotify ومحتوياته مرخصة ولا تُباع أو تُحوّل إليك، وتحتفظ Spotify ومانحو التراخيص التابعون لها بملكية كل نُسَخ تطبيقات برامج Spotify ومحتوياتها حتى بعد تثبيتها على أجهزتك.",
+          "explanation_tr": "Uygulamalar ve içerikler size satılmaz, yalnızca lisanslanır; tüm kopyaların mülkiyeti şirkete ve lisans verenlere aittir.",
+          "likelyReason": "Ek/tali hüküm veya tekrar: aynı kategoride belgenin başka bir paragrafındaki ikincil ifade seçildi."
+        }
+      ],
+      "rejectedClaims": [
+        {
+          "rawCategory": "CONTENT_LICENSE_TRANSFER",
+          "rawParaId": "P102",
+          "rawQuote": "وعده، فإنك تمنح بموجبه‌ Spotify ترخيصًا غير حصري وقابلاً للتحويل وقابلاً للترخيص من الباطن وخاليًا من حقوق الامتياز ومدفوعًا بالكامل وغير قابل للنقض وعالميًا بإعادة إنتاج أي محتوى مستخدم خاص بك يتعلق بالخدمة من خلال أي وسيط وإتاحته وتنفيذه وعرضه وترجمته وتعديله وإنشاء أعمال مشتقة منه وتوزيعه واستخدامه بوسيلة أخرى",
+          "reason": "QUOTE_NOT_FOUND",
+          "detail": "Alıntı görünür sayfa metninde birebir bulunamadı (alıntısız iddia reddedildi)."
+        },
+        {
+          "rawCategory": "ARBITRATION_CLASS_WAIVER",
+          "rawParaId": "P164",
+          "rawQuote": "توافق أنت وSpotify على أن يتم تحديد أي نزاع أو دعوى أو خلاف بينك وبين Spotify ناشئ عن هذه الاتفاقيات أو متصل بأي طريقة بها أو بعلاقتك مع Spotify بصفتك مستخدمًا للخدمة... بواسطة تحكيم فردي ملزم وإلزامي.",
+          "reason": "QUOTE_NOT_FOUND",
+          "detail": "Alıntı görünür sayfa metninde birebir bulunamadı (alıntısız iddia reddedildi)."
+        }
+      ]
+    },
+    {
+      "docId": "07-wikimedia-ar",
+      "label": "Wikimedia شروط الاستخدام (AR)",
+      "language": "ar",
+      "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ar",
+      "visibleChars": 43777,
+      "truncated": false,
+      "goldCount": 10,
+      "verifiedCount": 11,
+      "rejectedCount": 0,
+      "deduplicatedCount": 0,
+      "tp": 6,
+      "fp": 5,
+      "fn": 4,
+      "precision": 0.5454545454545454,
+      "recall": 0.6,
+      "f1": 0.5714285714285713,
+      "riskScore": 91,
+      "riskLevel": "Kritik Risk",
+      "isUncertain": true,
+      "uncertaintyCodes": [
+        "INJECTION_SUSPECTED",
+        "LLM_REPORTED_UNCERTAINTY"
+      ],
+      "latencyMs": 20085,
+      "fromCache": true,
+      "matches": [
+        {
+          "goldId": "G02",
+          "predId": "C003",
+          "category": "CONTENT_LICENSE_TRANSFER",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G04",
+          "predId": "C005",
+          "category": "ARBITRARY_TERMINATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G05",
+          "predId": "C006",
+          "category": "JURISDICTION_LAW",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G08",
+          "predId": "C008",
+          "category": "LIABILITY_LIMITATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G09",
+          "predId": "C009",
+          "category": "LIABILITY_LIMITATION",
+          "overlapRatio": 1
+        },
+        {
+          "goldId": "G10",
+          "predId": "C010",
+          "category": "UNILATERAL_CHANGE",
+          "overlapRatio": 1
+        }
+      ],
+      "missedGold": [
+        {
+          "goldId": "G01",
+          "category": "CONTENT_LICENSE_TRANSFER",
+          "para_id": "P323",
+          "quote": "لتنمية إشاعة المعرفة الحرة والثقافة الحرة، يطلب من جميع المستخدمين المساهمين في المشاريع منح أذونات واسعة لعامة الجمهور لإعادة توزيع وإعادة أستخدام مساهماتهم بحرية",
+          "notes": "Katkıların kamuya açık (ticari kullanım dahil) geniş CC BY-SA/GFDL lisansı zorunluluğu.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G03",
+          "category": "ARBITRARY_TERMINATION",
+          "para_id": "P370",
+          "quote": "منع المستخدم من التحرير أو المساهمة أو حظر حساب المستخدم أو الوصول إلى الإجراءات التي تنتهك شروط الأستخدام هذه",
+          "notes": "Kullanıcı hesabının ve erişimin engellenmesi / yasaklanması.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        },
+        {
+          "goldId": "G06",
+          "category": "LIABILITY_LIMITATION",
+          "para_id": "P389",
+          "quote": "فإن أي مطالبة أو سبب الدعوى المرفوع من أجله أو المتعلق باستخدام خدماتنا أو شروط الاستخدام هذه أن تقام من خلال قانون التقادم المعمول به أو، إذا كان في وقت سابق، عام(1) واحد من الكشف عن الحقائق ذات الصلة التي تقوم عليها هذه المطالبة أو سبب الدعوى مع إجتهاد مناسب (أو تبطل نهائيا).",
+          "notes": "Talepler için 1 yıllık hak düşürücü süre sınırı.",
+          "likelyReason": "Kategori farkı: model aynı metni `FEES_PENALTIES` olarak etiketledi (altın: `LIABILITY_LIMITATION`)."
+        },
+        {
+          "goldId": "G07",
+          "category": "ARBITRATION_CLASS_WAIVER",
+          "para_id": "P390",
+          "quote": "تُعد وساطة شركة التسويق ملزمة حيث، في نهاية جلسة مدتها نصف يوم أو يوم كامل، سيتم البت في أي بنود متنازع عليها لا تزال دون تسوية من قبل الوسيط في قرار ملزم قانونًا. سيتم إجراؤها في الاجتماعات عن طريق المؤتمرات عن بُعد أو عن طريق الفيديو. إذا كان الاجتماع بشكل شخصي مطلوبًا، فسيتم عقد وساطة شركة التسويق في سان فرانسيسكو، كاليفورنيا. سيقسم الطرفان جميع الرسوم والنفقات المتعلقة بالوساطة/التحكيم بالتساوي.",
+          "notes": "Ücretli düzenleme ihlalleri için bağlayıcı arabuluculuk/tahkim ve masrafların yarı yarıya paylaşımı.",
+          "likelyReason": "Model uzun belgede bu maddeyi önceliklendirmeyip atladı (recall kaybı)."
+        }
+      ],
+      "falsePositives": [
+        {
+          "predId": "C001",
+          "category": "LIABILITY_LIMITATION",
+          "para_id": "P265",
+          "quote": "نحن لا نتولى دورا تحريريا: لأن مشاريع ويكيميديا ​​تُحرر بشكل تعاوني، يُوفر مستخدمون مثلك الغالبية العظمى من المحتوى الذي نستضيفه، ونحن لا نتولى دورا تحريريًا. هذا يعني أننا عادة لا نُراقب أو نحرر محتوى مواقع المشاريع، ونحن لا نتحمل أي مسؤولية عن هذا المحتوى.",
+          "explanation_tr": "Platform, barındırdığı içeriklerin doğruluğunu, güvenilirliğini veya yasallığını denetlemediğini ve içeriklerden hiçbir sorumluluk kabul etmediğini belirtmektedir.",
+          "likelyReason": "Ek/tali hüküm veya tekrar: aynı kategoride belgenin başka bir paragrafındaki ikincil ifade seçildi."
+        },
+        {
+          "predId": "C002",
+          "category": "JURISDICTION_LAW",
+          "para_id": "P266",
+          "quote": "وللتوضيح، يتضمن القانون المعمول به على الأقل قوانين الولايات المتحدة الأمريكية وولاية كاليفورنيا.",
+          "explanation_tr": "Uyuşmazlıklar ve yasal sorumluluklar için ABD ve Kaliforniya yasalarının geçerli olduğu ifade edilmektedir.",
+          "likelyReason": "Ek/tali hüküm veya tekrar: aynı kategoride belgenin başka bir paragrafındaki ikincil ifade seçildi."
+        },
+        {
+          "predId": "C004",
+          "category": "CONTENT_LICENSE_TRANSFER",
+          "para_id": "P347",
+          "quote": "عند التعديل أو الإضافة على الوسائط غير النصية التي حصلت عليها من موقع مشروع، فإنك توافق على ترخيص المحتوى المعدل أو المضاف وفقا للترخيص الذي اتيح العمل بموجبه.",
+          "explanation_tr": "Kullanıcının projeden aldığı içerikler üzerinde yaptığı değişikliklerin ve eklemelerin, orijinal eserle aynı lisans altında lisanslanmasını zorunlu kılar.",
+          "likelyReason": "Ek/tali hüküm veya tekrar: aynı kategoride belgenin başka bir paragrafındaki ikincil ifade seçildi."
+        },
+        {
+          "predId": "C007",
+          "category": "FEES_PENALTIES",
+          "para_id": "P389",
+          "quote": "لضمان أن يتم التعامل مع النزاعات خلال فترة وجيزة من رفعها، انت توافق على أنه بغض النظر عن أي تشريع أو قانون مناقض، فإن أي مطالبة أو سبب الدعوى المرفوع من أجله أو المتعلق باستخدام خدماتنا أو شروط الاستخدام هذه أن تقام من خلال قانون التقادم المعمول به أو، إذا كان في وقت سابق، عام(1) واحد من الكشف عن الحقائق ذات الصلة",
+          "explanation_tr": "Kullanıcıların hak arama süresi, ilgili olayların ortaya çıkmasından itibaren en fazla bir yıl ile sınırlandırılmaktadır.",
+          "likelyReason": "Kategori farkı: altın etikette `LIABILITY_LIMITATION` (G06) olan aralık modelce `FEES_PENALTIES` seçildi."
+        },
+        {
+          "predId": "C011",
+          "category": "JURISDICTION_LAW",
+          "para_id": "P412",
+          "quote": "كتبت شروط الاستخدام هذه باللغة الإنجليزية (الولايات المتحدة). في حين أننا نأمل أن تكون الترجمات لشروط الاستخدام هذه دقيقة، في حال وجود أي اختلافات في المعنى بين النسخة الإنجليزية الأصلية والترجمة، تأخذ النسخة الأصلية باللغة الإنجليزية الأولوية.",
+          "explanation_tr": "Çeviriler ile İngilizce orijinal metin arasında çelişki olması durumunda İngilizce metnin esas alınacağı belirtilmektedir.",
+          "likelyReason": "Ek/tali hüküm veya tekrar: aynı kategoride belgenin başka bir paragrafındaki ikincil ifade seçildi."
+        }
+      ],
+      "rejectedClaims": []
+    }
+  ]
+}

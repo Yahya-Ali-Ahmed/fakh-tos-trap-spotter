@@ -1,0 +1,83 @@
+{
+  "docId": "04-getir-tr",
+  "model": "gemini-2.5-flash",
+  "temperature": 0,
+  "cachedAt": "2026-12-19T09:06:25.246Z",
+  "latencyMs": 4562,
+  "chunksProcessed": 2,
+  "truncatedByChunkCap": false,
+  "rawResponse": {
+    "clauses": [
+      {
+        "category": "LIABILITY_LIMITATION",
+        "severity": "high",
+        "quote": "Ürün’ün hedeflenen süre içerisinde teslim edilememesinden Getir sorumlu tutulamaz.",
+        "para_id": "P030",
+        "explanation_tr": "Şirket, taahhüt edilen teslimat süresine uyulmamasından doğacak zararlardan hiçbir şekilde sorumlu tutulamayacağını belirterek sorumluluğu tamamen reddetmektedir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "FEES_PENALTIES",
+        "severity": "high",
+        "quote": "Bahşiş ödemesi iptal edilemez; “Gönder” tuşuna basılması ile birlikte Getir tüm bahşiş tutarını tahsil etmiş olacaktır ve sonrasında herhangi bir iade işlemi gerçekleştirilemeyecektir.",
+        "para_id": "P034",
+        "explanation_tr": "Bahşiş ödemelerinde 'Gönder' tuşuna basıldıktan sonra iptal veya iade yapılmayacağı, tutarın anında tahsil edileceği belirtilmektedir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "LIABILITY_LIMITATION",
+        "severity": "med",
+        "quote": "Müşteri ya da belirlediği alıcının teslimat adresinde bulunmaması, teslim almaması veya hatalı adres bildirilmesi durumunda Getir, hiçbir sorumluluk kabul etmez, bu durumda Getir, edimini tam ve eksiksiz olarak yerine getirmiş kabul edilecektir.",
+        "para_id": "P041",
+        "explanation_tr": "Alıcının adreste bulunmaması veya hatalı adres verilmesi durumunda şirket sorumluluk kabul etmemekte ve hizmeti tam yapmış sayılmaktadır.",
+        "confidence": 0.9
+      },
+      {
+        "category": "LIABILITY_LIMITATION",
+        "severity": "high",
+        "quote": "Getir sadece bir aracı olarak hareket eder ve bu nedenle Üye İşyeri tarafından sunulan ürün/hizmetlerin kalitesinden, doğru sağlanmasından ya da Üye İşyeri’nin Müşteri’ye Uygulama üzerinden sunduğu Ürün/hizmetler nedeniyle vermiş olduğu zararın tazmininden sorumlu olamaz.",
+        "para_id": "P050",
+        "explanation_tr": "Platform üzerinden satılan ürünlerin kalitesi veya verilebilecek zararlar konusunda şirketin aracı olduğu gerekçesiyle sorumluluk kabul etmediği belirtilmektedir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "CANCELLATION_DIFFICULTY",
+        "severity": "high",
+        "quote": "Bu kapsamda, Getir veya Üye İşyeri ilgili siparişin tamamına veya bir kısmına ilişkin iptal ve iadeyi kabul etmeyebilecek ve ücret iadesi yapmayabilecektir.",
+        "para_id": "P052",
+        "explanation_tr": "Getir veya üye iş yerinin, sipariş iptal ve iadelerini reddedebileceği ve ücret iadesi yapmayabileceği belirtilmektedir. Bu durum tüketici haklarını kısıtlamaktadır.",
+        "confidence": 0.95
+      },
+      {
+        "category": "LIABILITY_LIMITATION",
+        "severity": "high",
+        "quote": "Getir’in, Üye İşyeri kaynaklı hatalardan doğabilecek durumlarda herhangi bir sorumluluğu bulunmamaktadır.",
+        "para_id": "P058",
+        "explanation_tr": "Şirket, üye iş yerlerinden kaynaklanan hatalardan hiçbir şekilde sorumlu olmadığını beyan ederek sorumluluğu tamamen üzerinden atmaktadır.",
+        "confidence": 0.9
+      },
+      {
+        "category": "ARBITRARY_TERMINATION",
+        "severity": "med",
+        "quote": "Getir’in dilediği zaman hizmetlerini askıya alma veya durdurma hakkı saklıdır.",
+        "para_id": "P095",
+        "explanation_tr": "Getir, herhangi bir gerekçe göstermeksizin dilediği zaman hizmetleri askıya alma ya da durdurma hakkına sahip olduğunu belirtmektedir.",
+        "confidence": 0.9
+      },
+      {
+        "category": "UNILATERAL_CHANGE",
+        "severity": "high",
+        "quote": "Getir, tamamen kendi takdirine bağlı ve tek taraflı olarak, işbu Koşullar’ı, uygun göreceği herhangi bir zamanda, Uygulama üzerinden ilan ederek değiştirebilir.",
+        "para_id": "P103",
+        "explanation_tr": "Şirket, kullanıcıya haber vermeden veya onay almadan sözleşme koşullarını tamamen kendi başına tek taraflı değiştirebilme hakkını saklı tutmaktadır.",
+        "confidence": 0.95
+      }
+    ],
+    "uncertainties": [],
+    "injection_suspected": false
+  },
+  "rawTextResponses": [
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"LIABILITY_LIMITATION\",\n      \"severity\": \"high\",\n      \"quote\": \"Ürün’ün hedeflenen süre içerisinde teslim edilememesinden Getir sorumlu tutulamaz.\",\n      \"para_id\": \"P030\",\n      \"explanation_tr\": \"Şirket, taahhüt edilen teslimat süresine uyulmamasından doğacak zararlardan hiçbir şekilde sorumlu tutulamayacağını belirterek sorumluluğu tamamen reddetmektedir.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"FEES_PENALTIES\",\n      \"severity\": \"high\",\n      \"quote\": \"Bahşiş ödemesi iptal edilemez; “Gönder” tuşuna basılması ile birlikte Getir tüm bahşiş tutarını tahsil etmiş olacaktır ve sonrasında herhangi bir iade işlemi gerçekleştirilemeyecektir.\",\n      \"para_id\": \"P034\",\n      \"explanation_tr\": \"Bahşiş ödemelerinde 'Gönder' tuşuna basıldıktan sonra iptal veya iade yapılmayacağı, tutarın anında tahsil edileceği belirtilmektedir.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"LIABILITY_LIMITATION\",\n      \"severity\": \"med\",\n      \"quote\": \"Müşteri ya da belirlediği alıcının teslimat adresinde bulunmaması, teslim almaması veya hatalı adres bildirilmesi durumunda Getir, hiçbir sorumluluk kabul etmez, bu durumda Getir, edimini tam ve eksiksiz olarak yerine getirmiş kabul edilecektir.\",\n      \"para_id\": \"P041\",\n      \"explanation_tr\": \"Alıcının adreste bulunmaması veya hatalı adres verilmesi durumunda şirket sorumluluk kabul etmemekte ve hizmeti tam yapmış sayılmaktadır.\",\n      \"confidence\": 0.9\n    },\n    {\n      \"category\": \"LIABILITY_LIMITATION\",\n      \"severity\": \"high\",\n      \"quote\": \"Getir sadece bir aracı olarak hareket eder ve bu nedenle Üye İşyeri tarafından sunulan ürün/hizmetlerin kalitesinden, doğru sağlanmasından ya da Üye İşyeri’nin Müşteri’ye Uygulama üzerinden sunduğu Ürün/hizmetler nedeniyle vermiş olduğu zararın tazmininden sorumlu olamaz.\",\n      \"para_id\": \"P050\",\n      \"explanation_tr\": \"Platform üzerinden satılan ürünlerin kalitesi veya verilebilecek zararlar konusunda şirketin aracı olduğu gerekçesiyle sorumluluk kabul etmediği belirtilmektedir.\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}",
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"CANCELLATION_DIFFICULTY\",\n      \"severity\": \"high\",\n      \"quote\": \"Bu kapsamda, Getir veya Üye İşyeri ilgili siparişin tamamına veya bir kısmına ilişkin iptal ve iadeyi kabul etmeyebilecek ve ücret iadesi yapmayabilecektir.\",\n      \"para_id\": \"P052\",\n      \"explanation_tr\": \"Getir veya üye iş yerinin, sipariş iptal ve iadelerini reddedebileceği ve ücret iadesi yapmayabileceği belirtilmektedir. Bu durum tüketici haklarını kısıtlamaktadır.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"LIABILITY_LIMITATION\",\n      \"severity\": \"high\",\n      \"quote\": \"Getir’in, Üye İşyeri kaynaklı hatalardan doğabilecek durumlarda herhangi bir sorumluluğu bulunmamaktadır.\",\n      \"para_id\": \"P058\",\n      \"explanation_tr\": \"Şirket, üye iş yerlerinden kaynaklanan hatalardan hiçbir şekilde sorumlu olmadığını beyan ederek sorumluluğu tamamen üzerinden atmaktadır.\",\n      \"confidence\": 0.9\n    },\n    {\n      \"category\": \"ARBITRARY_TERMINATION\",\n      \"severity\": \"med\",\n      \"quote\": \"Getir’in dilediği zaman hizmetlerini askıya alma veya durdurma hakkı saklıdır.\",\n      \"para_id\": \"P095\",\n      \"explanation_tr\": \"Getir, herhangi bir gerekçe göstermeksizin dilediği zaman hizmetleri askıya alma ya da durdurma hakkına sahip olduğunu belirtmektedir.\",\n      \"confidence\": 0.9\n    },\n    {\n      \"category\": \"UNILATERAL_CHANGE\",\n      \"severity\": \"high\",\n      \"quote\": \"Getir, tamamen kendi takdirine bağlı ve tek taraflı olarak, işbu Koşullar’ı, uygun göreceği herhangi bir zamanda, Uygulama üzerinden ilan ederek değiştirebilir.\",\n      \"para_id\": \"P103\",\n      \"explanation_tr\": \"Şirket, kullanıcıya haber vermeden veya onay almadan sözleşme koşullarını tamamen kendi başına tek taraflı değiştirebilme hakkını saklı tutmaktadır.\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}"
+  ]
+}

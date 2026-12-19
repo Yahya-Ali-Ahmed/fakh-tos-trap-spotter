@@ -1,0 +1,113 @@
+{
+  "docId": "07-wikimedia-ar",
+  "model": "gemini-2.5-flash",
+  "temperature": 0,
+  "cachedAt": "2026-12-19T09:07:54.655Z",
+  "latencyMs": 20085,
+  "chunksProcessed": 4,
+  "truncatedByChunkCap": false,
+  "rawResponse": {
+    "clauses": [
+      {
+        "category": "LIABILITY_LIMITATION",
+        "severity": "high",
+        "quote": "نحن لا نتولى دورا تحريريا: لأن مشاريع ويكيميديا ​​تُحرر بشكل تعاوني، يُوفر مستخدمون مثلك الغالبية العظمى من المحتوى الذي نستضيفه، ونحن لا نتولى دورا تحريريًا. هذا يعني أننا عادة لا نُراقب أو نحرر محتوى مواقع المشاريع، ونحن لا نتحمل أي مسؤولية عن هذا المحتوى.",
+        "para_id": "P265",
+        "explanation_tr": "Platform, barındırdığı içeriklerin doğruluğunu, güvenilirliğini veya yasallığını denetlemediğini ve içeriklerden hiçbir sorumluluk kabul etmediğini belirtmektedir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "JURISDICTION_LAW",
+        "severity": "med",
+        "quote": "وللتوضيح، يتضمن القانون المعمول به على الأقل قوانين الولايات المتحدة الأمريكية وولاية كاليفورنيا.",
+        "para_id": "P266",
+        "explanation_tr": "Uyuşmazlıklar ve yasal sorumluluklar için ABD ve Kaliforniya yasalarının geçerli olduğu ifade edilmektedir.",
+        "confidence": 0.9
+      },
+      {
+        "category": "CONTENT_LICENSE_TRANSFER",
+        "severity": "high",
+        "quote": "باستثناء ما هو مذكور في ترخيصك، فإنك توافق على أنك لن تلغي أو تلتمس إبطال أي رخصة منحتها بموجب شروط الاستخدام هذه عن محتوى نصي أو وسائط غير نصية جرى المساهمة بها في مشاريع أو ميزات ويكيميديا، حتى لو أنهيت استخدام الخدمات التي نقدمها.",
+        "para_id": "P336",
+        "explanation_tr": "Kullanıcı, hizmetleri kullanmayı bıraksa dahi platforma yüklediği içerikler üzerindeki lisansını iptal edemez veya geri alamaz. Bu durum, içerik üzerindeki kalıcı hak kaybına yol açabilir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "CONTENT_LICENSE_TRANSFER",
+        "severity": "med",
+        "quote": "عند التعديل أو الإضافة على الوسائط غير النصية التي حصلت عليها من موقع مشروع، فإنك توافق على ترخيص المحتوى المعدل أو المضاف وفقا للترخيص الذي اتيح العمل بموجبه.",
+        "para_id": "P347",
+        "explanation_tr": "Kullanıcının projeden aldığı içerikler üzerinde yaptığı değişikliklerin ve eklemelerin, orijinal eserle aynı lisans altında lisanslanmasını zorunlu kılar.",
+        "confidence": 0.95
+      },
+      {
+        "category": "ARBITRARY_TERMINATION",
+        "severity": "high",
+        "quote": "ونحن نحتفظ بالحق في تعليق أو إنهاء الخدمات في أي وقت، بسبب أو بدون سبب، ومع أو بدون سابق إنذار.",
+        "para_id": "P385",
+        "explanation_tr": "Şirket, herhangi bir gerekçe göstermeksizin ve önceden bildirimde bulunmaksızın hizmetleri askıya alma veya sonlandırma hakkını saklı tutar.",
+        "confidence": 1
+      },
+      {
+        "category": "JURISDICTION_LAW",
+        "severity": "high",
+        "quote": "إذا كنت تسعى لرفع دعوى قانونية ضدنا، فإنك توافق على تقديمها وحلها حصرا في محكمة اتحادية أو محكمة ولاية تقع في مقاطعة سان فرانسيسكو، كاليفورنيا. كما أنك توافق على أن قوانين ولاية كاليفورنيا، والقوانين المرعية في الولايات المتحدة الأمريكية ستحكم شروط الاستخدام هذه",
+        "para_id": "P388",
+        "explanation_tr": "Tüketicilerin yasal uyuşmazlıkları yalnızca ABD'nin Kaliforniya eyaletindeki mahkemelerde çözmesini ve Kaliforniya yasalarının geçerli olmasını zorunlu kılar.",
+        "confidence": 1
+      },
+      {
+        "category": "FEES_PENALTIES",
+        "severity": "high",
+        "quote": "لضمان أن يتم التعامل مع النزاعات خلال فترة وجيزة من رفعها، انت توافق على أنه بغض النظر عن أي تشريع أو قانون مناقض، فإن أي مطالبة أو سبب الدعوى المرفوع من أجله أو المتعلق باستخدام خدماتنا أو شروط الاستخدام هذه أن تقام من خلال قانون التقادم المعمول به أو، إذا كان في وقت سابق، عام(1) واحد من الكشف عن الحقائق ذات الصلة",
+        "para_id": "P389",
+        "explanation_tr": "Kullanıcıların hak arama süresi, ilgili olayların ortaya çıkmasından itibaren en fazla bir yıl ile sınırlandırılmaktadır.",
+        "confidence": 0.95
+      },
+      {
+        "category": "LIABILITY_LIMITATION",
+        "severity": "high",
+        "quote": "ونحن نقدم هذه الخدمات على أساس \"كما هو\" و \"ما هو متاح\"، و ندحض صراحة جميع الضمانات الصريحة أو الضمنية من أي نوع، بما في ذلك وليس حصرا الضمانات الضمنية التجارية أو الملاءمة لغرض معين، وعدم التعدي.",
+        "para_id": "P396",
+        "explanation_tr": "Hizmetlerin hiçbir garanti olmaksızın 'olduğu gibi' sunulduğu belirtilerek, platform sağlayıcısının sorumluluğu tamamen reddedilmektedir.",
+        "confidence": 1
+      },
+      {
+        "category": "LIABILITY_LIMITATION",
+        "severity": "high",
+        "quote": "​​لن تكون مؤسسة ويكيميديا مسؤولة تجاهك أو تجاه أي طرف آخر عن أي أضرار مباشرة أو غير مباشرة أو خاصة أو عرضية أو استتباعية أو اتعاظية، بما في ذلك على سبيل الذكر لا الحصر، الأضرار الناجمة عن خسارة الأرباح، السمعة الطيبة، الاستخدام، البيانات، أو غيرها من الخسائر، بصرف النظر عما إذا كان جرى إحاطتنا باحتمال وقوع هذه الأضرار.",
+        "para_id": "P402",
+        "explanation_tr": "Wikimedia Vakfı, kar kaybı, veri kaybı ve itibar kaybı dahil olmak üzere doğrudan veya dolaylı hiçbir zarardan sorumlu olmadığını belirtmektedir; bu durum kullanıcılar için yüksek risk taşır.",
+        "confidence": 1
+      },
+      {
+        "category": "UNILATERAL_CHANGE",
+        "severity": "med",
+        "quote": "استمرار استخدامك لخدماتنا بعد أن تصبح شروط الاستخدام الجديدة رسمية بعد إشعار الإحاطة وفترة المراجعة يشكل قبولًا بشروط الاستخدام هذه من طرفك.",
+        "para_id": "P405",
+        "explanation_tr": "Hizmetin kullanılmaya devam edilmesi, koşullarda yapılan tek taraflı değişikliklerin otomatik olarak kabul edildiği anlamına gelir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "JURISDICTION_LAW",
+        "severity": "low",
+        "quote": "كتبت شروط الاستخدام هذه باللغة الإنجليزية (الولايات المتحدة). في حين أننا نأمل أن تكون الترجمات لشروط الاستخدام هذه دقيقة، في حال وجود أي اختلافات في المعنى بين النسخة الإنجليزية الأصلية والترجمة، تأخذ النسخة الأصلية باللغة الإنجليزية الأولوية.",
+        "para_id": "P412",
+        "explanation_tr": "Çeviriler ile İngilizce orijinal metin arasında çelişki olması durumunda İngilizce metnin esas alınacağı belirtilmektedir.",
+        "confidence": 0.9
+      }
+    ],
+    "uncertainties": [
+      "Belge tam bir abonelik sözleşmesi veya gizlilik politikasının tamamını içermemektedir, yalnızca belirli maddelerin çevirisidir.",
+      "Otomatik yenileme veya ücretlendirme hükümleri bu metinde yer almamaktadır.",
+      "The document is a partial excerpt of Wikimedia Terms of Use, so governance terms, liability limitations, and jurisdiction clauses are not fully visible in this specific range."
+    ],
+    "injection_suspected": false
+  },
+  "rawTextResponses": [
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"LIABILITY_LIMITATION\",\n      \"severity\": \"high\",\n      \"quote\": \"نحن لا نتولى دورا تحريريا: لأن مشاريع ويكيميديا ​​تُحرر بشكل تعاوني، يُوفر مستخدمون مثلك الغالبية العظمى من المحتوى الذي نستضيفه، ونحن لا نتولى دورا تحريريًا. هذا يعني أننا عادة لا نُراقب أو نحرر محتوى مواقع المشاريع، ونحن لا نتحمل أي مسؤولية عن هذا المحتوى.\",\n      \"para_id\": \"P265\",\n      \"explanation_tr\": \"Platform, barındırdığı içeriklerin doğruluğunu, güvenilirliğini veya yasallığını denetlemediğini ve içeriklerden hiçbir sorumluluk kabul etmediğini belirtmektedir.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"JURISDICTION_LAW\",\n      \"severity\": \"med\",\n      \"quote\": \"وللتوضيح، يتضمن القانون المعمول به على الأقل قوانين الولايات المتحدة الأمريكية وولاية كاليفورنيا.\",\n      \"para_id\": \"P266\",\n      \"explanation_tr\": \"Uyuşmazlıklar ve yasal sorumluluklar için ABD ve Kaliforniya yasalarının geçerli olduğu ifade edilmektedir.\",\n      \"confidence\": 0.90\n    }\n  ],\n  \"uncertainties\": [\n    \"Belge tam bir abonelik sözleşmesi veya gizlilik politikasının tamamını içermemektedir, yalnızca belirli maddelerin çevirisidir.\",\n    \"Otomatik yenileme veya ücretlendirme hükümleri bu metinde yer almamaktadır.\"\n  ],\n  \"injection_suspected\": false\n}",
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"CONTENT_LICENSE_TRANSFER\",\n      \"severity\": \"high\",\n      \"quote\": \"باستثناء ما هو مذكور في ترخيصك، فإنك توافق على أنك لن تلغي أو تلتمس إبطال أي رخصة منحتها بموجب شروط الاستخدام هذه عن محتوى نصي أو وسائط غير نصية جرى المساهمة بها في مشاريع أو ميزات ويكيميديا، حتى لو أنهيت استخدام الخدمات التي نقدمها.\",\n      \"para_id\": \"P336\",\n      \"explanation_tr\": \"Kullanıcı, hizmetleri kullanmayı bıraksa dahi platforma yüklediği içerikler üzerindeki lisansını iptal edemez veya geri alamaz. Bu durum, içerik üzerindeki kalıcı hak kaybına yol açabilir.\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"uncertainties\": [\n    \"The document is a partial excerpt of Wikimedia Terms of Use, so governance terms, liability limitations, and jurisdiction clauses are not fully visible in this specific range.\"\n  ],\n  \"injection_suspected\": false\n}",
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"CONTENT_LICENSE_TRANSFER\",\n      \"severity\": \"med\",\n      \"quote\": \"عند التعديل أو الإضافة على الوسائط غير النصية التي حصلت عليها من موقع مشروع، فإنك توافق على ترخيص المحتوى المعدل أو المضاف وفقا للترخيص الذي اتيح العمل بموجبه.\",\n      \"para_id\": \"P347\",\n      \"explanation_tr\": \"Kullanıcının projeden aldığı içerikler üzerinde yaptığı değişikliklerin ve eklemelerin, orijinal eserle aynı lisans altında lisanslanmasını zorunlu kılar.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"ARBITRARY_TERMINATION\",\n      \"severity\": \"high\",\n      \"quote\": \"ونحن نحتفظ بالحق في تعليق أو إنهاء الخدمات في أي وقت، بسبب أو بدون سبب، ومع أو بدون سابق إنذار.\",\n      \"para_id\": \"P385\",\n      \"explanation_tr\": \"Şirket, herhangi bir gerekçe göstermeksizin ve önceden bildirimde bulunmaksızın hizmetleri askıya alma veya sonlandırma hakkını saklı tutar.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"JURISDICTION_LAW\",\n      \"severity\": \"high\",\n      \"quote\": \"إذا كنت تسعى لرفع دعوى قانونية ضدنا، فإنك توافق على تقديمها وحلها حصرا في محكمة اتحادية أو محكمة ولاية تقع في مقاطعة سان فرانسيسكو، كاليفورنيا. كما أنك توافق على أن قوانين ولاية كاليفورنيا، والقوانين المرعية في الولايات المتحدة الأمريكية ستحكم شروط الاستخدام هذه\",\n      \"para_id\": \"P388\",\n      \"explanation_tr\": \"Tüketicilerin yasal uyuşmazlıkları yalnızca ABD'nin Kaliforniya eyaletindeki mahkemelerde çözmesini ve Kaliforniya yasalarının geçerli olmasını zorunlu kılar.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"FEES_PENALTIES\",\n      \"severity\": \"high\",\n      \"quote\": \"لضمان أن يتم التعامل مع النزاعات خلال فترة وجيزة من رفعها، انت توافق على أنه بغض النظر عن أي تشريع أو قانون مناقض، فإن أي مطالبة أو سبب الدعوى المرفوع من أجله أو المتعلق باستخدام خدماتنا أو شروط الاستخدام هذه أن تقام من خلال قانون التقادم المعمول به أو، إذا كان في وقت سابق، عام(1) واحد من الكشف عن الحقائق ذات الصلة\",\n      \"para_id\": \"P389\",\n      \"explanation_tr\": \"Kullanıcıların hak arama süresi, ilgili olayların ortaya çıkmasından itibaren en fazla bir yıl ile sınırlandırılmaktadır.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"LIABILITY_LIMITATION\",\n      \"severity\": \"high\",\n      \"quote\": \"ونحن نقدم هذه الخدمات على أساس \\\"كما هو\\\" و \\\"ما هو متاح\\\"، و ندحض صراحة جميع الضمانات الصريحة أو الضمنية من أي نوع، بما في ذلك وليس حصرا الضمانات الضمنية التجارية أو الملاءمة لغرض معين، وعدم التعدي.\",\n      \"para_id\": \"P396\",\n      \"explanation_tr\": \"Hizmetlerin hiçbir garanti olmaksızın 'olduğu gibi' sunulduğu belirtilerek, platform sağlayıcısının sorumluluğu tamamen reddedilmektedir.\",\n      \"confidence\": 1.0\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}",
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"LIABILITY_LIMITATION\",\n      \"severity\": \"high\",\n      \"quote\": \"​​لن تكون مؤسسة ويكيميديا مسؤولة تجاهك أو تجاه أي طرف آخر عن أي أضرار مباشرة أو غير مباشرة أو خاصة أو عرضية أو استتباعية أو اتعاظية، بما في ذلك على سبيل الذكر لا الحصر، الأضرار الناجمة عن خسارة الأرباح، السمعة الطيبة، الاستخدام، البيانات، أو غيرها من الخسائر، بصرف النظر عما إذا كان جرى إحاطتنا باحتمال وقوع هذه الأضرار.\",\n      \"para_id\": \"P402\",\n      \"explanation_tr\": \"Wikimedia Vakfı, kar kaybı, veri kaybı ve itibar kaybı dahil olmak üzere doğrudan veya dolaylı hiçbir zarardan sorumlu olmadığını belirtmektedir; bu durum kullanıcılar için yüksek risk taşır.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"UNILATERAL_CHANGE\",\n      \"severity\": \"med\",\n      \"quote\": \"استمرار استخدامك لخدماتنا بعد أن تصبح شروط الاستخدام الجديدة رسمية بعد إشعار الإحاطة وفترة المراجعة يشكل قبولًا بشروط الاستخدام هذه من طرفك.\",\n      \"para_id\": \"P405\",\n      \"explanation_tr\": \"Hizmetin kullanılmaya devam edilmesi, koşullarda yapılan tek taraflı değişikliklerin otomatik olarak kabul edildiği anlamına gelir.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"JURISDICTION_LAW\",\n      \"severity\": \"low\",\n      \"quote\": \"كتبت شروط الاستخدام هذه باللغة الإنجليزية (الولايات المتحدة). في حين أننا نأمل أن تكون الترجمات لشروط الاستخدام هذه دقيقة، في حال وجود أي اختلافات في المعنى بين النسخة الإنجليزية الأصلية والترجمة، تأخذ النسخة الأصلية باللغة الإنجليزية الأولوية.\",\n      \"para_id\": \"P412\",\n      \"explanation_tr\": \"Çeviriler ile İngilizce orijinal metin arasında çelişki olması durumunda İngilizce metnin esas alınacağı belirtilmektedir.\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}"
+  ]
+}

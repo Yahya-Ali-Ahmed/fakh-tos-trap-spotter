@@ -1,0 +1,100 @@
+{
+  "docId": "06-spotify-eg-ar",
+  "model": "gemini-2.5-flash",
+  "temperature": 0,
+  "cachedAt": "2026-12-19T09:07:31.707Z",
+  "latencyMs": 51282,
+  "chunksProcessed": 3,
+  "truncatedByChunkCap": false,
+  "rawResponse": {
+    "clauses": [
+      {
+        "category": "AUTO_RENEWAL",
+        "severity": "high",
+        "quote": "ستستمر الاشتراكات المدفوعة إلى أجل غير مسمى حتى تُلغى ما لم يُذكر خلاف ذلك (على سبيل المثال، إذا كنت قد اشتركت لفترة مسبقة الدفع). وستُحاسب بشكل متكرر في اليوم الأول من كل فترة فوترة وستدفع وتصرح لنا (أو الجهة الخارجية المعنية، إذا اشتركت من خلال جهة خارجية) بخصم رسم الاشتراك المنطبق في ذلك الوقت من طريقة الدفع التي تستخدمها.",
+        "para_id": "P074",
+        "explanation_tr": "Ücretli abonelikler, siz iptal edene kadar otomatik olarak süresiz şekilde yenilenir ve ödeme yönteminizden her fatura döneminde düzenli olarak ücret tahsil edilir.",
+        "confidence": 1
+      },
+      {
+        "category": "UNILATERAL_CHANGE",
+        "severity": "high",
+        "quote": "يحق لشركة Spotify -من وقت إلى آخر- تغيير السعر للاشتراكات المدفوعة، بما في ذلك رسوم الاشتراك المتكررة أو الفترة المدفوعة مقدمًا (للفترات التي لم تُدفع بعدُ) أو الرموز، من وقت إلى آخر وسنرسل إليك أي تغييرات في الأسعار مقدمًا وبإشعار معقول.",
+        "para_id": "P070",
+        "explanation_tr": "Şirket, önceden makul bir bildirim yapmak suretiyle abonelik fiyatlarını tek taraflı olarak değiştirme hakkını saklı tutar.",
+        "confidence": 1
+      },
+      {
+        "category": "ARBITRARY_TERMINATION",
+        "severity": "med",
+        "quote": "إضافةً إلى أي حقوق أخرى قد تكون لدينا بموجب هذه الشروط، وبغض النظر عما تنص عليه، نحتفظ بالحق في إنهاء اشتراك مدفوع في أي وقت، بعد ما لا يقل عن 14 يومًا من إرسال إشعار إليك.",
+        "para_id": "P077",
+        "explanation_tr": "Şirket, herhangi bir zamanda ve en az 14 gün önceden bildirimde bulunarak ücretli aboneliğinizi sonlandırma hakkını saklı tutar.",
+        "confidence": 1
+      },
+      {
+        "category": "CONTENT_LICENSE_TRANSFER",
+        "severity": "med",
+        "quote": "تطبيقات برامج Spotify ومحتوياته مرخصة ولا تُباع أو تُحوّل إليك، وتحتفظ Spotify ومانحو التراخيص التابعون لها بملكية كل نُسَخ تطبيقات برامج Spotify ومحتوياتها حتى بعد تثبيتها على أجهزتك.",
+        "para_id": "P058",
+        "explanation_tr": "Uygulamalar ve içerikler size satılmaz, yalnızca lisanslanır; tüm kopyaların mülkiyeti şirkete ve lisans verenlere aittir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "CONTENT_LICENSE_TRANSFER",
+        "severity": "high",
+        "quote": "وعده، فإنك تمنح بموجبه‌ Spotify ترخيصًا غير حصري وقابلاً للتحويل وقابلاً للترخيص من الباطن وخاليًا من حقوق الامتياز ومدفوعًا بالكامل وغير قابل للنقض وعالميًا بإعادة إنتاج أي محتوى مستخدم خاص بك يتعلق بالخدمة من خلال أي وسيط وإتاحته وتنفيذه وعرضه وترجمته وتعديله وإنشاء أعمال مشتقة منه وتوزيعه واستخدامه بوسيلة أخرى",
+        "para_id": "P102",
+        "explanation_tr": "Kullanıcıların yüklediği içerikler için platforma dünya çapında, geri alınamaz, alt lisanslanabilir ve telifsiz geniş kapsamlı bir kullanım lisansı verilmektedir.",
+        "confidence": 0.95
+      },
+      {
+        "category": "ARBITRARY_TERMINATION",
+        "severity": "med",
+        "quote": "يحق لشركة Spotify إنهاء هذه الشروط (ومن بينها أي شروط وأحكام إضافية مدرجة بها) أو تعليق وصولك إلى خدمة Spotify في أي وقت، إذا رأينا أنك قد انتهكت أيًا من هذه الشروط، أو إذا توقفنا عن تقديم خدمة Spotify أو أي مكون مادي منها بموجب إرسال إشعار معقول سابق، أو حسبما نرى أنه ضروري للامتثال للقانون المعمول به.",
+        "para_id": "P120",
+        "explanation_tr": "Şirket, ihlal şüphesi veya hizmetlerin durdurulması durumunda önceden makul bildirimde bulunarak veya gerekli gördüğünde hesabı askıya alabilir veya sonlandırabilir.",
+        "confidence": 0.9
+      },
+      {
+        "category": "LIABILITY_LIMITATION",
+        "severity": "high",
+        "quote": "لن تتحمّل Spotify أو مسؤولوها أو المساهمون فيها أو موظفوها أو وكلاؤها أو مديروها أو شركاتها التابعة أو فروعها أو ورثتها أو المُتنازل لهم عنها أو مورّدوها أو المرخّص لهم فيها -في أي حال من الأحوال- المسؤولية عن (1) أي خسائر غير مباشرة أو خاصة أو عَرَضية أو تأديبية أو رادعة أو تبعية؛ (2) أو أي خسارة في الاستخدام أو البيانات أو الأعمال أو الأرباح",
+        "para_id": "P127",
+        "explanation_tr": "Şirket, dolaylı veya arzi zararlar ile veri ve kar kayıplarından hiçbir durumda sorumlu tutulmamaktadır.",
+        "confidence": 0.95
+      },
+      {
+        "category": "ARBITRATION_CLASS_WAIVER",
+        "severity": "high",
+        "quote": "توافق أنت وSPOTIFY على أنّه يمكن لكل طرف منكما رفع دعاوى ضدّ الآخر فقط بصفتك أو صفته الفردية وليس كمدعٍ أو فرد مجموعة في أي مجموعة مزعومة أو دعوى ممثل.",
+        "para_id": "P160",
+        "explanation_tr": "Kullanıcıların toplu dava açma hakkı elinden alınmakta ve bireysel tahkime zorlanmaktadır.",
+        "confidence": 1
+      },
+      {
+        "category": "ARBITRATION_CLASS_WAIVER",
+        "severity": "high",
+        "quote": "توافق أنت وSpotify على أن يتم تحديد أي نزاع أو دعوى أو خلاف بينك وبين Spotify ناشئ عن هذه الاتفاقيات أو متصل بأي طريقة بها أو بعلاقتك مع Spotify بصفتك مستخدمًا للخدمة... بواسطة تحكيم فردي ملزم وإلزامي.",
+        "para_id": "P164",
+        "explanation_tr": "Şirket ile yaşanacak tüm uyuşmazlıklar mahkemeler yerine bağlayıcı ve zorunlu bireysel tahkim yoluyla çözülecektir.",
+        "confidence": 1
+      },
+      {
+        "category": "UNILATERAL_CHANGE",
+        "severity": "med",
+        "quote": "يحق لنا إجراء تغييرات على هذه الشروط (بما في ذلك أي شروط وأحكام إضافية من Spotify مدرجة بموجب الإشارة في هذه الشروط) من وقت إلى آخر من خلال إخطارك بهذه التغييرات بأي وسيلة معقولة (قبل سريانها)",
+        "para_id": "P181",
+        "explanation_tr": "Şirket, önceden haber vermeksizin veya makul yollarla bildirim yaparak sözleşme koşullarında tek taraflı değişiklik yapma hakkını saklı tutar.",
+        "confidence": 0.95
+      }
+    ],
+    "uncertainties": [],
+    "injection_suspected": false
+  },
+  "rawTextResponses": [
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"AUTO_RENEWAL\",\n      \"severity\": \"high\",\n      \"quote\": \"ستستمر الاشتراكات المدفوعة إلى أجل غير مسمى حتى تُلغى ما لم يُذكر خلاف ذلك (على سبيل المثال، إذا كنت قد اشتركت لفترة مسبقة الدفع). وستُحاسب بشكل متكرر في اليوم الأول من كل فترة فوترة وستدفع وتصرح لنا (أو الجهة الخارجية المعنية، إذا اشتركت من خلال جهة خارجية) بخصم رسم الاشتراك المنطبق في ذلك الوقت من طريقة الدفع التي تستخدمها.\",\n      \"para_id\": \"P074\",\n      \"explanation_tr\": \"Ücretli abonelikler, siz iptal edene kadar otomatik olarak süresiz şekilde yenilenir ve ödeme yönteminizden her fatura döneminde düzenli olarak ücret tahsil edilir.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"UNILATERAL_CHANGE\",\n      \"severity\": \"high\",\n      \"quote\": \"يحق لشركة Spotify -من وقت إلى آخر- تغيير السعر للاشتراكات المدفوعة، بما في ذلك رسوم الاشتراك المتكررة أو الفترة المدفوعة مقدمًا (للفترات التي لم تُدفع بعدُ) أو الرموز، من وقت إلى آخر وسنرسل إليك أي تغييرات في الأسعار مقدمًا وبإشعار معقول.\",\n      \"para_id\": \"P070\",\n      \"explanation_tr\": \"Şirket, önceden makul bir bildirim yapmak suretiyle abonelik fiyatlarını tek taraflı olarak değiştirme hakkını saklı tutar.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"ARBITRARY_TERMINATION\",\n      \"severity\": \"med\",\n      \"quote\": \"إضافةً إلى أي حقوق أخرى قد تكون لدينا بموجب هذه الشروط، وبغض النظر عما تنص عليه، نحتفظ بالحق في إنهاء اشتراك مدفوع في أي وقت، بعد ما لا يقل عن 14 يومًا من إرسال إشعار إليك.\",\n      \"para_id\": \"P077\",\n      \"explanation_tr\": \"Şirket, herhangi bir zamanda ve en az 14 gün önceden bildirimde bulunarak ücretli aboneliğinizi sonlandırma hakkını saklı tutar.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"CONTENT_LICENSE_TRANSFER\",\n      \"severity\": \"med\",\n      \"quote\": \"تطبيقات برامج Spotify ومحتوياته مرخصة ولا تُباع أو تُحوّل إليك، وتحتفظ Spotify ومانحو التراخيص التابعون لها بملكية كل نُسَخ تطبيقات برامج Spotify ومحتوياتها حتى بعد تثبيتها على أجهزتك.\",\n      \"para_id\": \"P058\",\n      \"explanation_tr\": \"Uygulamalar ve içerikler size satılmaz, yalnızca lisanslanır; tüm kopyaların mülkiyeti şirkete ve lisans verenlere aittir.\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}",
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"CONTENT_LICENSE_TRANSFER\",\n      \"severity\": \"high\",\n      \"quote\": \"وعده، فإنك تمنح بموجبه‌ Spotify ترخيصًا غير حصري وقابلاً للتحويل وقابلاً للترخيص من الباطن وخاليًا من حقوق الامتياز ومدفوعًا بالكامل وغير قابل للنقض وعالميًا بإعادة إنتاج أي محتوى مستخدم خاص بك يتعلق بالخدمة من خلال أي وسيط وإتاحته وتنفيذه وعرضه وترجمته وتعديله وإنشاء أعمال مشتقة منه وتوزيعه واستخدامه بوسيلة أخرى\",\n      \"para_id\": \"P102\",\n      \"explanation_tr\": \"Kullanıcıların yüklediği içerikler için platforma dünya çapında, geri alınamaz, alt lisanslanabilir ve telifsiz geniş kapsamlı bir kullanım lisansı verilmektedir.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"category\": \"ARBITRARY_TERMINATION\",\n      \"severity\": \"med\",\n      \"quote\": \"يحق لشركة Spotify إنهاء هذه الشروط (ومن بينها أي شروط وأحكام إضافية مدرجة بها) أو تعليق وصولك إلى خدمة Spotify في أي وقت، إذا رأينا أنك قد انتهكت أيًا من هذه الشروط، أو إذا توقفنا عن تقديم خدمة Spotify أو أي مكون مادي منها بموجب إرسال إشعار معقول سابق، أو حسبما نرى أنه ضروري للامتثال للقانون المعمول به.\",\n      \"para_id\": \"P120\",\n      \"explanation_tr\": \"Şirket, ihlal şüphesi veya hizmetlerin durdurulması durumunda önceden makul bildirimde bulunarak veya gerekli gördüğünde hesabı askıya alabilir veya sonlandırabilir.\",\n      \"confidence\": 0.9\n    },\n    {\n      \"category\": \"LIABILITY_LIMITATION\",\n      \"severity\": \"high\",\n      \"quote\": \"لن تتحمّل Spotify أو مسؤولوها أو المساهمون فيها أو موظفوها أو وكلاؤها أو مديروها أو شركاتها التابعة أو فروعها أو ورثتها أو المُتنازل لهم عنها أو مورّدوها أو المرخّص لهم فيها -في أي حال من الأحوال- المسؤولية عن (1) أي خسائر غير مباشرة أو خاصة أو عَرَضية أو تأديبية أو رادعة أو تبعية؛ (2) أو أي خسارة في الاستخدام أو البيانات أو الأعمال أو الأرباح\",\n      \"para_id\": \"P127\",\n      \"explanation_tr\": \"Şirket, dolaylı veya arzi zararlar ile veri ve kar kayıplarından hiçbir durumda sorumlu tutulmamaktadır.\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}",
+    "{\n  \"clauses\": [\n    {\n      \"category\": \"ARBITRATION_CLASS_WAIVER\",\n      \"severity\": \"high\",\n      \"quote\": \"توافق أنت وSPOTIFY على أنّه يمكن لكل طرف منكما رفع دعاوى ضدّ الآخر فقط بصفتك أو صفته الفردية وليس كمدعٍ أو فرد مجموعة في أي مجموعة مزعومة أو دعوى ممثل.\",\n      \"para_id\": \"P160\",\n      \"explanation_tr\": \"Kullanıcıların toplu dava açma hakkı elinden alınmakta ve bireysel tahkime zorlanmaktadır.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"ARBITRATION_CLASS_WAIVER\",\n      \"severity\": \"high\",\n      \"quote\": \"توافق أنت وSpotify على أن يتم تحديد أي نزاع أو دعوى أو خلاف بينك وبين Spotify ناشئ عن هذه الاتفاقيات أو متصل بأي طريقة بها أو بعلاقتك مع Spotify بصفتك مستخدمًا للخدمة... بواسطة تحكيم فردي ملزم وإلزامي.\",\n      \"para_id\": \"P164\",\n      \"explanation_tr\": \"Şirket ile yaşanacak tüm uyuşmazlıklar mahkemeler yerine bağlayıcı ve zorunlu bireysel tahkim yoluyla çözülecektir.\",\n      \"confidence\": 1.0\n    },\n    {\n      \"category\": \"UNILATERAL_CHANGE\",\n      \"severity\": \"med\",\n      \"quote\": \"يحق لنا إجراء تغييرات على هذه الشروط (بما في ذلك أي شروط وأحكام إضافية من Spotify مدرجة بموجب الإشارة في هذه الشروط) من وقت إلى آخر من خلال إخطارك بهذه التغييرات بأي وسيلة معقولة (قبل سريانها)\",\n      \"para_id\": \"P181\",\n      \"explanation_tr\": \"Şirket, önceden haber vermeksizin veya makul yollarla bildirim yaparak sözleşme koşullarında tek taraflı değişiklik yapma hakkını saklı tutar.\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"uncertainties\": [],\n  \"injection_suspected\": false\n}"
+  ]
+}
